@@ -1,0 +1,1016 @@
+{
+ "jokes": [
+  {
+   "id": "kk-1",
+   "kind": "knock",
+   "name": "Boo",
+   "punchline": "Don't cry, it's only a joke!"
+  },
+  {
+   "id": "kk-2",
+   "kind": "knock",
+   "name": "Lettuce",
+   "punchline": "Lettuce in, it's cold out here!"
+  },
+  {
+   "id": "kk-3",
+   "kind": "knock",
+   "name": "Orange",
+   "punchline": "Orange you going to open the door?"
+  },
+  {
+   "id": "kk-4",
+   "kind": "knock",
+   "name": "Interrupting cow",
+   "punchline": "Moo!"
+  },
+  {
+   "id": "kk-5",
+   "kind": "knock",
+   "name": "Cow says",
+   "punchline": "No silly, a cow says moo!"
+  },
+  {
+   "id": "kk-6",
+   "kind": "knock",
+   "name": "Tank",
+   "punchline": "You're welcome!"
+  },
+  {
+   "id": "kk-7",
+   "kind": "knock",
+   "name": "Atch",
+   "punchline": "Bless you!"
+  },
+  {
+   "id": "kk-8",
+   "kind": "knock",
+   "name": "Harry",
+   "punchline": "Harry up, it's cold out here!"
+  },
+  {
+   "id": "kk-9",
+   "kind": "knock",
+   "name": "Olive",
+   "punchline": "Olive you!"
+  },
+  {
+   "id": "kk-10",
+   "kind": "knock",
+   "name": "Ice cream",
+   "punchline": "Ice cream if you don't let me in!"
+  },
+  {
+   "id": "kk-11",
+   "kind": "knock",
+   "name": "Nana",
+   "punchline": "Nana your business!"
+  },
+  {
+   "id": "kk-12",
+   "kind": "knock",
+   "name": "Luke",
+   "punchline": "Luke through the keyhole and you'll see!"
+  },
+  {
+   "id": "kk-13",
+   "kind": "knock",
+   "name": "Owl",
+   "punchline": "Owl tell you if you open the door!"
+  },
+  {
+   "id": "kk-14",
+   "kind": "knock",
+   "name": "Water",
+   "punchline": "Water you doing in my house?"
+  },
+  {
+   "id": "kk-15",
+   "kind": "knock",
+   "name": "Figs",
+   "punchline": "Figs the doorbell, it's broken!"
+  },
+  {
+   "id": "kk-16",
+   "kind": "knock",
+   "name": "Honey bee",
+   "punchline": "Honey bee a dear and open the door!"
+  },
+  {
+   "id": "kk-17",
+   "kind": "knock",
+   "name": "Cash",
+   "punchline": "No thanks, I'd rather have peanuts!"
+  },
+  {
+   "id": "jokeapi-0",
+   "kind": "one",
+   "setup": "I've got a really good UDP joke to tell you but I don’t know if you'll get it.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-1",
+   "kind": "two",
+   "setup": "How many programmers does it take to screw in a light bulb?",
+   "punchline": "None. It's a hardware problem.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-3",
+   "kind": "one",
+   "setup": "A programmer puts two glasses on his bedside table before going to sleep. A full one, in case he gets thirsty, and an empty one, in case he doesn't.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-4",
+   "kind": "one",
+   "setup": "Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says \"Do you get the reference?\" But Java didn't.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-5",
+   "kind": "one",
+   "setup": "A SQL statement walks into a bar and sees two tables. It approaches, and asks \"may I join you?\"",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-6",
+   "kind": "two",
+   "setup": "Why did the web developer walk out of a resturant in disgust?",
+   "punchline": "The seating was laid out in tables.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-7",
+   "kind": "two",
+   "setup": "Why is 6 afraid of 7 in hexadecimal Canada?",
+   "punchline": "Because 7 8 9 A?",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-10",
+   "kind": "two",
+   "setup": "Hey, wanna hear a joke?",
+   "punchline": "Parsing HTML with regex.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-11",
+   "kind": "two",
+   "setup": "Why do programmers confuse Halloween and Christmas?",
+   "punchline": "Because Oct 31 = Dec 25",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-13",
+   "kind": "two",
+   "setup": "Why does no one like SQLrillex?",
+   "punchline": "He keeps dropping the database.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-14",
+   "kind": "two",
+   "setup": "What do you call a developer who doesn't comment code?",
+   "punchline": "A developer.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-15",
+   "kind": "two",
+   "setup": "Why did the Python programmer not respond to the foreign mails he got?",
+   "punchline": "Because his interpreter was busy collecting garbage.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-16",
+   "kind": "two",
+   "setup": "Why did the programmer quit his job?",
+   "punchline": "Because he didn't get arrays.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-17",
+   "kind": "two",
+   "setup": "How can you tell an extroverted programmer?",
+   "punchline": "He looks at YOUR shoes when he's talking.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-18",
+   "kind": "one",
+   "setup": "\"Honey, go to the store and buy some eggs.\" \"OK.\" \"Oh and while you're there, get some milk.\" He never returned.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-21",
+   "kind": "two",
+   "setup": "Why are modern programming languages so materialistic?",
+   "punchline": "Because they are object-oriented.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-22",
+   "kind": "one",
+   "setup": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-23",
+   "kind": "one",
+   "setup": "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-24",
+   "kind": "one",
+   "setup": "A byte walks into a bar looking miserable. The bartender asks it: \"What's wrong buddy?\" \"Parity error.\" it replies. \"Ah that makes sense, I thought you looked a bit off.\"",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-25",
+   "kind": "one",
+   "setup": "ASCII silly question, get a silly ANSI.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-26",
+   "kind": "two",
+   "setup": "What do you get if you lock a monkey in a room with a typewriter for 8 hours?",
+   "punchline": "A regular expression.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-29",
+   "kind": "two",
+   "setup": "What do you call a group of 8 Hobbits?",
+   "punchline": "A Hobbyte.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-31",
+   "kind": "two",
+   "setup": "Why did the JavaScript heap close shop?",
+   "punchline": "It ran out of memory.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-33",
+   "kind": "one",
+   "setup": "Today I learned that changing random stuff until your program works is \"hacky\" and a \"bad coding practice\" but if you do it fast enough it's \"Machine Learning\" and pays 4x your current salary.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-34",
+   "kind": "one",
+   "setup": "Eight bytes walk into a bar. The bartender asks, \"Can I get you anything?\" \"Yeah,\" reply the bytes. \"Make us a double.\"",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-35",
+   "kind": "one",
+   "setup": "There are only 10 kinds of people in this world: those who know binary and those who don't.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-37",
+   "kind": "one",
+   "setup": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-39",
+   "kind": "one",
+   "setup": "The generation of random numbers is too important to be left to chance.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-40",
+   "kind": "one",
+   "setup": "Debugging: Removing the needles from the haystack.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-42",
+   "kind": "one",
+   "setup": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-43",
+   "kind": "one",
+   "setup": "How do you tell HTML from HTML5? - Try it out in Internet Explorer - Did it work? - No? - It's HTML5.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-44",
+   "kind": "one",
+   "setup": "Have a great weekend! I hope your code behaves the same on Monday as it did on Friday.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-46",
+   "kind": "two",
+   "setup": "What's the object-oriented way to become wealthy?",
+   "punchline": "Inheritance.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-48",
+   "kind": "two",
+   "setup": "Why did the functional programmer get thrown out of school?",
+   "punchline": "Because he refused to take classes.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-49",
+   "kind": "two",
+   "setup": ".NET developers are picky when it comes to food.",
+   "punchline": "They only like chicken NuGet.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-50",
+   "kind": "two",
+   "setup": "Why do programmers wear glasses?",
+   "punchline": "Because they need to C#",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-51",
+   "kind": "one",
+   "setup": "Algorithm: A word used by programmers when they don't want to explain how their code works.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-57",
+   "kind": "one",
+   "setup": "\"Can I tell you a TCP joke?\" \"Please tell me a TCP joke.\" \"OK, I'll tell you a TCP joke.\"",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-59",
+   "kind": "two",
+   "setup": "Thank you student loans for getting me through college.",
+   "punchline": "I don't think I'll ever be able to repay you."
+  },
+  {
+   "id": "jokeapi-65",
+   "kind": "two",
+   "setup": "Did you hear about the cheese factory that exploded in France?",
+   "punchline": "There was nothing but de brie."
+  },
+  {
+   "id": "jokeapi-73",
+   "kind": "one",
+   "setup": "A neutron walks into a bar and asks for a price on a drink. The barkeeper says: \"For you... no charge!\""
+  },
+  {
+   "id": "jokeapi-74",
+   "kind": "one",
+   "setup": "A horse walks into a bar. \"Hey\", the Bartender says. \"Sure\", the horse replies."
+  },
+  {
+   "id": "jokeapi-76",
+   "kind": "two",
+   "setup": "What is the least spoken language in the world?",
+   "punchline": "Sign language."
+  },
+  {
+   "id": "jokeapi-78",
+   "kind": "two",
+   "setup": "I WRITE MY JOKES IN CAPITALS.",
+   "punchline": "THIS ONE WAS WRITTEN IN PARIS."
+  },
+  {
+   "id": "jokeapi-80",
+   "kind": "two",
+   "setup": "So I made a graph of all my past relationships.",
+   "punchline": "It has an ex axis and a why axis."
+  },
+  {
+   "id": "jokeapi-87",
+   "kind": "two",
+   "setup": "I hate Russian matryoshka dolls.",
+   "punchline": "They're so full of themselves."
+  },
+  {
+   "id": "jokeapi-88",
+   "kind": "two",
+   "setup": "Mom asked me where I'm taking her to go out to eat for mother's day.",
+   "punchline": "I told her, \"We already have food in the house\"."
+  },
+  {
+   "id": "jokeapi-90",
+   "kind": "one",
+   "setup": "Oysters hate to give away their pearls because they are shellfish."
+  },
+  {
+   "id": "jokeapi-92",
+   "kind": "two",
+   "setup": "What's the difference between an in-law and an outlaw?",
+   "punchline": "An outlaw is wanted."
+  },
+  {
+   "id": "jokeapi-94",
+   "kind": "two",
+   "setup": "My mother said, \"You won't amount to anything because you always procrastinate.\"",
+   "punchline": "I said, \"Oh yeah... Just you wait.\""
+  },
+  {
+   "id": "jokeapi-123",
+   "kind": "one",
+   "setup": "The six stages of debugging: 1. That can't happen. 2. That doesn't happen on my machine. 3. That shouldn't happen. 4. Why does that happen? 5. Oh, I see. 6. How did that ever work?",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-125",
+   "kind": "two",
+   "setup": "What time did the man go to the dentist?",
+   "punchline": "Tooth hurt-y."
+  },
+  {
+   "id": "jokeapi-126",
+   "kind": "one",
+   "setup": "I'm reading a book about anti-gravity. It's impossible to put down!"
+  },
+  {
+   "id": "jokeapi-127",
+   "kind": "two",
+   "setup": "How do you generate a random string?",
+   "punchline": "Put a Windows user in front of Vim and tell them to exit.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-130",
+   "kind": "two",
+   "setup": "What do you call a pile of kittens?",
+   "punchline": "A meowntain."
+  },
+  {
+   "id": "jokeapi-132",
+   "kind": "one",
+   "setup": "Four engineers get into a car. The car won't start. The Mechanical engineer says \"It's a broken starter\". The Electrical engineer says \"Dead battery\". The Chemical engineer says \"Impurities in the gasoline\". The IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-139",
+   "kind": "one",
+   "setup": "If you're here for the yodeling lesson, please form an orderly orderly orderly queue."
+  },
+  {
+   "id": "jokeapi-140",
+   "kind": "two",
+   "setup": "What kind of doctor is Dr. Pepper?",
+   "punchline": "He's a fizzician."
+  },
+  {
+   "id": "jokeapi-141",
+   "kind": "two",
+   "setup": "What's the difference between a hot potato and a flying pig?",
+   "punchline": "One's a heated yam, the other's a yeeted ham."
+  },
+  {
+   "id": "jokeapi-146",
+   "kind": "two",
+   "setup": "This morning I accidentally made my coffee with Red Bull instead of water.",
+   "punchline": "I was already on the highway when I noticed I forgot my car at home."
+  },
+  {
+   "id": "jokeapi-147",
+   "kind": "two",
+   "setup": "How did you make your friend rage?",
+   "punchline": "I implemented a greek question mark in his JavaScript code.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-148",
+   "kind": "two",
+   "setup": "The gas Argon walks into a bar. The barkeeper says \"What would you like to drink?\"",
+   "punchline": "But Argon doesn't react."
+  },
+  {
+   "id": "jokeapi-168",
+   "kind": "two",
+   "setup": "Two guys walked into a bar.",
+   "punchline": "The third guy ducked."
+  },
+  {
+   "id": "jokeapi-171",
+   "kind": "two",
+   "setup": "A grocery store cashier asked if I would like my milk in a bag.",
+   "punchline": "I told her \"No, thanks. The carton works fine\"."
+  },
+  {
+   "id": "jokeapi-176",
+   "kind": "two",
+   "setup": "What do you call a witch at the beach?",
+   "punchline": "A sandwich."
+  },
+  {
+   "id": "jokeapi-180",
+   "kind": "knock",
+   "name": "Recursion",
+   "punchline": "Knock knock.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-182",
+   "kind": "two",
+   "setup": "Why was the river rich?",
+   "punchline": "Because it had two banks."
+  },
+  {
+   "id": "jokeapi-183",
+   "kind": "two",
+   "setup": "Why didn't the skeleton go for prom?",
+   "punchline": "Because it had nobody.",
+   "topic": "spooky"
+  },
+  {
+   "id": "jokeapi-185",
+   "kind": "one",
+   "setup": "Two fish in a tank. One turns to the other and says, \"Do you know how to drive this thing?\""
+  },
+  {
+   "id": "jokeapi-190",
+   "kind": "two",
+   "setup": "What did the customer say to the waiter?",
+   "punchline": "I'm all fed up with your service."
+  },
+  {
+   "id": "jokeapi-191",
+   "kind": "one",
+   "setup": "To whoever stole my copy of Microsoft Office, I will find you. You have my Word!"
+  },
+  {
+   "id": "jokeapi-192",
+   "kind": "two",
+   "setup": "Why did the koala get rejected?",
+   "punchline": "Because he did not have any koalafication."
+  },
+  {
+   "id": "jokeapi-193",
+   "kind": "two",
+   "setup": "What is the most used language in programming?",
+   "punchline": "Profanity.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-194",
+   "kind": "two",
+   "setup": "What's the best thing about Switzerland?",
+   "punchline": "I don't know, but the flag is a big plus."
+  },
+  {
+   "id": "jokeapi-195",
+   "kind": "one",
+   "setup": "Relationship Status: just tried to reach for my dog's paw and he pulled it away so I pretended I was reaching for the remote."
+  },
+  {
+   "id": "jokeapi-196",
+   "kind": "two",
+   "setup": "What do you call a cow with no legs?",
+   "punchline": "Ground beef."
+  },
+  {
+   "id": "jokeapi-197",
+   "kind": "one",
+   "setup": "Schrödinger's cat walks into a bar and doesn't."
+  },
+  {
+   "id": "jokeapi-198",
+   "kind": "two",
+   "setup": "The past, the present and the future walk into a bar.",
+   "punchline": "It was tense."
+  },
+  {
+   "id": "jokeapi-199",
+   "kind": "two",
+   "setup": "What did the cell say when his sister cell stepped on his foot?",
+   "punchline": "Mitosis."
+  },
+  {
+   "id": "jokeapi-200",
+   "kind": "one",
+   "setup": "Today, my son asked \"Can I have a book mark?\" and I burst into tears. 11 years old and he still doesn't know my name is Brian."
+  },
+  {
+   "id": "jokeapi-206",
+   "kind": "two",
+   "setup": "How did Harry Potter get down the hill?",
+   "punchline": "Walking... JK, Rolling."
+  },
+  {
+   "id": "jokeapi-209",
+   "kind": "two",
+   "setup": "Why did the chicken cross the road, roll in the mud and cross the road again?",
+   "punchline": "He was a dirty double-crosser!"
+  },
+  {
+   "id": "jokeapi-210",
+   "kind": "two",
+   "setup": "What do you call a deer with no eyes?",
+   "punchline": "No eye deer."
+  },
+  {
+   "id": "jokeapi-211",
+   "kind": "two",
+   "setup": "What are bits?",
+   "punchline": "Tiny things left when you drop your computer down the stairs.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-212",
+   "kind": "two",
+   "setup": "Where do sick cruise ships go to get healthy?",
+   "punchline": "The dock!"
+  },
+  {
+   "id": "jokeapi-213",
+   "kind": "two",
+   "setup": "Has COVID-19 forced you to wear glasses and a mask at the same time?",
+   "punchline": "If so, you may be entitled to condensation."
+  },
+  {
+   "id": "jokeapi-214",
+   "kind": "two",
+   "setup": "Why did the programmer jump on the table?",
+   "punchline": "Because debug was on his screen.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-215",
+   "kind": "two",
+   "setup": "I walked into a bar once.",
+   "punchline": "It really hurt my head."
+  },
+  {
+   "id": "jokeapi-217",
+   "kind": "two",
+   "setup": "How do construction workers party?",
+   "punchline": "They raise the roof."
+  },
+  {
+   "id": "jokeapi-220",
+   "kind": "one",
+   "setup": "I was struggling to figure out how lightning works, but then it struck me."
+  },
+  {
+   "id": "jokeapi-221",
+   "kind": "one",
+   "setup": "Two SQL tables sit at the bar. A query approaches and asks \"Can I join you?\"",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-222",
+   "kind": "two",
+   "setup": "Why do cows wear bells?",
+   "punchline": "Because their horns don't work!"
+  },
+  {
+   "id": "jokeapi-223",
+   "kind": "two",
+   "setup": "Why was the mushroom always invited to parties?",
+   "punchline": "Cause he's a fungi."
+  },
+  {
+   "id": "jokeapi-226",
+   "kind": "two",
+   "setup": "Why do they call it hyper terminal?",
+   "punchline": "Too much Java.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-231",
+   "kind": "two",
+   "setup": "How much did your chimney cost?",
+   "punchline": "Nothing, it was on the house."
+  },
+  {
+   "id": "jokeapi-232",
+   "kind": "two",
+   "setup": "Why do programmers prefer using the dark mode?",
+   "punchline": "Because light attracts bugs.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-234",
+   "kind": "two",
+   "setup": "Why did the Python data scientist get arrested at customs?",
+   "punchline": "She was caught trying to import pandas!",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-235",
+   "kind": "one",
+   "setup": "My parents raised me as an only child, which really annoyed my younger brother."
+  },
+  {
+   "id": "jokeapi-236",
+   "kind": "one",
+   "setup": "I was reading a great book about an immortal dog the other day. It was impossible to put down."
+  },
+  {
+   "id": "jokeapi-241",
+   "kind": "two",
+   "setup": "What does Santa suffer from if he gets stuck in a chimney?",
+   "punchline": "Claustrophobia!",
+   "topic": "christmas"
+  },
+  {
+   "id": "jokeapi-242",
+   "kind": "two",
+   "setup": "Why does Santa have three gardens?",
+   "punchline": "So he can \"ho ho ho\"!",
+   "topic": "christmas"
+  },
+  {
+   "id": "jokeapi-243",
+   "kind": "two",
+   "setup": "Why did Santa's helper see the doctor?",
+   "punchline": "Because he had a low elf-esteem.",
+   "topic": "christmas"
+  },
+  {
+   "id": "jokeapi-244",
+   "kind": "two",
+   "setup": "What kind of motorbike does Santa ride?",
+   "punchline": "A Holly Davidson!",
+   "topic": "christmas"
+  },
+  {
+   "id": "jokeapi-245",
+   "kind": "two",
+   "setup": "What says \"Oh Oh Oh\"?",
+   "punchline": "Santa walking backwards.",
+   "topic": "christmas"
+  },
+  {
+   "id": "jokeapi-246",
+   "kind": "two",
+   "setup": "Who is Santa's favourite singer?",
+   "punchline": "Elf-is Presley.",
+   "topic": "christmas"
+  },
+  {
+   "id": "jokeapi-247",
+   "kind": "two",
+   "setup": "What's Santa's favourite type of music?",
+   "punchline": "Wrap!",
+   "topic": "christmas"
+  },
+  {
+   "id": "jokeapi-248",
+   "kind": "two",
+   "setup": "What do Santa's little helpers learn at school?",
+   "punchline": "The elf-abet.",
+   "topic": "christmas"
+  },
+  {
+   "id": "jokeapi-249",
+   "kind": "two",
+   "setup": "What do elves post on Social Media?",
+   "punchline": "Elf-ies!",
+   "topic": "christmas"
+  },
+  {
+   "id": "jokeapi-250",
+   "kind": "two",
+   "setup": "Who hides in the bakery at Christmas?",
+   "punchline": "A mince spy!",
+   "topic": "christmas"
+  },
+  {
+   "id": "jokeapi-252",
+   "kind": "two",
+   "setup": "Why couldn't the skeleton go to the Christmas party?",
+   "punchline": "Because he had no body to go with!",
+   "topic": "christmas"
+  },
+  {
+   "id": "jokeapi-253",
+   "kind": "two",
+   "setup": "Why does Santa go down the chimney?",
+   "punchline": "Because it soots him!",
+   "topic": "christmas"
+  },
+  {
+   "id": "jokeapi-254",
+   "kind": "two",
+   "setup": "Why do front end developers eat lunch alone?",
+   "punchline": "Because they don't know how to join tables."
+  },
+  {
+   "id": "jokeapi-255",
+   "kind": "two",
+   "setup": "Why are cats so good at video games?",
+   "punchline": "They have nine lives."
+  },
+  {
+   "id": "jokeapi-256",
+   "kind": "two",
+   "setup": "Why did the banana go see a doctor?",
+   "punchline": "Because it wasn't peeling well."
+  },
+  {
+   "id": "jokeapi-259",
+   "kind": "one",
+   "setup": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-260",
+   "kind": "two",
+   "setup": "Why is Linux safe?",
+   "punchline": "Hackers peak through Windows only.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-264",
+   "kind": "two",
+   "setup": "Why are Assembly programmers always soaking wet?",
+   "punchline": "They work below C-level.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-267",
+   "kind": "two",
+   "setup": "What's the difference between a poorly dressed man on a unicycle and a well dressed man on a bicycle?",
+   "punchline": "Attire."
+  },
+  {
+   "id": "jokeapi-268",
+   "kind": "two",
+   "setup": "Why shouldn't you visit an expensive wig shop?",
+   "punchline": "It's too high a price \"toupee.\""
+  },
+  {
+   "id": "jokeapi-270",
+   "kind": "two",
+   "setup": "You see, mountains aren't just funny.",
+   "punchline": "They are hill areas."
+  },
+  {
+   "id": "jokeapi-271",
+   "kind": "one",
+   "setup": "Never date a baker. They're too kneady."
+  },
+  {
+   "id": "jokeapi-276",
+   "kind": "two",
+   "setup": "Did you hear about the claustrophobic astronaut?",
+   "punchline": "He just needed a little space."
+  },
+  {
+   "id": "jokeapi-277",
+   "kind": "two",
+   "setup": "\"99.9% of the people are dumb!\"",
+   "punchline": "\"Fortunately I belong to the remaining 1%\""
+  },
+  {
+   "id": "jokeapi-278",
+   "kind": "two",
+   "setup": "No matter how kind you are...",
+   "punchline": "German kids are always Kinder."
+  },
+  {
+   "id": "jokeapi-279",
+   "kind": "two",
+   "setup": "Which is faster, hot or cold?",
+   "punchline": "Hot, because you can catch a cold."
+  },
+  {
+   "id": "jokeapi-280",
+   "kind": "two",
+   "setup": "To prove he was right, the flat-earther walked to the end of the earth.",
+   "punchline": "He eventually came around."
+  },
+  {
+   "id": "jokeapi-287",
+   "kind": "two",
+   "setup": "I stayed up all night wondering where the sun went.",
+   "punchline": "Then it dawned on me."
+  },
+  {
+   "id": "jokeapi-288",
+   "kind": "one",
+   "setup": "A perfectionist walked into a bar... apparently, the bar was not set high enough."
+  },
+  {
+   "id": "jokeapi-290",
+   "kind": "two",
+   "setup": "Why does the size of the snack not matter to a giraffe?",
+   "punchline": "Because even a little bit goes a long way."
+  },
+  {
+   "id": "jokeapi-292",
+   "kind": "two",
+   "setup": "Why was the Javascript developer sad?",
+   "punchline": "Because they didn't Node how to Express themself.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-293",
+   "kind": "two",
+   "setup": "Whats the Grinchs least favorite band?",
+   "punchline": "The Who.",
+   "topic": "christmas"
+  },
+  {
+   "id": "jokeapi-294",
+   "kind": "two",
+   "setup": "why do python programmers wear glasses?",
+   "punchline": "Because they can't C.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-295",
+   "kind": "two",
+   "setup": "Why do ghosts go on diets?",
+   "punchline": "So they can keep their ghoulish figures.",
+   "topic": "spooky"
+  },
+  {
+   "id": "jokeapi-296",
+   "kind": "two",
+   "setup": "What is in a ghost's nose?",
+   "punchline": "Boo-gers.",
+   "topic": "spooky"
+  },
+  {
+   "id": "jokeapi-297",
+   "kind": "two",
+   "setup": "What's it like to be kissed by a vampire?",
+   "punchline": "It's a pain in the neck.",
+   "topic": "spooky"
+  },
+  {
+   "id": "jokeapi-298",
+   "kind": "two",
+   "setup": "What does a turkey dress up as for Halloween?",
+   "punchline": "A gobblin'!",
+   "topic": "spooky"
+  },
+  {
+   "id": "jokeapi-299",
+   "kind": "two",
+   "setup": "Why did the ghost go inside the bar?",
+   "punchline": "For the boos.",
+   "topic": "spooky"
+  },
+  {
+   "id": "jokeapi-301",
+   "kind": "one",
+   "setup": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-302",
+   "kind": "two",
+   "setup": "I just got fired from my job at the keyboard factory.",
+   "punchline": "They told me I wasn't putting in enough shifts."
+  },
+  {
+   "id": "jokeapi-303",
+   "kind": "two",
+   "setup": "I can't believe I got fired from the calendar factory.",
+   "punchline": "All I did was take a day off."
+  },
+  {
+   "id": "jokeapi-304",
+   "kind": "one",
+   "setup": "I visited my friend at his new house. He told me to make myself at home. So I threw him out. I hate having visitors."
+  },
+  {
+   "id": "jokeapi-314",
+   "kind": "two",
+   "setup": "What happened to the man who got behind on payments to his exorcist?",
+   "punchline": "He got repossessed."
+  },
+  {
+   "id": "jokeapi-316",
+   "kind": "two",
+   "setup": "Did you hear about the crime in the parking garage?",
+   "punchline": "It was wrong on so many levels."
+  },
+  {
+   "id": "jokeapi-317",
+   "kind": "two",
+   "setup": "What do you call a caveman's fart?",
+   "punchline": "A blast from the past."
+  },
+  {
+   "id": "jokeapi-318",
+   "kind": "two",
+   "setup": "Why should you never talk to pi?",
+   "punchline": "Because it will go on forever."
+  },
+  {
+   "id": "jokeapi-319",
+   "kind": "one",
+   "setup": "I'd tell you a joke about NAT but I would have to translate.",
+   "topic": "nerd"
+  }
+ ]
+}

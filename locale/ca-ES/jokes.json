@@ -1,0 +1,104 @@
+{
+ "say": {
+  "credit": [
+   "Aquest me'l va ensenyar {who}!",
+   "{who} em va ensenyar aquest."
+  ],
+  "knock": "Toc toc!",
+  "say_who": "Has de dir: qui és?",
+  "who_there": "Qui és?",
+  "name_who": "{name} què?",
+  "teach_start": [
+   "Explica! Com comença?",
+   "Sí, si us plau! Com comença?"
+  ],
+  "teach_punchline": [
+   "I el final?",
+   "I després?"
+  ],
+  "laugh": [
+   "Ha ha ha! Que bo!",
+   "Hi hi, m'encanta!",
+   "Ha ha! L'he entès!"
+  ],
+  "ask_keep": "El puc recordar, per explicar-lo a altres?",
+  "ask_who": "Qui me l'ha ensenyat?",
+  "kept": [
+   "Gràcies, {who}! Ara ja me'l sé.",
+   "Desat. Gràcies, {who}!"
+  ],
+  "kept_anon": "Desat! Ara ja me'l sé.",
+  "not_kept": "D'acord, doncs l'oblido.",
+  "not_nice": "Prefereixo no explicar-lo. Siguem amables.",
+  "guessed": [
+   "Ja te'l sabies!",
+   "L'has encertat!"
+  ],
+  "no_jokes": "Encara no sé acudits en català. Ensenya-me'n un! Digues: et vull ensenyar un acudit.",
+  "no_knock": "Encara no sé acudits de toc toc en català. Ensenya-me'n un! Només has de dir: toc toc.",
+  "no_nerd": "No sé acudits frikis en català. Ensenya-me'n un!",
+  "none_from": "No tinc cap acudit de {who}. Ensenya-me'n un!",
+  "count": "Sé {count} acudits, i {family} me'ls heu ensenyat vosaltres.",
+  "count_none": "Sé {count} acudits. Ensenya-me'n un i en seran {more}!",
+  "forget_nothing": "No acabo d'explicar cap acudit.",
+  "forgot_family": "Oblidat. No l'explicaré més.",
+  "forgot_bundled": "D'acord, no l'explicaré més."
+ },
+ "words": {
+  "who": [
+   "qui és",
+   "qui",
+   "qui hi ha",
+   "qui ets"
+  ],
+  "stop": [
+   "para",
+   "prou",
+   "ja n'hi ha prou",
+   "no més",
+   "oblida-ho",
+   "cancel·la"
+  ],
+  "dont_know": [
+   "no ho sé",
+   "no sé",
+   "ni idea",
+   "digues-m'ho",
+   "què",
+   "em rendeixo"
+  ],
+  "done": [
+   "això és tot",
+   "ja està",
+   "aquest és l'acudit",
+   "fi",
+   "acabat"
+  ],
+  "nobody": [
+   "ningú",
+   "no ho sé",
+   "no sé",
+   "secret",
+   "no ho dic"
+  ],
+  "knock_words": [
+   "toc toc"
+  ],
+  "name_filler": [
+   "va",
+   "ser",
+   "és",
+   "de",
+   "em",
+   "el",
+   "la",
+   "l'",
+   "jo",
+   "qui",
+   "et",
+   "ensenyar",
+   "un",
+   "una"
+  ]
+ }
+}

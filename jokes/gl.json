@@ -1,0 +1,78 @@
+{
+ "jokes": [
+  {
+   "id": "t-76",
+   "kind": "two",
+   "setup": "Cal é a lingua menos falada do mundo?",
+   "punchline": "A lingua de signos.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-94",
+   "kind": "two",
+   "setup": "A miña nai díxome: «Nunca chegarás a nada porque sempre o deixas todo para despois».",
+   "punchline": "Eu díxenlle: «Ah, si? Agarda e verás».",
+   "machine_translated": true
+  },
+  {
+   "id": "t-139",
+   "kind": "one",
+   "setup": "Se vés á clase de iodel, por favor fai unha cola ordenada ordenada ordenada.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-146",
+   "kind": "one",
+   "setup": "Esta mañá fixen o café con bebida enerxética en vez de auga. Xa estaba na autoestrada cando me decatei de que esquecera o coche na casa.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-197",
+   "kind": "one",
+   "setup": "O gato de Schrödinger entra nun bar. E non entra.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-235",
+   "kind": "one",
+   "setup": "Os meus pais criáronme como fillo único. Iso molestaba moitísimo ao meu irmán pequeno.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-241",
+   "kind": "two",
+   "setup": "Que padece Papá Noel se queda atrapado na cheminea?",
+   "punchline": "Claustrofobia!",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-245",
+   "kind": "two",
+   "setup": "Que di «Oh oh oh»?",
+   "punchline": "Papá Noel camiñando cara atrás.",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-255",
+   "kind": "two",
+   "setup": "Por que os gatos son tan bos nos videoxogos?",
+   "punchline": "Porque teñen sete vidas.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-304",
+   "kind": "one",
+   "setup": "Visitei un amigo na súa casa nova. Díxome: «Estás na túa casa». Así que boteino fóra. Odio ter visitas.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-88",
+   "kind": "two",
+   "setup": "Mamá preguntoume onde a ía levar a comer o Día da Nai.",
+   "punchline": "Díxenlle: «Xa temos comida na casa».",
+   "machine_translated": true
+  }
+ ]
+}

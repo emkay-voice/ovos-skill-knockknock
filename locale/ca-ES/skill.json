@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-knockknock.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-knockknock",
+  "package_name": "ovos-skill-knockknock",
+  "pip_spec": "ovos-skill-knockknock",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Toc toc",
+  "description": "Acudits de toc toc i d'altres, explicats com un joc – i ensenya-li els teus: explica-li un acudit i qui te'l va ensenyar, i l'explicarà a altres («aquest me'l va ensenyar la Sofie!»). Funciona sense connexió.",
+  "examples": [
+    "explica'm un acudit",
+    "toc toc",
+    "et vull ensenyar un acudit",
+    "explica'm l'acudit de Sofie",
+    "explica'm un acudit de toc toc",
+    "explica'm un acudit friki",
+    "quants acudits saps?",
+    "oblida aquest acudit"
+  ],
+  "tags": [
+    "emkay",
+    "acudits",
+    "toc toc",
+    "diversió",
+    "família"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-knockknock/main/icon.png"
+}

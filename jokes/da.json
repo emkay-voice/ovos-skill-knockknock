@@ -1,0 +1,78 @@
+{
+ "jokes": [
+  {
+   "id": "t-76",
+   "kind": "two",
+   "setup": "Hvilket sprog er det mindst talte i verden?",
+   "punchline": "Tegnsprog.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-94",
+   "kind": "two",
+   "setup": "Min mor sagde: »Du når aldrig noget, for du udsætter altid tingene.«",
+   "punchline": "Jeg sagde: »Nå? Vent bare og se.«",
+   "machine_translated": true
+  },
+  {
+   "id": "t-139",
+   "kind": "one",
+   "setup": "Hvis du er her til jodlekurset, så stil dig venligst i en pæn pæn pæn kø.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-146",
+   "kind": "one",
+   "setup": "I morges lavede jeg kaffe med energidrik i stedet for vand. Jeg var allerede ude på motorvejen, da jeg opdagede, at jeg havde glemt bilen derhjemme.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-197",
+   "kind": "one",
+   "setup": "Schrödingers kat går ind på en bar. Og gør ikke.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-235",
+   "kind": "one",
+   "setup": "Mine forældre opdrog mig som enebarn. Det irriterede min lillebror helt vildt.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-241",
+   "kind": "two",
+   "setup": "Hvad lider julemanden af, hvis han sidder fast i skorstenen?",
+   "punchline": "Klaustrofobi!",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-245",
+   "kind": "two",
+   "setup": "Hvad siger »Oh oh oh«?",
+   "punchline": "Julemanden, der går baglæns.",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-255",
+   "kind": "two",
+   "setup": "Hvorfor er katte så gode til computerspil?",
+   "punchline": "De har ni liv.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-304",
+   "kind": "one",
+   "setup": "Jeg besøgte en ven i hans nye hus. Han sagde: »Føl dig som hjemme.« Så jeg smed ham ud. Jeg hader at have gæster.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-88",
+   "kind": "two",
+   "setup": "Mor spurgte, hvor jeg ville tage hende med ud at spise på mors dag.",
+   "punchline": "Jeg sagde: »Vi har da mad derhjemme.«",
+   "machine_translated": true
+  }
+ ]
+}

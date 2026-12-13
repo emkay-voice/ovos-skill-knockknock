@@ -1,0 +1,25 @@
+{"utterance": "quants acudits saps", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "quants acudits tens", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "oblida aquest acudit", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "no expliquis més aquest acudit", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "oblida l'últim acudit", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "explica'm l'acudit de Sofie", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "explica'm un acudit de Sofie", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "explica'm l'acudit que et va ensenyar Sofie", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "toc toc", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
+{"utterance": "toc toc toc", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
+{"utterance": "explica'm un acudit de toc toc", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
+{"utterance": "saps un acudit de toc toc", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
+{"utterance": "explica'm un acudit friki", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
+{"utterance": "saps un acudit friki", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
+{"utterance": "et vull ensenyar un acudit", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "puc ensenyar un acudit", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "tinc un acudit per a tu", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "vols sentir un acudit", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "em sé un bon acudit", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "explica'm un acudit", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "explica'ns un acudit", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "saps algun acudits", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "fes me riure", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "digues alguna cosa divertida", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "un altre acudit", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}

@@ -1,0 +1,31 @@
+{"utterance": "hvor mange vittigheder kan du", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "hvor mange vittigheder har du", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "glem den vittighed", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "fortæl ikke den vittighed igen", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "glem den sidste vittighed", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "fortæl mig en vittighed fra Sofie", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "fortæl den vittighed Sofie lærte dig", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "hvilken vittighed lærte Sofie dig", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "fortæl mig vittigheden fra Sofie", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "banke banke", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
+{"utterance": "bank bank", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
+{"utterance": "banke banke banke", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
+{"utterance": "fortæl mig en banke banke vittighed", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
+{"utterance": "kender du en banke banke vittighed", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
+{"utterance": "fortæl en bankebanke vittighed", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
+{"utterance": "fortæl mig en nørd vittighed", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
+{"utterance": "fortæl mig en nørdvittighed", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
+{"utterance": "kender du en nørdvittighed", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
+{"utterance": "jeg vil lære dig en vittighed", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "må jeg lære dig en vittighed", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "jeg har en vittighed til dig", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "vil du høre en vittighed", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "lær en ny vittighed", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "jeg kender en god vittighed", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "fortæl mig en vittighed", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "fortæl en vittighed til", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "kender du en vittigheder", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "få mig til at grine", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "sig noget sjovt", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "fortæl mig noget sjovt", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "en vittighed til", "lang": "da-DK", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}

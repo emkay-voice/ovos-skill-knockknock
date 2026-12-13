@@ -1,0 +1,63 @@
+{
+ "controlpanel": 1,
+ "id": "knockknock",
+ "title": "kk.title",
+ "group": "more",
+ "icon": "controlpanel.svg",
+ "bus": "ovos.knockknock.",
+ "blocks": [
+  {"type": "text", "text": "kk.intro"},
+  {
+   "type": "form",
+   "heading": "kk.teach",
+   "query": "ovos.knockknock.form",
+   "save": {"send": "ovos.knockknock.teach", "label": "kk.teach_button"},
+   "fields": [
+    {"name": "setup", "label": "kk.setup", "type": "text"},
+    {"name": "punchline", "label": "kk.punchline", "type": "text"},
+    {"name": "who", "label": "kk.who", "type": "text"}
+   ]
+  },
+  {
+   "type": "list",
+   "heading": "kk.family",
+   "query": "ovos.knockknock.jokes",
+   "key": "id",
+   "title": "{title}",
+   "text": "{text}",
+   "meta": "{who}",
+   "empty": "kk.family_empty",
+   "refresh": 10,
+   "actions": [{"label": "kk.forget", "send": "ovos.knockknock.forget", "done": "kk.forgotten"}]
+  },
+  {
+   "type": "list",
+   "heading": "kk.blocked",
+   "query": "ovos.knockknock.blocked",
+   "key": "id",
+   "title": "{title}",
+   "text": "{text}",
+   "empty": "kk.blocked_empty",
+   "refresh": 10,
+   "actions": [{"label": "kk.unblock", "send": "ovos.knockknock.unblock", "done": "kk.unblocked"}]
+  },
+  {"type": "text", "heading": "kk.keep", "text": "kk.keep_text"},
+  {
+   "type": "actions",
+   "actions": [
+    {"label": "kk.json_button", "download": "ovos.knockknock.export",
+     "file": {"data": "data", "name": "our-jokes.json", "type": "application/json"}}
+   ]
+  },
+  {"type": "upload", "heading": "kk.import", "send": "ovos.knockknock.import", "accept": [".json"], "max_mb": 5},
+  {
+   "type": "form",
+   "heading": "kk.settings",
+   "save": {"settings": true},
+   "fields": [
+    {"name": "rimshot", "label": "kk.rimshot", "type": "checkbox", "default": true, "hint": "kk.rimshot_hint"},
+    {"name": "nerd", "label": "kk.nerd", "type": "checkbox", "default": false, "hint": "kk.nerd_hint"}
+   ]
+  }
+ ]
+}

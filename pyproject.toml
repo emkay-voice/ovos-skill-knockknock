@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-knockknock"
+version = "0.1.0a1"
+description = "Knock knock and other jokes, told as a game - and add your own: teach it a joke and who taught it. Offline. Made for Emkay, works on any OpenVoiceOS"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "emkay", "jokes", "knock knock", "fun", "kids", "family"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Games/Entertainment",
+]
+dependencies = [
+    "ovos-patient-listening>=0.2.0",
+    "ovos-workshop>=0.0.15,<10.0.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-skill-knockknock"
+Issues = "https://github.com/emkay-voice/ovos-skill-knockknock/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-knockknock/main/icon.png"
+
+[project.entry-points."opm.skill"]
+"ovos-skill-knockknock.emkay-voice" = "ovos_skill_knockknock:KnockKnockSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_knockknock"]
+
+[tool.setuptools.package-dir]
+ovos_skill_knockknock = ""
+
+[tool.setuptools.package-data]
+ovos_skill_knockknock = ["locale/**/*", "jokes/*.json", "*.json", "*.png", "*.svg"]

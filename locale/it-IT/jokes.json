@@ -1,0 +1,107 @@
+{
+ "say": {
+  "credit": [
+   "Questa me l'ha insegnata {who}!",
+   "{who} mi ha insegnato questa."
+  ],
+  "knock": "Toc toc!",
+  "say_who": "Devi dire: chi è?",
+  "who_there": "Chi è?",
+  "name_who": "{name} chi?",
+  "teach_start": [
+   "Racconta! Come comincia?",
+   "Sì, grazie! Come comincia?"
+  ],
+  "teach_punchline": [
+   "E la battuta finale?",
+   "E poi?"
+  ],
+  "laugh": [
+   "Ahahah! Questa è bella!",
+   "Ihih, mi piace!",
+   "Ahah! Ho capito!"
+  ],
+  "ask_keep": "Posso ricordarla, per raccontarla agli altri?",
+  "ask_who": "Chi me l'ha insegnata?",
+  "kept": [
+   "Grazie, {who}! Ora la so.",
+   "Salvata. Grazie, {who}!"
+  ],
+  "kept_anon": "Salvata! Ora la so.",
+  "not_kept": "Va bene, allora la dimentico.",
+  "not_nice": "Preferisco non raccontarla in giro. Restiamo gentili.",
+  "guessed": [
+   "La conoscevi!",
+   "Indovinato!"
+  ],
+  "no_jokes": "Non conosco ancora barzellette in italiano. Insegnamene una! Di': voglio insegnarti una barzelletta.",
+  "no_knock": "Non conosco ancora barzellette toc toc in italiano. Insegnamene una! Basta dire: toc toc.",
+  "no_nerd": "Non conosco barzellette nerd in italiano. Insegnamene una!",
+  "none_from": "Non ho barzellette di {who}. Insegnamene una!",
+  "count": "Conosco {count} barzellette, e {family} me le avete insegnate voi.",
+  "count_none": "Conosco {count} barzellette. Insegnamene una e saranno {more}!",
+  "forget_nothing": "Non ho appena raccontato una barzelletta.",
+  "forgot_family": "Dimenticata. Non la racconterò più.",
+  "forgot_bundled": "Va bene, non la racconterò più."
+ },
+ "words": {
+  "who": [
+   "chi è",
+   "chi",
+   "chi c'è",
+   "chi sei"
+  ],
+  "stop": [
+   "basta",
+   "stop",
+   "fermati",
+   "non più",
+   "lascia perdere",
+   "annulla"
+  ],
+  "dont_know": [
+   "non so",
+   "non lo so",
+   "non ne ho idea",
+   "dimmelo",
+   "cosa",
+   "mi arrendo"
+  ],
+  "done": [
+   "è tutto",
+   "fine",
+   "questa è la barzelletta",
+   "finito",
+   "basta così"
+  ],
+  "nobody": [
+   "nessuno",
+   "non so",
+   "non lo so",
+   "segreto",
+   "non lo dico"
+  ],
+  "knock_words": [
+   "toc toc"
+  ],
+  "name_filler": [
+   "è",
+   "stato",
+   "stata",
+   "era",
+   "da",
+   "me",
+   "mio",
+   "mia",
+   "il",
+   "la",
+   "io",
+   "che",
+   "ti",
+   "ha",
+   "insegnato",
+   "un",
+   "una"
+  ]
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "say": {
+  "credit": [
+   "Den habe ich von {who}!",
+   "{who} hat mir den beigebracht."
+  ],
+  "knock": "Klopf klopf!",
+  "say_who": "Du sagst: Wer ist da?",
+  "who_there": "Wer ist da?",
+  "name_who": "{name} wer?",
+  "teach_start": [
+   "Erzähl! Wie fängt er an?",
+   "Ja, bitte! Wie fängt er an?"
+  ],
+  "teach_punchline": [
+   "Und die Pointe?",
+   "Und dann?"
+  ],
+  "laugh": [
+   "Hahaha! Der ist gut!",
+   "Hihi, der gefällt mir!",
+   "Haha! Verstanden!"
+  ],
+  "ask_keep": "Darf ich mir den merken, damit ich ihn anderen erzählen kann?",
+  "ask_who": "Wer hat mir den beigebracht?",
+  "kept": [
+   "Danke, {who}! Jetzt kenne ich ihn.",
+   "Gemerkt. Danke, {who}!"
+  ],
+  "kept_anon": "Gemerkt! Jetzt kenne ich ihn.",
+  "not_kept": "Okay, dann vergesse ich ihn wieder.",
+  "not_nice": "Den erzähle ich lieber nicht weiter. Bleiben wir freundlich.",
+  "guessed": [
+   "Du kanntest ihn!",
+   "Den wusstest du!"
+  ],
+  "no_jokes": "Ich kenne noch keine Witze auf Deutsch. Bring mir einen bei! Sag: Ich will dir einen Witz beibringen.",
+  "no_knock": "Ich kenne noch keine Klopf-klopf-Witze auf Deutsch. Bring mir einen bei! Sag einfach: Klopf klopf.",
+  "no_nerd": "Ich kenne keine Nerd-Witze auf Deutsch. Bring mir einen bei!",
+  "none_from": "Ich habe keinen Witz von {who}. Bring mir einen bei!",
+  "count": "Ich kenne {count} Witze, und {family} davon habt ihr mir beigebracht.",
+  "count_none": "Ich kenne {count} Witze. Bring mir einen bei, dann sind es {more}!",
+  "forget_nothing": "Ich habe gerade keinen Witz erzählt.",
+  "forgot_family": "Vergessen. Den erzähle ich nicht mehr.",
+  "forgot_bundled": "Okay, den erzähle ich nicht wieder."
+ },
+ "words": {
+  "who": [
+   "wer ist da",
+   "wer da",
+   "wer",
+   "wer ist das"
+  ],
+  "stop": [
+   "stopp",
+   "stop",
+   "genug",
+   "nicht mehr",
+   "vergiss es",
+   "abbrechen"
+  ],
+  "dont_know": [
+   "weiß nicht",
+   "ich weiß nicht",
+   "keine ahnung",
+   "sag es",
+   "was",
+   "ich gebe auf"
+  ],
+  "done": [
+   "das war's",
+   "das wars",
+   "das ist alles",
+   "ende",
+   "fertig"
+  ],
+  "nobody": [
+   "niemand",
+   "weiß nicht",
+   "ich weiß nicht",
+   "geheim",
+   "verrate ich nicht"
+  ],
+  "knock_words": [
+   "klopf klopf"
+  ],
+  "name_filler": [
+   "das",
+   "war",
+   "ist",
+   "von",
+   "mir",
+   "mein",
+   "meine",
+   "der",
+   "die",
+   "ich",
+   "hat",
+   "dir",
+   "ein",
+   "eine"
+  ]
+ }
+}

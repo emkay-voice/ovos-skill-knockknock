@@ -1,0 +1,23 @@
+{"utterance": "zenbat txiste dakizkizu", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "zenbat txiste dituzu", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "ahaztu txiste hori", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "ez kontatu gehiago txiste hori", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "ahaztu azken txistea", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "kontatu Sofiek irakatsi zizun txistea", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "toc toc", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
+{"utterance": "toc toc toc", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
+{"utterance": "kontatu toc toc txiste bat", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
+{"utterance": "badakizu toc toc txiste bat", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
+{"utterance": "kontatu friki txiste bat", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
+{"utterance": "badakizu txiste friki bat", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
+{"utterance": "txiste bat irakatsi nahi dizut", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "txiste bat irakats diezazuket", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "txiste bat daukat zuretzat", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "txiste bat entzun nahi duzu", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "txiste on bat badakit", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "kontatu txiste bat", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "esan txiste bat", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "badakizu txisterik", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "barre eragin iezadazu", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "esan zerbait barregarria", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "beste txiste bat", "lang": "eu-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}

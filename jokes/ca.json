@@ -1,0 +1,78 @@
+{
+ "jokes": [
+  {
+   "id": "t-76",
+   "kind": "two",
+   "setup": "Quina és la llengua menys parlada del món?",
+   "punchline": "La llengua de signes.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-94",
+   "kind": "two",
+   "setup": "La meva mare em va dir: «No arribaràs mai a res perquè sempre ho deixes tot per a més tard».",
+   "punchline": "Li vaig dir: «Ah, sí? Espera't i veuràs».",
+   "machine_translated": true
+  },
+  {
+   "id": "t-139",
+   "kind": "one",
+   "setup": "Si veniu a la classe de iodel, feu una cua ordenada ordenada ordenada, si us plau.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-146",
+   "kind": "one",
+   "setup": "Aquest matí he fet el cafè amb beguda energètica en lloc d'aigua. Ja era a l'autopista quan m'he adonat que m'havia deixat el cotxe a casa.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-197",
+   "kind": "one",
+   "setup": "El gat de Schrödinger entra en un bar. I no hi entra.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-235",
+   "kind": "one",
+   "setup": "Els meus pares em van criar com a fill únic. Això molestava moltíssim el meu germà petit.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-241",
+   "kind": "two",
+   "setup": "Què pateix el Pare Noel si es queda encallat a la xemeneia?",
+   "punchline": "Claustrofòbia!",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-245",
+   "kind": "two",
+   "setup": "Què diu «Oh oh oh»?",
+   "punchline": "El Pare Noel caminant enrere.",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-255",
+   "kind": "two",
+   "setup": "Per què els gats són tan bons als videojocs?",
+   "punchline": "Perquè tenen set vides.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-304",
+   "kind": "one",
+   "setup": "Vaig visitar un amic a la seva casa nova. Em va dir: «Fes com si fossis a casa teva». Així que el vaig fer fora. Odio tenir visites.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-88",
+   "kind": "two",
+   "setup": "La mare em va preguntar on la portaria a dinar el Dia de la Mare.",
+   "punchline": "Li vaig dir: «Ja tenim menjar a casa».",
+   "machine_translated": true
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-knockknock.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-knockknock",
+  "package_name": "ovos-skill-knockknock",
+  "pip_spec": "ovos-skill-knockknock",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Toc toc",
+  "description": "Barzellette toc toc e altre, raccontate come un gioco – e insegnagli le tue: raccontagli una barzelletta e chi te l'ha insegnata, e la racconterà ad altri («questa me l'ha insegnata Sofie!»). Funziona offline.",
+  "examples": [
+    "raccontami una barzelletta",
+    "toc toc",
+    "voglio insegnarti una barzelletta",
+    "raccontami la barzelletta di Sofie",
+    "raccontami una barzelletta toc toc",
+    "raccontami una barzelletta nerd",
+    "quante barzellette conosci?",
+    "dimentica quella barzelletta"
+  ],
+  "tags": [
+    "emkay",
+    "barzellette",
+    "toc toc",
+    "divertimento",
+    "famiglia"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-knockknock/main/icon.png"
+}

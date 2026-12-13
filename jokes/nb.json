@@ -1,0 +1,78 @@
+{
+ "jokes": [
+  {
+   "id": "t-76",
+   "kind": "two",
+   "setup": "Hvilket språk er det minst snakkede i verden?",
+   "punchline": "Tegnspråk.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-94",
+   "kind": "two",
+   "setup": "Mamma sa: «Du får aldri gjort noe, for du utsetter alltid ting.»",
+   "punchline": "Jeg sa: «Jaså? Bare vent og se.»",
+   "machine_translated": true
+  },
+  {
+   "id": "t-139",
+   "kind": "one",
+   "setup": "Hvis du er her for joddlekurset, vennligst still deg i en pen pen pen kø.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-146",
+   "kind": "one",
+   "setup": "I morges laget jeg kaffe med energidrikk i stedet for vann. Jeg var allerede på motorveien da jeg oppdaget at jeg hadde glemt bilen hjemme.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-197",
+   "kind": "one",
+   "setup": "Schrödingers katt går inn på en bar. Og gjør det ikke.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-235",
+   "kind": "one",
+   "setup": "Foreldrene mine oppdro meg som enebarn. Det irriterte lillebroren min veldig.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-241",
+   "kind": "two",
+   "setup": "Hva lider julenissen av hvis han sitter fast i pipa?",
+   "punchline": "Klaustrofobi!",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-245",
+   "kind": "two",
+   "setup": "Hva sier «Oh oh oh»?",
+   "punchline": "Julenissen som går baklengs.",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-255",
+   "kind": "two",
+   "setup": "Hvorfor er katter så flinke til dataspill?",
+   "punchline": "De har ni liv.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-304",
+   "kind": "one",
+   "setup": "Jeg besøkte en venn i det nye huset hans. Han sa: «Føl deg som hjemme.» Så jeg kastet ham ut. Jeg hater å ha gjester.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-88",
+   "kind": "two",
+   "setup": "Mamma spurte hvor jeg skulle ta henne med ut og spise på morsdagen.",
+   "punchline": "Jeg sa: «Vi har jo mat hjemme.»",
+   "machine_translated": true
+  }
+ ]
+}

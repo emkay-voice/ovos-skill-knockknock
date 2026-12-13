@@ -1,0 +1,25 @@
+{"utterance": "cuántos chistes sabes", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "cuántos chistes tienes", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "olvida ese chiste", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "no cuentes más ese chiste", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "olvida el último chiste", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "cuéntame el chiste de Sofie", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "cuéntame un chiste de Sofie", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "cuéntame el chiste que te enseñó Sofie", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "toc toc", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
+{"utterance": "toc toc toc", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
+{"utterance": "cuéntame un chiste de toc toc", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
+{"utterance": "sabes un chiste de toc toc", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
+{"utterance": "cuéntame un chiste friki", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
+{"utterance": "sabes un chiste friki", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
+{"utterance": "quiero enseñarte un chiste", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "puedo enseñar un chiste", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "tengo un chiste para ti", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "quieres oír un chiste", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "me sé un buen chiste", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "cuéntame un chiste", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "cuéntanos un chiste", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "sabes algún chistes", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "hazme reír", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "di algo gracioso", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "otro chiste", "lang": "es-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}

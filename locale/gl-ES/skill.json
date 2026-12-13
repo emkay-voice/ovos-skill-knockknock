@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-knockknock.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-knockknock",
+  "package_name": "ovos-skill-knockknock",
+  "pip_spec": "ovos-skill-knockknock",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Toc toc",
+  "description": "Chistes de toc toc e outros, contados coma un xogo – e ensínalle os teus: cóntalle un chiste e quen cho ensinou, e contarallo a outros («este ensinoumo Sofie!»). Funciona sen conexión.",
+  "examples": [
+    "cóntame un chiste",
+    "toc toc",
+    "quero ensinarche un chiste",
+    "cóntame o chiste de Sofie",
+    "cóntame un chiste de toc toc",
+    "cóntame un chiste friki",
+    "cantos chistes sabes?",
+    "esquece ese chiste"
+  ],
+  "tags": [
+    "emkay",
+    "chistes",
+    "toc toc",
+    "diversión",
+    "familia"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-knockknock/main/icon.png"
+}

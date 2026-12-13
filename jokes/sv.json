@@ -1,0 +1,78 @@
+{
+ "jokes": [
+  {
+   "id": "t-76",
+   "kind": "two",
+   "setup": "Vilket språk är det minst talade i världen?",
+   "punchline": "Teckenspråk.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-94",
+   "kind": "two",
+   "setup": "Mamma sa: ”Du får aldrig något gjort, för du skjuter alltid upp saker.”",
+   "punchline": "Jag sa: ”Jaså? Vänta bara.”",
+   "machine_translated": true
+  },
+  {
+   "id": "t-139",
+   "kind": "one",
+   "setup": "Om du är här för joddlingskursen, ställ dig i en prydlig prydlig prydlig kö.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-146",
+   "kind": "one",
+   "setup": "I morse gjorde jag kaffe med energidryck i stället för vatten. Jag var redan ute på motorvägen när jag märkte att jag hade glömt bilen hemma.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-197",
+   "kind": "one",
+   "setup": "Schrödingers katt går in på en bar. Och gör det inte.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-235",
+   "kind": "one",
+   "setup": "Mina föräldrar uppfostrade mig som enda barn. Det irriterade min lillebror jättemycket.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-241",
+   "kind": "two",
+   "setup": "Vad lider tomten av om han fastnar i skorstenen?",
+   "punchline": "Klaustrofobi!",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-245",
+   "kind": "two",
+   "setup": "Vad säger ”Oh oh oh”?",
+   "punchline": "Tomten som går baklänges.",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-255",
+   "kind": "two",
+   "setup": "Varför är katter så bra på datorspel?",
+   "punchline": "De har nio liv.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-304",
+   "kind": "one",
+   "setup": "Jag hälsade på en kompis i hans nya hus. Han sa: ”Känn dig som hemma.” Så jag kastade ut honom. Jag hatar att ha gäster.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-88",
+   "kind": "two",
+   "setup": "Mamma frågade vart jag skulle ta med henne och äta på mors dag.",
+   "punchline": "Jag sa: ”Vi har ju mat hemma.”",
+   "machine_translated": true
+  }
+ ]
+}

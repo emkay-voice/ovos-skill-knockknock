@@ -1,0 +1,37 @@
+{
+ "say": {
+  "credit": ["This one's from {who}!", "{who} taught me this one."],
+  "knock": "Knock knock!",
+  "say_who": "You say: who's there?",
+  "who_there": "Who's there?",
+  "name_who": "{name} who?",
+  "teach_start": ["Go on! How does it start?", "Yes please! How does it start?"],
+  "teach_punchline": ["And the punchline?", "And then?"],
+  "laugh": ["Ha ha ha! That's a good one!", "Hee hee, I like it!", "Ha ha! I get it!"],
+  "ask_keep": "Can I keep that one, so I can tell it to others?",
+  "ask_who": "Who taught me that one?",
+  "kept": ["Thanks, {who}! Now I know it.", "Got it. Thanks, {who}!"],
+  "kept_anon": "Got it! Now I know it.",
+  "not_kept": "Okay, I'll forget it again.",
+  "not_nice": "I'd rather not pass that one on. Let's keep it friendly.",
+  "guessed": ["You knew it!", "You got it!"],
+  "no_jokes": "I don't know any jokes in this language yet. Teach me one! Say: I want to teach you a joke.",
+  "no_knock": "I don't know any knock knock jokes yet. Teach me one! Just say: knock knock.",
+  "no_nerd": "I don't know any nerd jokes in this language. Teach me one!",
+  "none_from": "I don't have a joke from {who}. Teach me one!",
+  "count": "I know {count} jokes, and {family} of them you taught me.",
+  "count_none": "I know {count} jokes. Teach me one, and it'll be {more}!",
+  "forget_nothing": "I haven't told a joke just now.",
+  "forgot_family": "Forgotten. I won't tell that one any more.",
+  "forgot_bundled": "Okay, I won't tell that one again."
+ },
+ "words": {
+  "who": ["who's there", "who is there", "who", "who is it"],
+  "stop": ["stop", "enough", "no more", "never mind", "cancel"],
+  "dont_know": ["don't know", "i don't know", "no idea", "tell me", "what", "i give up"],
+  "done": ["that's it", "that was it", "that's the joke", "the end", "done"],
+  "nobody": ["nobody", "no one", "don't know", "i don't know", "secret", "i won't say"],
+  "knock_words": ["knock knock"],
+  "name_filler": ["it", "was", "is", "it's", "from", "me", "my", "the", "that", "this", "one", "i", "did", "taught", "you", "by", "a"]
+ }
+}

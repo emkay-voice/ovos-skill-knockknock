@@ -1,0 +1,44 @@
+"""Every language has every text, with the same {fields}, and the files OVOS reads."""
+import re
+
+from conftest import LANGS, ROOT, load
+
+FIELD = re.compile(r"\{(\w+)\}")
+INTENTS = ["tell", "knock_tell", "nerd", "from", "teach", "knock", "count", "forget"]
+
+
+def fields(value):
+    texts = value if isinstance(value, list) else [value]
+    return [set(FIELD.findall(t)) for t in texts]
+
+
+def test_languages_are_emkays():
+    assert LANGS == ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES",
+                     "it-IT", "nb-NO", "nl-NL", "pt-BR", "pt-PT", "sv-SE"]
+
+
+def test_every_language_has_every_text():
+    en = load(ROOT / "locale/en-US/jokes.json")
+    panel = load(ROOT / "locale/en-US/controlpanel.json")
+    for lang in LANGS:
+        texts = load(ROOT / f"locale/{lang}/jokes.json")
+        for part in ("say", "words"):
+            assert set(texts[part]) == set(en[part]), (lang, part)
+        for key, value in en["say"].items():
+            want = fields(value)[0]
+            assert all(f == want for f in fields(texts["say"][key])), (lang, key)
+        assert set(load(ROOT / f"locale/{lang}/controlpanel.json")) == set(panel), lang
+        for intent in INTENTS:
+            lines = (ROOT / f"locale/{lang}/{intent}.intent").read_text(encoding="utf-8").split("\n")
+            assert [l for l in lines if l.strip()], (lang, intent)
+        skill = load(ROOT / f"locale/{lang}/skill.json")
+        assert skill["skill_id"] == "ovos-skill-knockknock.emkay-voice" and skill["examples"]
+
+
+def test_golden_utterances():
+    import json
+    for lang in LANGS:
+        rows = [json.loads(l) for l in (ROOT / f"test/end2end/golden_utterances_{lang}.jsonl")
+                .read_text(encoding="utf-8").splitlines() if l.strip()]
+        assert rows, lang
+        assert {r["intent_label"] for r in rows} >= {f"{i}.intent" for i in ("tell", "knock", "teach")}, lang

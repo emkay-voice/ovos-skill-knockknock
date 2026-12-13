@@ -1,0 +1,78 @@
+{
+ "jokes": [
+  {
+   "id": "t-76",
+   "kind": "two",
+   "setup": "Zein da munduan gutxien hitz egiten den hizkuntza?",
+   "punchline": "Zeinu hizkuntza.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-94",
+   "kind": "two",
+   "setup": "Amak esan zidan: «Ez zara inoiz ezer izango, beti dena atzeratzen duzulako».",
+   "punchline": "Nik esan nion: «Bai? Itxaron eta ikusiko duzu».",
+   "machine_translated": true
+  },
+  {
+   "id": "t-139",
+   "kind": "one",
+   "setup": "Jodel klaserako bazatoz, mesedez egin ilara txukun txukun txukun bat.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-146",
+   "kind": "one",
+   "setup": "Gaur goizean kafea edari energetikoarekin egin dut urarekin egin beharrean. Autobidean nengoen jada etxean autoa ahaztu nuela konturatu nintzenean.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-197",
+   "kind": "one",
+   "setup": "Schrödingerren katua taberna batean sartzen da. Eta ez da sartzen.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-235",
+   "kind": "one",
+   "setup": "Gurasoek seme bakar gisa hezi ninduten. Horrek asko haserretzen zuen nire anaia txikia.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-241",
+   "kind": "two",
+   "setup": "Zer gaixotasun du Olentzerok tximinian trabatuta geratzen bada?",
+   "punchline": "Klaustrofobia!",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-245",
+   "kind": "two",
+   "setup": "Zerk esaten du «Oh oh oh»?",
+   "punchline": "Bizkarrez dabilen Olentzerok.",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-255",
+   "kind": "two",
+   "setup": "Zergatik dira katuak hain onak bideojokoetan?",
+   "punchline": "Zazpi bizitza dituztelako.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-304",
+   "kind": "one",
+   "setup": "Lagun bat bisitatu nuen bere etxe berrian. Esan zidan: «Zaude zure etxean bezala». Beraz, kanpora bota nuen. Gorroto dut bisitak izatea.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-88",
+   "kind": "two",
+   "setup": "Amak galdetu zidan Ama Egunean nora eramango nuen jatera.",
+   "punchline": "Esan nion: «Etxean badugu janaria».",
+   "machine_translated": true
+  }
+ ]
+}

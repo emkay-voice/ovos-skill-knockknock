@@ -1,0 +1,78 @@
+{
+ "jokes": [
+  {
+   "id": "t-76",
+   "kind": "two",
+   "setup": "Wat is de minst gesproken taal ter wereld?",
+   "punchline": "Gebarentaal.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-94",
+   "kind": "two",
+   "setup": "Mijn moeder zei: ‘Er komt nooit iets van je, want je stelt alles altijd uit.’",
+   "punchline": "Ik zei: ‘O ja? Wacht maar af.’",
+   "machine_translated": true
+  },
+  {
+   "id": "t-139",
+   "kind": "one",
+   "setup": "Als u hier bent voor de jodelles, sluit dan netjes netjes netjes aan in de rij.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-146",
+   "kind": "one",
+   "setup": "Vanochtend zette ik koffie met energiedrank in plaats van water. Ik zat al op de snelweg toen ik merkte dat ik mijn auto thuis was vergeten.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-197",
+   "kind": "one",
+   "setup": "De kat van Schrödinger loopt een café binnen. En niet.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-235",
+   "kind": "one",
+   "setup": "Mijn ouders hebben me opgevoed als enig kind. Daar ergerde mijn kleine broertje zich enorm aan.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-241",
+   "kind": "two",
+   "setup": "Waar heeft de kerstman last van als hij vastzit in de schoorsteen?",
+   "punchline": "Claustrofobie!",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-245",
+   "kind": "two",
+   "setup": "Wat zegt ‘Oh oh oh’?",
+   "punchline": "De kerstman die achteruit loopt.",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-255",
+   "kind": "two",
+   "setup": "Waarom zijn katten zo goed in videogames?",
+   "punchline": "Ze hebben negen levens.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-304",
+   "kind": "one",
+   "setup": "Ik ging op bezoek bij een vriend in zijn nieuwe huis. Hij zei: ‘Doe alsof je thuis bent.’ Dus ik gooide hem eruit. Ik heb een hekel aan bezoek.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-88",
+   "kind": "two",
+   "setup": "Mama vroeg waar ik haar mee uit eten zou nemen op Moederdag.",
+   "punchline": "Ik zei: ‘We hebben thuis toch eten.’",
+   "machine_translated": true
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-knockknock.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-knockknock",
+  "package_name": "ovos-skill-knockknock",
+  "pip_spec": "ovos-skill-knockknock",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Toc toc",
+  "description": "Toc toc txisteak eta beste batzuk, joko gisa kontatuak – eta irakatsi zureak: kontatu txiste bat eta nork irakatsi zizun, eta besteei kontatuko die («hau Sofiek irakatsi zidan!»). Konexiorik gabe dabil.",
+  "examples": [
+    "kontatu txiste bat",
+    "toc toc",
+    "txiste bat irakatsi nahi dizut",
+    "kontatu Sofiek irakatsi zizun txistea",
+    "kontatu toc toc txiste bat",
+    "kontatu txiste friki bat",
+    "zenbat txiste dakizkizu?",
+    "ahaztu txiste hori"
+  ],
+  "tags": [
+    "emkay",
+    "txisteak",
+    "toc toc",
+    "dibertsioa",
+    "familia"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-knockknock/main/icon.png"
+}

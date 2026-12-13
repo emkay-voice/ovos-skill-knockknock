@@ -1,0 +1,105 @@
+{
+ "say": {
+  "credit": [
+   "Este ensinoumo {who}!",
+   "{who} ensinoume este."
+  ],
+  "knock": "Toc toc!",
+  "say_who": "Tes que dicir: quen é?",
+  "who_there": "Quen é?",
+  "name_who": "{name} que?",
+  "teach_start": [
+   "Conta! Como comeza?",
+   "Si, por favor! Como comeza?"
+  ],
+  "teach_punchline": [
+   "E o remate?",
+   "E despois?"
+  ],
+  "laugh": [
+   "Ha ha ha! Que bo!",
+   "Hi hi, encántame!",
+   "Ha ha! Entendino!"
+  ],
+  "ask_keep": "Podo lembralo para contarllo a outros?",
+  "ask_who": "Quen mo ensinou?",
+  "kept": [
+   "Grazas, {who}! Agora xa o sei.",
+   "Gardado. Grazas, {who}!"
+  ],
+  "kept_anon": "Gardado! Agora xa o sei.",
+  "not_kept": "Vale, entón esquézoo.",
+  "not_nice": "Prefiro non contalo. Mellor sexamos amables.",
+  "guessed": [
+   "Xa o sabías!",
+   "Acertaches!"
+  ],
+  "no_jokes": "Aínda non sei chistes en galego. Ensíname un! Di: quero ensinarche un chiste.",
+  "no_knock": "Aínda non sei chistes de toc toc en galego. Ensíname un! Só di: toc toc.",
+  "no_nerd": "Non sei chistes frikis en galego. Ensíname un!",
+  "none_from": "Non teño ningún chiste de {who}. Ensíname un!",
+  "count": "Sei {count} chistes, e {family} ensináchesmos vós.",
+  "count_none": "Sei {count} chistes. Ensíname un e serán {more}!",
+  "forget_nothing": "Non acabo de contar ningún chiste.",
+  "forgot_family": "Esquecido. Non o volverei contar.",
+  "forgot_bundled": "Vale, non o volverei contar."
+ },
+ "words": {
+  "who": [
+   "quen é",
+   "quen",
+   "quen está aí",
+   "quen es"
+  ],
+  "stop": [
+   "para",
+   "abonda",
+   "xa está ben",
+   "non máis",
+   "esquéceo",
+   "cancela"
+  ],
+  "dont_know": [
+   "non sei",
+   "non o sei",
+   "nin idea",
+   "dimo",
+   "que",
+   "ríndome"
+  ],
+  "done": [
+   "iso é todo",
+   "xa está",
+   "ese é o chiste",
+   "fin",
+   "rematado"
+  ],
+  "nobody": [
+   "ninguén",
+   "non sei",
+   "non o sei",
+   "segredo",
+   "non o digo"
+  ],
+  "knock_words": [
+   "toc toc"
+  ],
+  "name_filler": [
+   "foi",
+   "é",
+   "era",
+   "de",
+   "me",
+   "meu",
+   "miña",
+   "o",
+   "a",
+   "eu",
+   "quen",
+   "che",
+   "ensinou",
+   "un",
+   "unha"
+  ]
+ }
+}

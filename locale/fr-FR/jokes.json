@@ -1,0 +1,105 @@
+{
+ "say": {
+  "credit": [
+   "Celle-ci, je la tiens de {who} !",
+   "{who} m'a appris celle-ci."
+  ],
+  "knock": "Toc toc !",
+  "say_who": "Tu dois dire : qui est là ?",
+  "who_there": "Qui est là ?",
+  "name_who": "{name} qui ?",
+  "teach_start": [
+   "Raconte ! Comment elle commence ?",
+   "Oui, s'il te plaît ! Comment elle commence ?"
+  ],
+  "teach_punchline": [
+   "Et la chute ?",
+   "Et ensuite ?"
+  ],
+  "laugh": [
+   "Ha ha ha ! Elle est bonne !",
+   "Hi hi, j'adore !",
+   "Ha ha ! J'ai compris !"
+  ],
+  "ask_keep": "Je peux la retenir, pour la raconter aux autres ?",
+  "ask_who": "Qui me l'a apprise ?",
+  "kept": [
+   "Merci, {who} ! Maintenant je la connais.",
+   "Retenue. Merci, {who} !"
+  ],
+  "kept_anon": "Retenue ! Maintenant je la connais.",
+  "not_kept": "D'accord, je l'oublie.",
+  "not_nice": "Je préfère ne pas la répéter. Restons gentils.",
+  "guessed": [
+   "Tu la connaissais !",
+   "Tu as trouvé !"
+  ],
+  "no_jokes": "Je ne connais pas encore de blagues en français. Apprends-m'en une ! Dis : je veux t'apprendre une blague.",
+  "no_knock": "Je ne connais pas encore de blagues toc toc en français. Apprends-m'en une ! Dis simplement : toc toc.",
+  "no_nerd": "Je ne connais pas de blagues de geek en français. Apprends-m'en une !",
+  "none_from": "Je n'ai pas de blague de {who}. Apprends-m'en une !",
+  "count": "Je connais {count} blagues, et vous m'en avez appris {family}.",
+  "count_none": "Je connais {count} blagues. Apprends-m'en une, et ça fera {more} !",
+  "forget_nothing": "Je n'ai pas raconté de blague à l'instant.",
+  "forgot_family": "Oubliée. Je ne la raconterai plus.",
+  "forgot_bundled": "D'accord, je ne la raconterai plus."
+ },
+ "words": {
+  "who": [
+   "qui est là",
+   "qui est-ce",
+   "qui",
+   "c'est qui"
+  ],
+  "stop": [
+   "stop",
+   "arrête",
+   "assez",
+   "plus maintenant",
+   "laisse tomber",
+   "annule"
+  ],
+  "dont_know": [
+   "sais pas",
+   "je ne sais pas",
+   "aucune idée",
+   "dis le",
+   "quoi",
+   "j'abandonne"
+  ],
+  "done": [
+   "c'est tout",
+   "c'était tout",
+   "c'est la blague",
+   "fini",
+   "terminé"
+  ],
+  "nobody": [
+   "personne",
+   "sais pas",
+   "je ne sais pas",
+   "secret",
+   "je ne dirai pas"
+  ],
+  "knock_words": [
+   "toc toc"
+  ],
+  "name_filler": [
+   "c'est",
+   "c'était",
+   "est",
+   "de",
+   "moi",
+   "mon",
+   "ma",
+   "la",
+   "le",
+   "je",
+   "qui",
+   "t'a",
+   "appris",
+   "un",
+   "une"
+  ]
+ }
+}

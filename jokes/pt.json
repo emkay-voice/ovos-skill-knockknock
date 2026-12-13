@@ -1,0 +1,78 @@
+{
+ "jokes": [
+  {
+   "id": "t-76",
+   "kind": "two",
+   "setup": "Qual é a língua menos falada do mundo?",
+   "punchline": "A língua gestual.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-94",
+   "kind": "two",
+   "setup": "A minha mãe disse: «Nunca vais ser nada, porque deixas sempre tudo para depois».",
+   "punchline": "Eu disse: «Ah, é? Espera e vais ver».",
+   "machine_translated": true
+  },
+  {
+   "id": "t-139",
+   "kind": "one",
+   "setup": "Se veio para a aula de iodel, faça por favor uma fila ordenada ordenada ordenada.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-146",
+   "kind": "one",
+   "setup": "Hoje de manhã fiz o café com bebida energética em vez de água. Já estava na autoestrada quando percebi que me tinha esquecido do carro em casa.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-197",
+   "kind": "one",
+   "setup": "O gato de Schrödinger entra num bar. E não entra.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-235",
+   "kind": "one",
+   "setup": "Os meus pais criaram-me como filho único. Isso irritava imenso o meu irmão mais novo.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-241",
+   "kind": "two",
+   "setup": "De que sofre o Pai Natal se ficar preso na chaminé?",
+   "punchline": "De claustrofobia!",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-245",
+   "kind": "two",
+   "setup": "O que é que diz «Oh oh oh»?",
+   "punchline": "O Pai Natal a andar para trás.",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-255",
+   "kind": "two",
+   "setup": "Porque é que os gatos são tão bons em videojogos?",
+   "punchline": "Porque têm sete vidas.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-304",
+   "kind": "one",
+   "setup": "Visitei um amigo na casa nova dele. Ele disse: «Faz como se estivesses em casa». Então pus-o na rua. Detesto ter visitas.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-88",
+   "kind": "two",
+   "setup": "A mãe perguntou-me onde a ia levar a comer no Dia da Mãe.",
+   "punchline": "Eu disse: «Já temos comida em casa».",
+   "machine_translated": true
+  }
+ ]
+}

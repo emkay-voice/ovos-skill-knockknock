@@ -1,0 +1,103 @@
+{
+ "say": {
+  "credit": [
+   "Det här har jag från {who}!",
+   "{who} lärde mig det här."
+  ],
+  "knock": "Knack knack!",
+  "say_who": "Du ska säga: vem där?",
+  "who_there": "Vem där?",
+  "name_who": "{name} vem?",
+  "teach_start": [
+   "Berätta! Hur börjar det?",
+   "Ja tack! Hur börjar det?"
+  ],
+  "teach_punchline": [
+   "Och vad är poängen?",
+   "Och sen?"
+  ],
+  "laugh": [
+   "Hahaha! Det var bra!",
+   "Hihi, det gillar jag!",
+   "Haha! Det fattade jag!"
+  ],
+  "ask_keep": "Får jag komma ihåg det, så jag kan berätta det för andra?",
+  "ask_who": "Vem lärde mig det?",
+  "kept": [
+   "Tack, {who}! Nu kan jag det.",
+   "Sparat. Tack, {who}!"
+  ],
+  "kept_anon": "Sparat! Nu kan jag det.",
+  "not_kept": "Okej, då glömmer jag det igen.",
+  "not_nice": "Det vill jag helst inte berätta vidare. Vi håller det snällt.",
+  "guessed": [
+   "Du kunde det!",
+   "Det visste du!"
+  ],
+  "no_jokes": "Jag kan inga skämt på svenska än. Lär mig ett! Säg: jag vill lära dig ett skämt.",
+  "no_knock": "Jag kan inga knack knack-skämt på svenska än. Lär mig ett! Säg bara: knack knack.",
+  "no_nerd": "Jag kan inga nördskämt på svenska. Lär mig ett!",
+  "none_from": "Jag har inget skämt från {who}. Lär mig ett!",
+  "count": "Jag kan {count} skämt, och {family} av dem har ni lärt mig.",
+  "count_none": "Jag kan {count} skämt. Lär mig ett, så blir det {more}!",
+  "forget_nothing": "Jag har inte berättat något skämt just nu.",
+  "forgot_family": "Glömt. Det berättar jag inte mer.",
+  "forgot_bundled": "Okej, det berättar jag inte igen."
+ },
+ "words": {
+  "who": [
+   "vem där",
+   "vem är där",
+   "vem",
+   "vem är det"
+  ],
+  "stop": [
+   "stopp",
+   "sluta",
+   "nog",
+   "inte mer",
+   "glöm det",
+   "avbryt"
+  ],
+  "dont_know": [
+   "vet inte",
+   "jag vet inte",
+   "ingen aning",
+   "säg det",
+   "vad",
+   "jag ger upp"
+  ],
+  "done": [
+   "det var det",
+   "det är det",
+   "slut",
+   "klart"
+  ],
+  "nobody": [
+   "ingen",
+   "vet inte",
+   "jag vet inte",
+   "hemligt",
+   "det säger jag inte"
+  ],
+  "knock_words": [
+   "knack knack"
+  ],
+  "name_filler": [
+   "det",
+   "var",
+   "är",
+   "från",
+   "mig",
+   "min",
+   "mitt",
+   "den",
+   "jag",
+   "lärde",
+   "dig",
+   "av",
+   "en",
+   "som"
+  ]
+ }
+}

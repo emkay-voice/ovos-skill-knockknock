@@ -1,0 +1,102 @@
+{
+ "say": {
+  "credit": [
+   "Denne har jeg fra {who}!",
+   "{who} lærte meg denne."
+  ],
+  "knock": "Bank bank!",
+  "say_who": "Du skal si: hvem der?",
+  "who_there": "Hvem der?",
+  "name_who": "{name} hvem?",
+  "teach_start": [
+   "Fortell! Hvordan begynner den?",
+   "Ja takk! Hvordan begynner den?"
+  ],
+  "teach_punchline": [
+   "Og hva er poenget?",
+   "Og så?"
+  ],
+  "laugh": [
+   "Hahaha! Den var god!",
+   "Hihi, den liker jeg!",
+   "Haha! Den skjønte jeg!"
+  ],
+  "ask_keep": "Får jeg huske den, så jeg kan fortelle den til andre?",
+  "ask_who": "Hvem lærte meg den?",
+  "kept": [
+   "Takk, {who}! Nå kan jeg den.",
+   "Lagret. Takk, {who}!"
+  ],
+  "kept_anon": "Lagret! Nå kan jeg den.",
+  "not_kept": "Greit, da glemmer jeg den igjen.",
+  "not_nice": "Den vil jeg helst ikke fortelle videre. La oss holde det hyggelig.",
+  "guessed": [
+   "Du kunne den!",
+   "Den visste du!"
+  ],
+  "no_jokes": "Jeg kan ingen vitser på norsk ennå. Lær meg en! Si: jeg vil lære deg en vits.",
+  "no_knock": "Jeg kan ingen bank bank-vitser på norsk ennå. Lær meg en! Bare si: bank bank.",
+  "no_nerd": "Jeg kan ingen nerdevitser på norsk. Lær meg en!",
+  "none_from": "Jeg har ingen vits fra {who}. Lær meg en!",
+  "count": "Jeg kan {count} vitser, og {family} av dem har dere lært meg.",
+  "count_none": "Jeg kan {count} vitser. Lær meg en, så blir det {more}!",
+  "forget_nothing": "Jeg har ikke fortalt noen vits akkurat nå.",
+  "forgot_family": "Glemt. Den forteller jeg ikke mer.",
+  "forgot_bundled": "Greit, den forteller jeg ikke igjen."
+ },
+ "words": {
+  "who": [
+   "hvem der",
+   "hvem er der",
+   "hvem",
+   "hvem er det"
+  ],
+  "stop": [
+   "stopp",
+   "nok",
+   "ikke mer",
+   "glem det",
+   "avbryt"
+  ],
+  "dont_know": [
+   "vet ikke",
+   "jeg vet ikke",
+   "aner ikke",
+   "si det",
+   "hva",
+   "jeg gir opp"
+  ],
+  "done": [
+   "det var det",
+   "det er det",
+   "slutt",
+   "ferdig"
+  ],
+  "nobody": [
+   "ingen",
+   "vet ikke",
+   "jeg vet ikke",
+   "hemmelig",
+   "det sier jeg ikke"
+  ],
+  "knock_words": [
+   "bank bank"
+  ],
+  "name_filler": [
+   "det",
+   "var",
+   "er",
+   "fra",
+   "meg",
+   "min",
+   "mitt",
+   "den",
+   "jeg",
+   "lærte",
+   "deg",
+   "av",
+   "en",
+   "som"
+  ]
+ }
+}

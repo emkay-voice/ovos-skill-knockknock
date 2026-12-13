@@ -1,0 +1,111 @@
+{
+ "jokes": [
+  {
+   "id": "t-76",
+   "kind": "two",
+   "setup": "¿Cuál es el idioma menos hablado del mundo?",
+   "punchline": "La lengua de signos.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-94",
+   "kind": "two",
+   "setup": "Mi madre me dijo: «Nunca llegarás a nada porque siempre lo dejas todo para luego».",
+   "punchline": "Le dije: «¿Ah, sí? Espera y verás».",
+   "machine_translated": true
+  },
+  {
+   "id": "t-139",
+   "kind": "one",
+   "setup": "Si viene a la clase de yodel, por favor haga una cola ordenada ordenada ordenada.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-146",
+   "kind": "one",
+   "setup": "Esta mañana hice el café con bebida energética en vez de agua. Ya estaba en la autopista cuando me di cuenta de que me había olvidado el coche en casa.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-197",
+   "kind": "one",
+   "setup": "El gato de Schrödinger entra en un bar. Y no entra.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-235",
+   "kind": "one",
+   "setup": "Mis padres me criaron como hijo único. Eso molestaba muchísimo a mi hermano pequeño.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-241",
+   "kind": "two",
+   "setup": "¿Qué sufre Papá Noel si se queda atascado en la chimenea?",
+   "punchline": "¡Claustrofobia!",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-245",
+   "kind": "two",
+   "setup": "¿Qué dice «Oh oh oh»?",
+   "punchline": "Papá Noel andando hacia atrás.",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-255",
+   "kind": "two",
+   "setup": "¿Por qué los gatos son tan buenos en los videojuegos?",
+   "punchline": "Porque tienen siete vidas.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-304",
+   "kind": "one",
+   "setup": "Visité a un amigo en su casa nueva. Me dijo: «Siéntete como en casa». Así que lo eché. Odio tener visitas.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-88",
+   "kind": "two",
+   "setup": "Mamá me preguntó adónde la iba a llevar a comer el Día de la Madre.",
+   "punchline": "Le dije: «Ya tenemos comida en casa».",
+   "machine_translated": true
+  },
+  {
+   "id": "jokeapi-1",
+   "kind": "two",
+   "setup": "¿Qué es un terapeuta?",
+   "punchline": "1024 Gigapeutas",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-2",
+   "kind": "two",
+   "setup": "¿Qué le dice un .GIF a un .JPEG?",
+   "punchline": "Anímate viejo.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-3",
+   "kind": "one",
+   "setup": "No te despedirán del trabajo, si nunca comentas tu código y además eres el único que sabe cómo funciona",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-4",
+   "kind": "two",
+   "setup": "¿Qué es el hardware?",
+   "punchline": "El que recibe los golpes cuando falla el software.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-5",
+   "kind": "one",
+   "setup": "Sólo hay 10 tipos de personas en este mundo, las que entienden binario y las que no.",
+   "topic": "nerd"
+  }
+ ]
+}

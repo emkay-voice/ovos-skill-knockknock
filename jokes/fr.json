@@ -1,0 +1,78 @@
+{
+ "jokes": [
+  {
+   "id": "t-76",
+   "kind": "two",
+   "setup": "Quelle est la langue la moins parlée au monde ?",
+   "punchline": "La langue des signes.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-94",
+   "kind": "two",
+   "setup": "Ma mère m'a dit : « Tu n'arriveras jamais à rien, tu remets toujours tout à plus tard. »",
+   "punchline": "J'ai répondu : « Ah oui ? Attends un peu, tu vas voir. »",
+   "machine_translated": true
+  },
+  {
+   "id": "t-139",
+   "kind": "one",
+   "setup": "Si vous êtes là pour le cours de yodel, merci de faire une file bien bien bien ordonnée.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-146",
+   "kind": "one",
+   "setup": "Ce matin, j'ai fait mon café avec une boisson énergisante au lieu de l'eau. J'étais déjà sur l'autoroute quand j'ai remarqué que j'avais oublié ma voiture à la maison.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-197",
+   "kind": "one",
+   "setup": "Le chat de Schrödinger entre dans un bar. Et n'entre pas.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-235",
+   "kind": "one",
+   "setup": "Mes parents m'ont élevé comme un enfant unique. Ça a beaucoup énervé mon petit frère.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-241",
+   "kind": "two",
+   "setup": "De quoi souffre le père Noël s'il reste coincé dans la cheminée ?",
+   "punchline": "De claustrophobie !",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-245",
+   "kind": "two",
+   "setup": "Qu'est-ce qui dit « Oh oh oh » ?",
+   "punchline": "Le père Noël qui marche à reculons.",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-255",
+   "kind": "two",
+   "setup": "Pourquoi les chats sont-ils si forts aux jeux vidéo ?",
+   "punchline": "Ils ont neuf vies.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-304",
+   "kind": "one",
+   "setup": "J'ai rendu visite à un ami dans sa nouvelle maison. Il m'a dit : « Fais comme chez toi. » Alors je l'ai mis dehors. Je déteste avoir des invités.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-88",
+   "kind": "two",
+   "setup": "Maman m'a demandé où je l'emmenais manger pour la fête des mères.",
+   "punchline": "Je lui ai dit : « On a déjà à manger à la maison. »",
+   "machine_translated": true
+  }
+ ]
+}

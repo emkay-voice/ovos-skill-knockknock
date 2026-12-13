@@ -1,0 +1,25 @@
+{"utterance": "quantas piadas sabes", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "quantas piadas tens", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "esquece essa piada", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "não conta mais essa piada", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "esquece a última piada", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
+{"utterance": "conta a piada de Sofie", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "conta uma piada de Sofie", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "conta a piada que Sofie te ensinou", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "toc toc", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
+{"utterance": "toc toc toc", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
+{"utterance": "conta uma piada de toc toc", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
+{"utterance": "sabe uma piada de toc toc", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
+{"utterance": "conta uma piada nerd", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
+{"utterance": "sabe uma piada nerd", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
+{"utterance": "quero ensinar te uma piada", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "posso te ensinar uma piada", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "tenho uma piada para ti", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "queres ouvir uma piada", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "sei uma boa piada", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
+{"utterance": "conta me uma piada", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "conta uma piada", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "sabe alguma piadas", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "faz me rir", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "diz algo engraçado", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}
+{"utterance": "outra piada", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "tell.intent", "machine_generated": true}

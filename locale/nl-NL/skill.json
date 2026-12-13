@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-knockknock.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-knockknock",
+  "package_name": "ovos-skill-knockknock",
+  "pip_spec": "ovos-skill-knockknock",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Klop klop",
+  "description": "Klop-klopmoppen en andere moppen, als spelletje verteld – en leer hem je eigen: vertel een mop en wie hem geleerd heeft, en hij vertelt hem door (‘deze heb ik van Sofie!’). Werkt offline.",
+  "examples": [
+    "vertel me een mop",
+    "klop klop",
+    "ik wil je een mop leren",
+    "vertel de mop van Sofie",
+    "vertel me een klop klop mop",
+    "vertel me een nerdmop",
+    "hoeveel moppen ken je?",
+    "vergeet die mop"
+  ],
+  "tags": [
+    "emkay",
+    "moppen",
+    "klop klop",
+    "plezier",
+    "familie"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-knockknock/main/icon.png"
+}

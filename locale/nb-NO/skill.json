@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-knockknock.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-knockknock",
+  "package_name": "ovos-skill-knockknock",
+  "pip_spec": "ovos-skill-knockknock",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Bank bank",
+  "description": "Bank bank- og andre vitser, fortalt som en lek – og lær den dine egne: fortell den en vits, og hvem som lærte den det, så forteller den den videre («denne har jeg fra Sofie!»). Virker uten nett.",
+  "examples": [
+    "fortell en vits",
+    "bank bank",
+    "jeg vil lære deg en vits",
+    "fortell en vits fra Sofie",
+    "fortell en bank bank vits",
+    "fortell en nerdevits",
+    "hvor mange vitser kan du?",
+    "glem den vitsen"
+  ],
+  "tags": [
+    "emkay",
+    "vitser",
+    "bank bank",
+    "moro",
+    "familie"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-knockknock/main/icon.png"
+}

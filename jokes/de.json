@@ -1,0 +1,223 @@
+{
+ "jokes": [
+  {
+   "id": "t-76",
+   "kind": "two",
+   "setup": "Welche Sprache wird auf der Welt am wenigsten gesprochen?",
+   "punchline": "Gebärdensprache.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-94",
+   "kind": "two",
+   "setup": "Meine Mutter sagte: „Aus dir wird nie etwas, weil du immer alles aufschiebst.“",
+   "punchline": "Ich sagte: „Ach ja? Warte nur ab.“",
+   "machine_translated": true
+  },
+  {
+   "id": "t-139",
+   "kind": "one",
+   "setup": "Wenn Sie zum Jodelkurs hier sind, stellen Sie sich bitte in einer ordentlichen ordentlichen ordentlichen Schlange an.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-146",
+   "kind": "one",
+   "setup": "Heute Morgen habe ich meinen Kaffee mit Energydrink statt mit Wasser gemacht. Ich war schon auf der Autobahn, als ich merkte, dass ich mein Auto zu Hause vergessen hatte.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-197",
+   "kind": "one",
+   "setup": "Schrödingers Katze geht in eine Bar. Und nicht.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-235",
+   "kind": "one",
+   "setup": "Meine Eltern haben mich als Einzelkind erzogen. Das hat meinen kleinen Bruder total genervt.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-241",
+   "kind": "two",
+   "setup": "Woran leidet der Weihnachtsmann, wenn er im Kamin stecken bleibt?",
+   "punchline": "An Klaustrophobie!",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-245",
+   "kind": "two",
+   "setup": "Was sagt „Oh oh oh“?",
+   "punchline": "Der Weihnachtsmann, wenn er rückwärts geht.",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-255",
+   "kind": "two",
+   "setup": "Warum sind Katzen so gut in Videospielen?",
+   "punchline": "Sie haben sieben Leben.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-304",
+   "kind": "one",
+   "setup": "Ich habe einen Freund in seinem neuen Haus besucht. Er sagte: „Fühl dich wie zu Hause.“ Also habe ich ihn rausgeworfen. Ich hasse Besuch.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-88",
+   "kind": "two",
+   "setup": "Mama fragte, wohin ich sie am Muttertag zum Essen ausführe.",
+   "punchline": "Ich sagte: „Wir haben doch Essen zu Hause.“",
+   "machine_translated": true
+  },
+  {
+   "id": "jokeapi-0",
+   "kind": "two",
+   "setup": "Was bist du, wenn du nicht weißt, was du tun sollst, nachdem dein Fahrrad geklaut wurde?",
+   "punchline": "Radlos."
+  },
+  {
+   "id": "jokeapi-3",
+   "kind": "two",
+   "setup": "Was lebt im Wald und schreit \"Kugel\"?",
+   "punchline": "Der Kugelschreibär."
+  },
+  {
+   "id": "jokeapi-5",
+   "kind": "two",
+   "setup": "Im Bundestag gibt es neue Auflagen.",
+   "punchline": "Die Stühle waren zu unbequem."
+  },
+  {
+   "id": "jokeapi-6",
+   "kind": "two",
+   "setup": "Warum hat niemand das Getränk des Soldaten gefunden?",
+   "punchline": "Es war in einer Camouflasche."
+  },
+  {
+   "id": "jokeapi-8",
+   "kind": "two",
+   "setup": "Kurzarbeit?",
+   "punchline": "Sind das dann 7 Bit?",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-9",
+   "kind": "two",
+   "setup": "Wie schreibt ein Oktopus?",
+   "punchline": "Krakelig."
+  },
+  {
+   "id": "jokeapi-10",
+   "kind": "two",
+   "setup": "Warum ist der ägyptische Totengott kein erfolgreicher Pro-Gamer?",
+   "punchline": "Weil er Anubis."
+  },
+  {
+   "id": "jokeapi-11",
+   "kind": "two",
+   "setup": "Wie nennt man ein ungerubbeltes Rubbellos?",
+   "punchline": "Rubbellos."
+  },
+  {
+   "id": "jokeapi-12",
+   "kind": "two",
+   "setup": "Ziemlich unfreundlich diese Älpler.",
+   "punchline": "Überall haben sie Schilder, auf denen steht \"Wander weg\"!"
+  },
+  {
+   "id": "jokeapi-13",
+   "kind": "two",
+   "setup": "Was verwendet eine ägyptische Pharaonin um ihren Hintern zu wischen?",
+   "punchline": "Kleopapier."
+  },
+  {
+   "id": "jokeapi-16",
+   "kind": "one",
+   "setup": "Die Mutter schickt ihren Sohn mit folgender Einkaufsliste in den Supermarkt: \"Eine Packung Milch, und wenn die Eier haben, bring drei Packungen mit.\" Im Supermarkt stellt der Sohn fest, es gibt dort Eier, also bringt er drei Packungen Milch mit.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-19",
+   "kind": "two",
+   "setup": "Es gibt 10 Arten von Menschen.",
+   "punchline": "Die einen verstehen das Binäre System, die anderen nicht.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-20",
+   "kind": "two",
+   "setup": "Was macht ein Informatiker wenn sein Wagen nicht mehr anspringt?",
+   "punchline": "Aussteigen, einsteigen und nochmal starten.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-21",
+   "kind": "one",
+   "setup": "Treffen sich ein Informatiker und ein Wirtschaftsinformatiker. Informatiker: \"Hast Du schon das neue Ubuntu?\" Der Wirtschaftsinformatiker: \"Nein, ich steh nicht auf Pokemon.\"",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-22",
+   "kind": "two",
+   "setup": "Was stellt sich ein Informatiker zu Weihnachten in die Wohnung?",
+   "punchline": "Einen B-Baum.",
+   "topic": "christmas"
+  },
+  {
+   "id": "jokeapi-23",
+   "kind": "one",
+   "setup": "Wer zuletzt lacht ... hat den höchsten Ping."
+  },
+  {
+   "id": "jokeapi-24",
+   "kind": "one",
+   "setup": "Das echte Leben nervt ... aber die Grafik ist gut."
+  },
+  {
+   "id": "jokeapi-26",
+   "kind": "two",
+   "setup": "Was ist die Lieblingsbeschäftigung von Bits?",
+   "punchline": "Busfahren.",
+   "topic": "nerd"
+  },
+  {
+   "id": "jokeapi-27",
+   "kind": "two",
+   "setup": "Treffen sich zwei Kerzen.",
+   "punchline": "Fragt die eine \"Was machst du heute?\" Sagt die andere \"Ich gehe aus.\""
+  },
+  {
+   "id": "jokeapi-28",
+   "kind": "one",
+   "setup": "Ich hab gerade den DJ angerufen. Er hat aufgelegt."
+  },
+  {
+   "id": "jokeapi-30",
+   "kind": "two",
+   "setup": "Warst du eigentlich schonmal in Las Vegas?",
+   "punchline": "Nevada noch nie."
+  },
+  {
+   "id": "jokeapi-32",
+   "kind": "two",
+   "setup": "Mir ist heute Morgen ein Joghurtbecher aus der Hand gefallen.",
+   "punchline": "Er war nicht mehr haltbar."
+  },
+  {
+   "id": "jokeapi-33",
+   "kind": "two",
+   "setup": "Im EDEKA ist gestern das Obstregal umgefallen.",
+   "punchline": "Es entstand ein Schaden in Melonenhöhe."
+  },
+  {
+   "id": "jokeapi-35",
+   "kind": "one",
+   "setup": "Stauseen sind auch nur verdammte Flüsse."
+  }
+ ]
+}

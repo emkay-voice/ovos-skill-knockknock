@@ -1,0 +1,78 @@
+{
+ "jokes": [
+  {
+   "id": "t-76",
+   "kind": "two",
+   "setup": "Qual è la lingua meno parlata al mondo?",
+   "punchline": "La lingua dei segni.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-94",
+   "kind": "two",
+   "setup": "Mia madre mi ha detto: «Non combinerai mai niente, perché rimandi sempre tutto».",
+   "punchline": "Le ho detto: «Ah sì? Aspetta e vedrai».",
+   "machine_translated": true
+  },
+  {
+   "id": "t-139",
+   "kind": "one",
+   "setup": "Se siete qui per la lezione di jodel, mettetevi in una fila ordinata ordinata ordinata.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-146",
+   "kind": "one",
+   "setup": "Stamattina ho fatto il caffè con una bevanda energetica invece dell'acqua. Ero già in autostrada quando mi sono accorto di aver dimenticato la macchina a casa.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-197",
+   "kind": "one",
+   "setup": "Il gatto di Schrödinger entra in un bar. E non entra.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-235",
+   "kind": "one",
+   "setup": "I miei genitori mi hanno cresciuto come figlio unico. Questo dava molto fastidio al mio fratellino.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-241",
+   "kind": "two",
+   "setup": "Di cosa soffre Babbo Natale se resta incastrato nel camino?",
+   "punchline": "Di claustrofobia!",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-245",
+   "kind": "two",
+   "setup": "Cosa dice «Oh oh oh»?",
+   "punchline": "Babbo Natale che cammina all'indietro.",
+   "topic": "christmas",
+   "machine_translated": true
+  },
+  {
+   "id": "t-255",
+   "kind": "two",
+   "setup": "Perché i gatti sono così bravi ai videogiochi?",
+   "punchline": "Perché hanno sette vite.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-304",
+   "kind": "one",
+   "setup": "Sono andato a trovare un amico nella sua casa nuova. Mi ha detto: «Fai come se fossi a casa tua». Così l'ho buttato fuori. Odio avere ospiti.",
+   "machine_translated": true
+  },
+  {
+   "id": "t-88",
+   "kind": "two",
+   "setup": "La mamma mi ha chiesto dove l'avrei portata a mangiare per la festa della mamma.",
+   "punchline": "Le ho detto: «Abbiamo già da mangiare a casa».",
+   "machine_translated": true
+  }
+ ]
+}

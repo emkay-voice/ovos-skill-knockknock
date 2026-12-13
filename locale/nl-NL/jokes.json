@@ -1,0 +1,101 @@
+{
+ "say": {
+  "credit": [
+   "Deze heb ik van {who}!",
+   "{who} heeft me deze geleerd."
+  ],
+  "knock": "Klop klop!",
+  "say_who": "Jij zegt: wie is daar?",
+  "who_there": "Wie is daar?",
+  "name_who": "{name} wie?",
+  "teach_start": [
+   "Vertel! Hoe begint hij?",
+   "Graag! Hoe begint hij?"
+  ],
+  "teach_punchline": [
+   "En de clou?",
+   "En dan?"
+  ],
+  "laugh": [
+   "Hahaha! Die is goed!",
+   "Hihi, die vind ik leuk!",
+   "Haha! Snap ik!"
+  ],
+  "ask_keep": "Mag ik die onthouden, zodat ik hem aan anderen kan vertellen?",
+  "ask_who": "Wie heeft me die geleerd?",
+  "kept": [
+   "Bedankt, {who}! Nu ken ik hem.",
+   "Onthouden. Bedankt, {who}!"
+  ],
+  "kept_anon": "Onthouden! Nu ken ik hem.",
+  "not_kept": "Oké, dan vergeet ik hem weer.",
+  "not_nice": "Die vertel ik liever niet door. Laten we het leuk houden.",
+  "guessed": [
+   "Je kende hem!",
+   "Die wist je!"
+  ],
+  "no_jokes": "Ik ken nog geen moppen in het Nederlands. Leer me er een! Zeg: ik wil je een mop leren.",
+  "no_knock": "Ik ken nog geen klop-klopmoppen in het Nederlands. Leer me er een! Zeg gewoon: klop klop.",
+  "no_nerd": "Ik ken geen nerdmoppen in het Nederlands. Leer me er een!",
+  "none_from": "Ik heb geen mop van {who}. Leer me er een!",
+  "count": "Ik ken {count} moppen, en {family} daarvan hebben jullie me geleerd.",
+  "count_none": "Ik ken {count} moppen. Leer me er een, dan worden het er {more}!",
+  "forget_nothing": "Ik heb net geen mop verteld.",
+  "forgot_family": "Vergeten. Die vertel ik niet meer.",
+  "forgot_bundled": "Oké, die vertel ik niet meer."
+ },
+ "words": {
+  "who": [
+   "wie is daar",
+   "wie daar",
+   "wie",
+   "wie is het"
+  ],
+  "stop": [
+   "stop",
+   "genoeg",
+   "niet meer",
+   "laat maar",
+   "annuleer"
+  ],
+  "dont_know": [
+   "weet niet",
+   "ik weet het niet",
+   "geen idee",
+   "zeg het",
+   "wat",
+   "ik geef het op"
+  ],
+  "done": [
+   "dat was het",
+   "dat is het",
+   "einde",
+   "klaar"
+  ],
+  "nobody": [
+   "niemand",
+   "weet niet",
+   "ik weet het niet",
+   "geheim",
+   "dat zeg ik niet"
+  ],
+  "knock_words": [
+   "klop klop"
+  ],
+  "name_filler": [
+   "het",
+   "was",
+   "is",
+   "van",
+   "mij",
+   "me",
+   "mijn",
+   "de",
+   "die",
+   "ik",
+   "heeft",
+   "je",
+   "een"
+  ]
+ }
+}

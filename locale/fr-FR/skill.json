@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-knockknock.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-knockknock",
+  "package_name": "ovos-skill-knockknock",
+  "pip_spec": "ovos-skill-knockknock",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Toc toc",
+  "description": "Des blagues toc toc et d'autres, racontées comme un jeu – et apprends-lui les tiennes : raconte une blague et qui te l'a apprise, et il la racontera à son tour (« celle-ci, je la tiens de Sofie ! »). Fonctionne hors ligne.",
+  "examples": [
+    "raconte-moi une blague",
+    "toc toc",
+    "je veux t'apprendre une blague",
+    "raconte la blague de Sofie",
+    "raconte-moi une blague toc toc",
+    "raconte-moi une blague de geek",
+    "combien de blagues connais-tu ?",
+    "oublie cette blague"
+  ],
+  "tags": [
+    "emkay",
+    "blagues",
+    "toc toc",
+    "rire",
+    "famille"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-knockknock/main/icon.png"
+}

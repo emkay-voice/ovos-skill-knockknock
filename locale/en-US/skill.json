@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-knockknock.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-knockknock",
+  "package_name": "ovos-skill-knockknock",
+  "pip_spec": "ovos-skill-knockknock",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Knock knock",
+  "description": "Knock knock and other jokes, told as a game - and add your own: tell it a joke and who taught it, and it tells it on (\"this one's from Sofie!\"). Works offline.",
+  "examples": [
+    "tell me a joke",
+    "tell me a knock knock joke",
+    "knock knock",
+    "I want to teach you a joke",
+    "tell me a joke from Sofie",
+    "tell me a nerd joke",
+    "how many jokes do you know?",
+    "forget that joke"
+  ],
+  "tags": [
+    "emkay",
+    "jokes",
+    "knock knock",
+    "fun",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-knockknock/main/icon.png"
+}

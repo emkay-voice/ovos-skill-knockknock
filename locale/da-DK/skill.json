@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-knockknock.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-knockknock",
+  "package_name": "ovos-skill-knockknock",
+  "pip_spec": "ovos-skill-knockknock",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Banke banke",
+  "description": "Banke-banke og andre vittigheder, fortalt som en leg – og lær den dine egne: fortæl den en vittighed, og hvem der lærte den det, så fortæller den den videre (»den her har jeg fra Sofie!«). Virker uden net.",
+  "examples": [
+    "fortæl en vittighed",
+    "banke banke",
+    "jeg vil lære dig en vittighed",
+    "fortæl en vittighed fra Sofie",
+    "fortæl en banke banke vittighed",
+    "fortæl en nørdvittighed",
+    "hvor mange vittigheder kan du?",
+    "glem den vittighed"
+  ],
+  "tags": [
+    "emkay",
+    "vittigheder",
+    "banke banke",
+    "sjov",
+    "familie"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-knockknock/main/icon.png"
+}

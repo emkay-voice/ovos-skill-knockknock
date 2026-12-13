@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-knockknock.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-knockknock",
+  "package_name": "ovos-skill-knockknock",
+  "pip_spec": "ovos-skill-knockknock",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Klopf klopf",
+  "description": "Klopf-klopf-Witze und andere Witze, als Spiel erzählt – und bring ihm deine eigenen bei: erzähl einen Witz und wer ihn beigebracht hat, und er erzählt ihn weiter („den habe ich von Sofie!“). Funktioniert offline.",
+  "examples": [
+    "erzähl mir einen Witz",
+    "klopf klopf",
+    "ich will dir einen Witz beibringen",
+    "erzähl mir einen Witz von Sofie",
+    "erzähl mir einen Klopf klopf Witz",
+    "erzähl mir einen Nerdwitz",
+    "wie viele Witze kennst du?",
+    "vergiss diesen Witz"
+  ],
+  "tags": [
+    "emkay",
+    "witze",
+    "klopf klopf",
+    "spaß",
+    "familie"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-knockknock/main/icon.png"
+}

@@ -1,0 +1,107 @@
+{
+ "say": {
+  "credit": [
+   "Essa eu aprendi com {who}!",
+   "{who} me ensinou essa."
+  ],
+  "knock": "Toc toc!",
+  "say_who": "Você tem que dizer: quem é?",
+  "who_there": "Quem é?",
+  "name_who": "{name} quem?",
+  "teach_start": [
+   "Conta! Como começa?",
+   "Sim, por favor! Como começa?"
+  ],
+  "teach_punchline": [
+   "E o final?",
+   "E depois?"
+  ],
+  "laugh": [
+   "Hahaha! Essa é boa!",
+   "Hihi, adorei!",
+   "Haha! Entendi!"
+  ],
+  "ask_keep": "Posso lembrar dela, para contar a outros?",
+  "ask_who": "Quem me ensinou essa?",
+  "kept": [
+   "Obrigado, {who}! Agora eu sei.",
+   "Guardada. Obrigado, {who}!"
+  ],
+  "kept_anon": "Guardada! Agora eu sei.",
+  "not_kept": "Tá bom, então eu esqueço.",
+  "not_nice": "Prefiro não contar essa adiante. Vamos ser gentis.",
+  "guessed": [
+   "Você já sabia!",
+   "Acertou!"
+  ],
+  "no_jokes": "Ainda não sei piadas em português. Me ensina uma! Diga: quero te ensinar uma piada.",
+  "no_knock": "Ainda não sei piadas de toc toc em português. Me ensina uma! É só dizer: toc toc.",
+  "no_nerd": "Não sei piadas nerd em português. Me ensina uma!",
+  "none_from": "Não tenho nenhuma piada de {who}. Me ensina uma!",
+  "count": "Sei {count} piadas, e {family} delas vocês me ensinaram.",
+  "count_none": "Sei {count} piadas. Me ensina uma e vão ser {more}!",
+  "forget_nothing": "Não contei nenhuma piada agora há pouco.",
+  "forgot_family": "Esquecida. Não vou contar mais.",
+  "forgot_bundled": "Tá bom, não vou contar de novo."
+ },
+ "words": {
+  "who": [
+   "quem é",
+   "quem",
+   "quem está aí",
+   "quem és"
+  ],
+  "stop": [
+   "para",
+   "pare",
+   "chega",
+   "basta",
+   "não mais",
+   "esquece",
+   "cancela"
+  ],
+  "dont_know": [
+   "não sei",
+   "eu não sei",
+   "não faço ideia",
+   "diz",
+   "o quê",
+   "desisto"
+  ],
+  "done": [
+   "é isso",
+   "foi isso",
+   "essa é a piada",
+   "fim",
+   "acabou"
+  ],
+  "nobody": [
+   "ninguém",
+   "não sei",
+   "segredo",
+   "não digo"
+  ],
+  "knock_words": [
+   "toc toc"
+  ],
+  "name_filler": [
+   "foi",
+   "é",
+   "era",
+   "de",
+   "da",
+   "do",
+   "me",
+   "meu",
+   "minha",
+   "o",
+   "a",
+   "eu",
+   "quem",
+   "te",
+   "ensinou",
+   "um",
+   "uma"
+  ]
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "say": {
+  "credit": [
+   "Hau {who}k irakatsi zidan!",
+   "{who}k irakatsi zidan hau."
+  ],
+  "knock": "Toc toc!",
+  "say_who": "Esan behar duzu: nor da?",
+  "who_there": "Nor da?",
+  "name_who": "{name} zer?",
+  "teach_start": [
+   "Kontatu! Nola hasten da?",
+   "Bai, mesedez! Nola hasten da?"
+  ],
+  "teach_punchline": [
+   "Eta amaiera?",
+   "Eta gero?"
+  ],
+  "laugh": [
+   "Ha ha ha! Ona da!",
+   "Hi hi, gustatzen zait!",
+   "Ha ha! Ulertu dut!"
+  ],
+  "ask_keep": "Gogoratu dezaket, besteei kontatzeko?",
+  "ask_who": "Nork irakatsi dit?",
+  "kept": [
+   "Eskerrik asko, {who}! Orain badakit.",
+   "Gordeta. Eskerrik asko, {who}!"
+  ],
+  "kept_anon": "Gordeta! Orain badakit.",
+  "not_kept": "Ados, ahaztu egingo dut.",
+  "not_nice": "Nahiago dut ez kontatzea. Izan gaitezen atseginak.",
+  "guessed": [
+   "Bazenekien!",
+   "Asmatu duzu!"
+  ],
+  "no_jokes": "Oraindik ez dakit txisterik euskaraz. Irakatsi bat! Esan: txiste bat irakatsi nahi dizut.",
+  "no_knock": "Oraindik ez dakit toc toc txisterik euskaraz. Irakatsi bat! Esan besterik ez: toc toc.",
+  "no_nerd": "Ez dakit txiste frikirik euskaraz. Irakatsi bat!",
+  "none_from": "Ez daukat {who}ren txisterik. Irakatsi bat!",
+  "count": "{count} txiste dakizkit, eta horietatik {family} zuek irakatsi dizkidazue.",
+  "count_none": "{count} txiste dakizkit. Irakatsi bat eta {more} izango dira!",
+  "forget_nothing": "Ez dut oraintxe txisterik kontatu.",
+  "forgot_family": "Ahaztuta. Ez dut gehiago kontatuko.",
+  "forgot_bundled": "Ados, ez dut berriro kontatuko."
+ },
+ "words": {
+  "who": [
+   "nor da",
+   "nor",
+   "nor dago hor",
+   "nor zara"
+  ],
+  "stop": [
+   "gelditu",
+   "nahikoa",
+   "aski",
+   "ez gehiago",
+   "ahaztu",
+   "utzi"
+  ],
+  "dont_know": [
+   "ez dakit",
+   "ez dakit ba",
+   "ez daukat ideiarik",
+   "esadazu",
+   "zer",
+   "amore ematen dut"
+  ],
+  "done": [
+   "hori da dena",
+   "kitto",
+   "hori da txistea",
+   "amaiera",
+   "bukatu"
+  ],
+  "nobody": [
+   "inor ez",
+   "ez dakit",
+   "sekretua",
+   "ez dut esango"
+  ],
+  "knock_words": [
+   "toc toc"
+  ],
+  "name_filler": [
+   "izan",
+   "zen",
+   "da",
+   "nire",
+   "ni",
+   "hau",
+   "hori",
+   "bat",
+   "irakatsi",
+   "zidan"
+  ]
+ }
+}

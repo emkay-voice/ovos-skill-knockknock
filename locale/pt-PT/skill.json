@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-knockknock.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-knockknock",
+  "package_name": "ovos-skill-knockknock",
+  "pip_spec": "ovos-skill-knockknock",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Toc toc",
+  "description": "Piadas de toc toc e outras, contadas como um jogo – e ensina-lhe as tuas: conta uma piada e quem ta ensinou, e ele conta-a aos outros («esta aprendi com a Sofie!»). Funciona sem internet.",
+  "examples": [
+    "conta-me uma piada",
+    "toc toc",
+    "quero ensinar-te uma piada",
+    "conta a piada de Sofie",
+    "conta uma piada de toc toc",
+    "conta uma piada nerd",
+    "quantas piadas sabes?",
+    "esquece essa piada"
+  ],
+  "tags": [
+    "emkay",
+    "piadas",
+    "toc toc",
+    "diversão",
+    "família"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-knockknock/main/icon.png"
+}

@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-knockknock.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-knockknock",
+  "package_name": "ovos-skill-knockknock",
+  "pip_spec": "ovos-skill-knockknock",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Knack knack",
+  "description": "Knack knack-skämt och andra skämt, berättade som en lek – och lär den dina egna: berätta ett skämt och vem som lärde den det, så berättar den det vidare (”det här har jag från Sofie!”). Fungerar utan nät.",
+  "examples": [
+    "berätta ett skämt",
+    "knack knack",
+    "jag vill lära dig ett skämt",
+    "berätta ett skämt från Sofie",
+    "berätta ett knack knack skämt",
+    "berätta ett nördskämt",
+    "hur många skämt kan du?",
+    "glöm det skämtet"
+  ],
+  "tags": [
+    "emkay",
+    "skämt",
+    "knack knack",
+    "roligt",
+    "familj"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-knockknock/main/icon.png"
+}

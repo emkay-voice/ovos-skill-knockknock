@@ -1,0 +1,105 @@
+{
+ "say": {
+  "credit": [
+   "¡Este me lo enseñó {who}!",
+   "{who} me enseñó este."
+  ],
+  "knock": "¡Toc toc!",
+  "say_who": "Tienes que decir: ¿quién es?",
+  "who_there": "¿Quién es?",
+  "name_who": "¿{name} qué?",
+  "teach_start": [
+   "¡Cuenta! ¿Cómo empieza?",
+   "¡Sí, por favor! ¿Cómo empieza?"
+  ],
+  "teach_punchline": [
+   "¿Y el remate?",
+   "¿Y luego?"
+  ],
+  "laugh": [
+   "¡Jajaja! ¡Qué bueno!",
+   "¡Jiji, me encanta!",
+   "¡Jaja! ¡Lo pillo!"
+  ],
+  "ask_keep": "¿Puedo recordarlo para contárselo a otros?",
+  "ask_who": "¿Quién me lo enseñó?",
+  "kept": [
+   "¡Gracias, {who}! Ahora me lo sé.",
+   "Guardado. ¡Gracias, {who}!"
+  ],
+  "kept_anon": "¡Guardado! Ahora me lo sé.",
+  "not_kept": "Vale, entonces lo olvido.",
+  "not_nice": "Prefiero no contarlo. Mejor seamos amables.",
+  "guessed": [
+   "¡Ya te lo sabías!",
+   "¡Lo has acertado!"
+  ],
+  "no_jokes": "Todavía no sé chistes en español. ¡Enséñame uno! Di: quiero enseñarte un chiste.",
+  "no_knock": "Todavía no sé chistes de toc toc en español. ¡Enséñame uno! Solo di: toc toc.",
+  "no_nerd": "No sé chistes frikis en español. ¡Enséñame uno!",
+  "none_from": "No tengo ningún chiste de {who}. ¡Enséñame uno!",
+  "count": "Me sé {count} chistes, y {family} me los habéis enseñado vosotros.",
+  "count_none": "Me sé {count} chistes. ¡Enséñame uno y serán {more}!",
+  "forget_nothing": "No acabo de contar ningún chiste.",
+  "forgot_family": "Olvidado. No lo volveré a contar.",
+  "forgot_bundled": "Vale, no lo volveré a contar."
+ },
+ "words": {
+  "who": [
+   "quién es",
+   "quién",
+   "quién está ahí",
+   "quién eres"
+  ],
+  "stop": [
+   "para",
+   "basta",
+   "ya está bien",
+   "no más",
+   "olvídalo",
+   "cancela"
+  ],
+  "dont_know": [
+   "no sé",
+   "no lo sé",
+   "ni idea",
+   "dímelo",
+   "qué",
+   "me rindo"
+  ],
+  "done": [
+   "eso es todo",
+   "ya está",
+   "ese es el chiste",
+   "fin",
+   "terminado"
+  ],
+  "nobody": [
+   "nadie",
+   "no sé",
+   "no lo sé",
+   "secreto",
+   "no lo digo"
+  ],
+  "knock_words": [
+   "toc toc"
+  ],
+  "name_filler": [
+   "fue",
+   "es",
+   "era",
+   "de",
+   "me",
+   "mi",
+   "el",
+   "la",
+   "lo",
+   "yo",
+   "quien",
+   "te",
+   "enseñó",
+   "un",
+   "una"
+  ]
+ }
+}
