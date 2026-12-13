@@ -5,12 +5,29 @@
 {"utterance": "glöm det sista skämtet", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
 {"utterance": "berätta ett skämt från Sofie", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
 {"utterance": "berätta skämtet Sofie lärde dig", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "det var roligt", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
+{"utterance": "det var kul", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
+{"utterance": "det var bra", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
+{"utterance": "det gillade jag", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
 {"utterance": "knack knack", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
 {"utterance": "knack knack knack", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
 {"utterance": "berätta ett knack knack skämt", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
 {"utterance": "kan du ett knack knack skämt", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
 {"utterance": "berätta ett nörd skämt", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
 {"utterance": "berätta ett nördskämt", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
+{"utterance": "det var inte roligt", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "inte roligt", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "det var dåligt", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "det var tråkigt", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "det skämtet var dåligt", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "berätta en gåta", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "ge mig en gåta", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "kan du några gåtor", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "en gåta", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "jag har en gåta till dig", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
+{"utterance": "jag vill ge dig en gåta", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
+{"utterance": "kan du gissa min gåta", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
+{"utterance": "jag kan en gåta", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
 {"utterance": "jag vill lära dig ett skämt", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
 {"utterance": "får jag lära dig ett skämt", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
 {"utterance": "jag har ett skämt till dig", "lang": "sv-SE", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}

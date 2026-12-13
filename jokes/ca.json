@@ -73,6 +73,588 @@
    "setup": "La mare em va preguntar on la portaria a dinar el Dia de la Mare.",
    "punchline": "Li vaig dir: «Ja tenim menjar a casa».",
    "machine_translated": true
+  },
+  {
+   "id": "f-1",
+   "kind": "two",
+   "setup": "Cambrer, hi ha una mosca a la meva sopa!",
+   "punchline": "Xxt, no tan fort, que tothom en voldrà una!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-2",
+   "kind": "two",
+   "setup": "Cambrer, què hi fa aquesta mosca a la meva sopa?",
+   "punchline": "Sembla que neda d'esquena.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-3",
+   "kind": "two",
+   "setup": "Doctor, doctor, ningú no m'escolta!",
+   "punchline": "El següent!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-4",
+   "kind": "two",
+   "setup": "Doctor, doctor, crec que sóc invisible!",
+   "punchline": "Qui ha dit això?",
+   "machine_translated": true
+  },
+  {
+   "id": "f-5",
+   "kind": "two",
+   "setup": "Per què els elefants es pinten les ungles dels peus de vermell?",
+   "punchline": "Per amagar-se als cirerers.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-6",
+   "kind": "two",
+   "setup": "Has vist mai un elefant amagat en un cirerer?",
+   "punchline": "No? Ho veus? Funciona!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-7",
+   "kind": "two",
+   "setup": "Com es fiquen quatre elefants en un cotxe petit?",
+   "punchline": "Dos davant i dos darrere.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-8",
+   "kind": "two",
+   "setup": "Com se sap que un elefant ha estat a la nevera?",
+   "punchline": "Per les petjades a la mantega!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-9",
+   "kind": "two",
+   "setup": "Què és gris i puja i baixa?",
+   "punchline": "Un elefant en un ascensor.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-10",
+   "kind": "two",
+   "setup": "Què és vermell i dolent per a les dents?",
+   "punchline": "Un maó.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-11",
+   "kind": "one",
+   "setup": "La mestra: On són els teus deures? L'alumne: Se'ls ha menjat el gos. La mestra: Però si tu no tens gos! L'alumne: No, era el gos del veí.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-12",
+   "kind": "one",
+   "setup": "Una tortuga atropella un cargol. A l'hospital li pregunten què ha passat. El cargol diu: No ho sé, ha anat tot tan de pressa!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-13",
+   "kind": "one",
+   "setup": "Dues vaques són en un prat. Una diu: Muu! L'altra diu: Just això anava a dir jo!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-14",
+   "kind": "two",
+   "setup": "Per què els ocells volen cap al sud a l'hivern?",
+   "punchline": "Perquè a peu és massa lluny!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-15",
+   "kind": "one",
+   "setup": "El mestre: Si tinc cinc pomes en una mà i sis pomes a l'altra, què tinc? L'alumna: Unes mans enormes!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-16",
+   "kind": "one",
+   "setup": "Dos ninots de neu són en un jardí. Un diu a l'altre: Tu també fas olor de pastanaga?",
+   "machine_translated": true
+  },
+  {
+   "id": "f-17",
+   "kind": "two",
+   "setup": "Què li va dir l'ull esquerre a l'ull dret?",
+   "punchline": "Entre nosaltres, alguna cosa fa pudor.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-18",
+   "kind": "two",
+   "setup": "Què li va dir una paret a l'altra paret?",
+   "punchline": "Ens veiem a la cantonada!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-19",
+   "kind": "two",
+   "setup": "Per què l'ordinador va anar al metge?",
+   "punchline": "Perquè tenia un virus!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-20",
+   "kind": "two",
+   "setup": "Quin és l'animal més fort?",
+   "punchline": "El cargol: porta tota la casa a l'esquena!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-21",
+   "kind": "two",
+   "setup": "Per què els fantasmes no saben mentir?",
+   "punchline": "Perquè se'ls veu a través.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-22",
+   "kind": "two",
+   "setup": "Què té dues geps i viu al pol nord?",
+   "punchline": "Un camell que s'ha perdut.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-23",
+   "kind": "one",
+   "setup": "Un policia veu un home amb un pingüí i li diu: Porti'l al zoo! L'endemà els torna a veure. Li vaig dir que el portés al zoo! Sí, diu l'home, hi vam anar ahir. Avui anem al cinema!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-24",
+   "kind": "one",
+   "setup": "Un home pregunta al barber: Quant costa tallar-se els cabells? Vint euros. I afaitar-se? Deu. Doncs afaiti'm el cap!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-25",
+   "kind": "one",
+   "setup": "Un excursionista pregunta a un pagès: Quant es triga a peu fins al poble? El pagès diu: Camini. L'excursionista arronsa les espatlles i se'n va. Al cap d'una estona el pagès crida: Vint minuts! Per què no m'ho ha dit abans? Primer havia de veure com de pressa camina!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-26",
+   "kind": "two",
+   "setup": "Doctor, doctor, sempre penso que sóc un gos!",
+   "punchline": "Segui. – No puc, no em deixen pujar al sofà!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-27",
+   "kind": "two",
+   "setup": "Doctor, doctor, m'he trencat el braç per dos llocs!",
+   "punchline": "Doncs no hi torni, a aquests llocs!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-28",
+   "kind": "two",
+   "setup": "Què li va dir el zero al vuit?",
+   "punchline": "Quin cinturó més bonic!",
+   "machine_translated": true
+  },
+  {
+   "id": "g-1",
+   "kind": "riddle",
+   "setup": "Què té quatre potes però no pot caminar?",
+   "punchline": "Una taula!",
+   "answers": [
+    "taula"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-2",
+   "kind": "riddle",
+   "setup": "Què té agulles però no pot cosir?",
+   "punchline": "Un rellotge!",
+   "answers": [
+    "rellotge"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-3",
+   "kind": "riddle",
+   "setup": "Què es mulla més com més eixuga?",
+   "punchline": "Una tovallola!",
+   "answers": [
+    "tovallola"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-4",
+   "kind": "riddle",
+   "setup": "Què té un ull però no hi veu?",
+   "punchline": "Una agulla!",
+   "answers": [
+    "agulla"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-5",
+   "kind": "riddle",
+   "setup": "Què puja però no baixa mai?",
+   "punchline": "La teva edat!",
+   "answers": [
+    "edat"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-6",
+   "kind": "riddle",
+   "setup": "Què té coll però no té cap?",
+   "punchline": "Una ampolla!",
+   "answers": [
+    "ampolla"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-7",
+   "kind": "riddle",
+   "setup": "Què es pot agafar però no es pot llançar?",
+   "punchline": "Un refredat!",
+   "answers": [
+    "refredat",
+    "constipat"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-8",
+   "kind": "riddle",
+   "setup": "Què té moltes dents però no mossega?",
+   "punchline": "Una pinta!",
+   "answers": [
+    "pinta"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-9",
+   "kind": "riddle",
+   "setup": "Què corre però no camina mai, i té boca però no parla mai?",
+   "punchline": "Un riu!",
+   "answers": [
+    "riu"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-10",
+   "kind": "riddle",
+   "setup": "Què és ple de forats però encara aguanta l'aigua?",
+   "punchline": "Una esponja!",
+   "answers": [
+    "esponja"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-11",
+   "kind": "riddle",
+   "setup": "Què té capçal, peus i quatre potes?",
+   "punchline": "Un llit!",
+   "answers": [
+    "llit"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-12",
+   "kind": "riddle",
+   "setup": "Com més en fas, més en deixes enrere. Què són?",
+   "punchline": "Les passes!",
+   "answers": [
+    "passes",
+    "petjades"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-13",
+   "kind": "riddle",
+   "setup": "Què és teu, però els altres ho fan servir més que tu?",
+   "punchline": "El teu nom!",
+   "answers": [
+    "nom"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-14",
+   "kind": "riddle",
+   "setup": "Què té un polze i quatre dits però no és viu?",
+   "punchline": "Un guant!",
+   "answers": [
+    "guant"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-15",
+   "kind": "riddle",
+   "setup": "Què té moltes paraules però no parla mai?",
+   "punchline": "Un llibre!",
+   "answers": [
+    "llibre"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-16",
+   "kind": "riddle",
+   "setup": "Què pot fer la volta al món sense sortir d'un racó?",
+   "punchline": "Un segell!",
+   "answers": [
+    "segell"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-17",
+   "kind": "riddle",
+   "setup": "Què té cara i creu però no té cos?",
+   "punchline": "Una moneda!",
+   "answers": [
+    "moneda"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-18",
+   "kind": "riddle",
+   "setup": "Què es fa més gran com més li treus?",
+   "punchline": "Un forat!",
+   "answers": [
+    "forat"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-19",
+   "kind": "riddle",
+   "setup": "Què pot omplir una habitació sense ocupar lloc?",
+   "punchline": "La llum!",
+   "answers": [
+    "llum"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-20",
+   "kind": "riddle",
+   "setup": "Què travessa pobles i camps però no es mou mai?",
+   "punchline": "Un camí!",
+   "answers": [
+    "camí",
+    "carretera",
+    "carrer"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-21",
+   "kind": "riddle",
+   "setup": "Què s'ha de trencar abans de poder-ho fer servir?",
+   "punchline": "Un ou!",
+   "answers": [
+    "ou"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-22",
+   "kind": "riddle",
+   "setup": "Què és sempre davant teu però no es veu?",
+   "punchline": "El futur!",
+   "answers": [
+    "futur"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-23",
+   "kind": "riddle",
+   "setup": "Què té potes però no camina, i respatller però no té columna?",
+   "punchline": "Una cadira!",
+   "answers": [
+    "cadira"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-24",
+   "kind": "riddle",
+   "setup": "Què vola sense ales i plora sense ulls?",
+   "punchline": "Un núvol!",
+   "answers": [
+    "núvol"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-25",
+   "kind": "riddle",
+   "setup": "Què és blanca quan és bruta i negra quan és neta?",
+   "punchline": "Una pissarra!",
+   "answers": [
+    "pissarra"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-26",
+   "kind": "riddle",
+   "setup": "Què es llança quan es vol fer servir i es recull quan ja no es vol?",
+   "punchline": "Una àncora!",
+   "answers": [
+    "àncora"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-27",
+   "kind": "riddle",
+   "setup": "Què té anells però no té dits?",
+   "punchline": "Un arbre!",
+   "answers": [
+    "arbre"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-28",
+   "kind": "riddle",
+   "setup": "Quin mes té 28 dies?",
+   "punchline": "Tots!",
+   "answers": [
+    "tots",
+    "cada"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-29",
+   "kind": "riddle",
+   "setup": "Què es pot trencar sense tocar-ho?",
+   "punchline": "Una promesa!",
+   "answers": [
+    "promesa"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-30",
+   "kind": "riddle",
+   "setup": "Sóc alta quan sóc jove i baixa quan sóc vella. Què sóc?",
+   "punchline": "Una espelma!",
+   "answers": [
+    "espelma",
+    "candela"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-31",
+   "kind": "riddle",
+   "setup": "Què té molts ulls però no hi veu?",
+   "punchline": "Una patata!",
+   "answers": [
+    "patata"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-32",
+   "kind": "riddle",
+   "setup": "Què s'obre quan cau la pluja?",
+   "punchline": "Un paraigua!",
+   "answers": [
+    "paraigua"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-33",
+   "kind": "riddle",
+   "setup": "Què es torna més agut com més el fas servir?",
+   "punchline": "El teu cervell!",
+   "answers": [
+    "cervell",
+    "ment",
+    "cap"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-34",
+   "kind": "riddle",
+   "setup": "Què pesa més: un quilo de plomes o un quilo de pedres?",
+   "punchline": "Cap dels dos: pesen el mateix!",
+   "answers": [
+    "el mateix",
+    "igual",
+    "cap",
+    "tots dos"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-35",
+   "kind": "riddle",
+   "setup": "Un gall pon un ou dalt d'una teulada. Cap a quin costat rodola l'ou?",
+   "punchline": "Els galls no ponen ous!",
+   "answers": [
+    "no ponen",
+    "no pon",
+    "cap ou"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-36",
+   "kind": "riddle",
+   "setup": "Què és tan fràgil que es trenca només de dir el seu nom?",
+   "punchline": "El silenci!",
+   "answers": [
+    "silenci"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-37",
+   "kind": "riddle",
+   "setup": "Què té llengua però no parla?",
+   "punchline": "Una sabata!",
+   "answers": [
+    "sabata",
+    "bota"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-38",
+   "kind": "riddle",
+   "setup": "Què tens mentre ho guardes, però perds tan bon punt ho comparteixes?",
+   "punchline": "Un secret!",
+   "answers": [
+    "secret"
+   ],
+   "machine_translated": true
   }
  ]
 }

@@ -42,7 +42,33 @@
   "count_none": "{count} txiste dakizkit. Irakatsi bat eta {more} izango dira!",
   "forget_nothing": "Ez dut oraintxe txisterik kontatu.",
   "forgot_family": "Ahaztuta. Ez dut gehiago kontatuko.",
-  "forgot_bundled": "Ados, ez dut berriro kontatuko."
+  "forgot_bundled": "Ados, ez dut berriro kontatuko.",
+  "riddle_right": [
+   "Zuzen! {answer}",
+   "Asmatu duzu! {answer}"
+  ],
+  "riddle_wrong": [
+   "Ez! Saiatu berriro.",
+   "Ez guztiz. Beste saiakera bat!"
+  ],
+  "riddle_answer": "Erantzuna hau da: {answer}",
+  "no_riddles": "Oraindik ez dakit igarkizunik euskaraz. Irakatsi bat! Esan: igarkizun bat daukat zuretzat.",
+  "riddle_teach_start": [
+   "Igarkizun bat! Tira, zein da?",
+   "Bai, mesedez! Zein da igarkizuna?"
+  ],
+  "riddle_give_up": [
+   "Mmm… zaila da. Amore ematen dut. Zein da erantzuna?",
+   "Utzi pentsatzen… ez, amore ematen dut! Zer da?"
+  ],
+  "not_funny": [
+   "Tira. Orduan ez dut berriro kontatuko.",
+   "Ados, hori kanpoan. Ez dut berriro kontatuko."
+  ],
+  "funny": [
+   "Eskerrik asko! Beste egun batean kontatuko dut berriro.",
+   "Pozten naiz gustatu zaizulako! Berriro aterako da."
+  ]
  },
  "words": {
   "who": [

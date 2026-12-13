@@ -158,3 +158,47 @@ def test_panel_teach_list_forget(skill):
     skill.handle_panel_forget(Message("ovos.knockknock.forget", {"id": rows[-1][0]["id"]}))
     skill.handle_panel_jokes(Message("ovos.knockknock.jokes"))
     assert rows[-1] == []
+
+
+RIDDLE = {"id": "r", "kind": "riddle", "setup": "What has four legs but can't walk?", "punchline": "A table!",
+          "answers": ["table", "a table"]}
+
+
+def test_riddle_right_second_time(skill):
+    skill.lang = "en-US"
+    skill.book.pick = lambda *a, **k: RIDDLE
+    skill.replies = ["a chair", "is it a table"]
+    skill.handle_riddle(None)
+    assert skill.said[1] in ("Nope – try again!", "Not quite. One more guess!")
+    assert skill.said[-1] == "That's right! A table!"
+
+
+def test_riddle_given_up(skill):
+    skill.lang = "da-DK"
+    skill.book.pick = lambda *a, **k: dict(RIDDLE, setup="Hvad har fire ben?", punchline="Et bord!", answers=["bord"])
+    skill.replies = ["ved ikke"]
+    skill.handle_riddle(None)
+    assert skill.said[-1] == "Svaret er: Et bord!"
+
+
+def test_teach_a_riddle(skill):
+    skill.lang = "en-US"
+    skill.replies = ["What has a neck but no head?", "a bottle", "Tom"]
+    skill.handle_riddle_teach(None)
+    riddle = skill.book.items[skill._last[0]]
+    assert riddle["kind"] == "riddle" and riddle["answers"] == ["a bottle"] and riddle["who"] == "Tom"
+
+
+def test_not_funny_and_funny(skill):
+    skill.lang = "da-DK"
+    joke = skill.book.pool("da")[0]
+    skill.book.pick = lambda *a, **k: joke
+    skill.replies = ["?"]
+    skill.handle_tell(None)
+    skill.handle_funny(None)
+    assert joke["id"] in skill.book.liked()
+    assert skill.said[-1] in ("Tak! Den tager jeg igen en anden gang.", "Godt, du kunne lide den! Den kommer igen.")
+    skill.handle_not_funny(None)
+    assert skill.said[-1] in ("Øv. Så fortæller jeg den ikke igen.", "Okay, den er ude. Den fortæller jeg ikke igen.")
+    assert joke["id"] in [j["id"] for j in skill.book.blocked("da")]
+    assert sent(skill, "ovos.sync.set")[-1].data["value"]["blocked"] is True

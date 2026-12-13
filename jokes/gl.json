@@ -73,6 +73,589 @@
    "setup": "Mamá preguntoume onde a ía levar a comer o Día da Nai.",
    "punchline": "Díxenlle: «Xa temos comida na casa».",
    "machine_translated": true
+  },
+  {
+   "id": "f-1",
+   "kind": "two",
+   "setup": "Camareiro, hai unha mosca na miña sopa!",
+   "punchline": "Shh, non tan alto, que todos van querer unha!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-2",
+   "kind": "two",
+   "setup": "Camareiro, que fai esta mosca na miña sopa?",
+   "punchline": "Parece que nada de costas.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-3",
+   "kind": "two",
+   "setup": "Doutor, doutor, ninguén me fai caso!",
+   "punchline": "O seguinte!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-4",
+   "kind": "two",
+   "setup": "Doutor, doutor, creo que son invisible!",
+   "punchline": "Quen dixo iso?",
+   "machine_translated": true
+  },
+  {
+   "id": "f-5",
+   "kind": "two",
+   "setup": "Por que os elefantes se pintan as uñas dos pés de vermello?",
+   "punchline": "Para agocharse nas cerdeiras.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-6",
+   "kind": "two",
+   "setup": "Viches algunha vez un elefante agochado nunha cerdeira?",
+   "punchline": "Non? Ves? Funciona!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-7",
+   "kind": "two",
+   "setup": "Como se meten catro elefantes nun coche pequeno?",
+   "punchline": "Dous diante e dous detrás.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-8",
+   "kind": "two",
+   "setup": "Como se sabe que un elefante estivo na neveira?",
+   "punchline": "Polas pegadas na manteiga!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-9",
+   "kind": "two",
+   "setup": "Que é gris e sobe e baixa?",
+   "punchline": "Un elefante nun ascensor.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-10",
+   "kind": "two",
+   "setup": "Que é vermello e malo para os dentes?",
+   "punchline": "Un ladrillo.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-11",
+   "kind": "one",
+   "setup": "A mestra: Onde están os teus deberes? O alumno: Comeunos o can. A mestra: Pero se ti non tes can! O alumno: Non, era o can do veciño.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-12",
+   "kind": "one",
+   "setup": "Unha tartaruga atropela un caracol. No hospital pregúntanlle que pasou. O caracol di: Non o sei, foi todo tan rápido!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-13",
+   "kind": "one",
+   "setup": "Dúas vacas están nun prado. Unha di: Muu! A outra di: Xusto iso ía dicir eu!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-14",
+   "kind": "two",
+   "setup": "Por que os paxaros voan cara ao sur no inverno?",
+   "punchline": "Porque andando está lonxe de máis!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-15",
+   "kind": "one",
+   "setup": "O mestre: Se teño cinco mazás nunha man e seis mazás na outra, que teño? A alumna: Unhas mans enormes!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-16",
+   "kind": "one",
+   "setup": "Dous bonecos de neve están nun xardín. Un dille ao outro: Ti tamén ulis a cenoria?",
+   "machine_translated": true
+  },
+  {
+   "id": "f-17",
+   "kind": "two",
+   "setup": "Que lle dixo o ollo esquerdo ao ollo dereito?",
+   "punchline": "Entre nós, algo cheira mal.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-18",
+   "kind": "two",
+   "setup": "Que lle dixo unha parede á outra parede?",
+   "punchline": "Vémonos na esquina!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-19",
+   "kind": "two",
+   "setup": "Por que foi o ordenador ao médico?",
+   "punchline": "Porque tiña un virus!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-20",
+   "kind": "two",
+   "setup": "Cal é o animal máis forte?",
+   "punchline": "O caracol: leva a casa enteira ás costas!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-21",
+   "kind": "two",
+   "setup": "Por que as pantasmas non saben mentir?",
+   "punchline": "Porque se ve a través delas.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-22",
+   "kind": "two",
+   "setup": "Que ten dúas xibas e vive no Polo Norte?",
+   "punchline": "Un camelo que se perdeu.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-23",
+   "kind": "one",
+   "setup": "Un policía ve un home cun pingüín e dille: Léveo ao zoo! Ao día seguinte volve velos. Díxenlle que o levase ao zoo! Si, di o home, fomos onte. Hoxe imos ao cine!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-24",
+   "kind": "one",
+   "setup": "Un home pregúntalle ao barbeiro: Canto custa un corte de pelo? Vinte euros. E un afeitado? Dez. Entón aféiteme a cabeza!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-25",
+   "kind": "one",
+   "setup": "Un camiñante pregúntalle a un labrego: Canto se tarda andando ata a vila? O labrego di: Ande. O camiñante encolle os ombros e vaise. Pouco despois o labrego berra: Vinte minutos! Por que non mo dixo antes? Primeiro tiña que ver o rápido que anda!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-26",
+   "kind": "two",
+   "setup": "Doutor, doutor, sempre penso que son un can!",
+   "punchline": "Séntese. – Non podo, non me deixan subir ao sofá!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-27",
+   "kind": "two",
+   "setup": "Doutor, doutor, rompín o brazo por dous sitios!",
+   "punchline": "Pois non volva a eses sitios!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-28",
+   "kind": "two",
+   "setup": "Que lle dixo o cero ao oito?",
+   "punchline": "Que cinto máis bonito!",
+   "machine_translated": true
+  },
+  {
+   "id": "g-1",
+   "kind": "riddle",
+   "setup": "Que ten catro patas pero non pode andar?",
+   "punchline": "Unha mesa!",
+   "answers": [
+    "mesa"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-2",
+   "kind": "riddle",
+   "setup": "Que ten agullas pero non pode coser?",
+   "punchline": "Un reloxo!",
+   "answers": [
+    "reloxo"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-3",
+   "kind": "riddle",
+   "setup": "Que se molla máis canto máis seca?",
+   "punchline": "Unha toalla!",
+   "answers": [
+    "toalla"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-4",
+   "kind": "riddle",
+   "setup": "Que ten un ollo pero non ve?",
+   "punchline": "Unha agulla!",
+   "answers": [
+    "agulla"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-5",
+   "kind": "riddle",
+   "setup": "Que sobe pero nunca baixa?",
+   "punchline": "A túa idade!",
+   "answers": [
+    "idade"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-6",
+   "kind": "riddle",
+   "setup": "Que ten colo pero non ten cabeza?",
+   "punchline": "Unha botella!",
+   "answers": [
+    "botella"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-7",
+   "kind": "riddle",
+   "setup": "Que se pode coller pero non se pode lanzar?",
+   "punchline": "Un arrefriado!",
+   "answers": [
+    "arrefriado",
+    "catarro"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-8",
+   "kind": "riddle",
+   "setup": "Que ten moitos dentes pero non morde?",
+   "punchline": "Un peite!",
+   "answers": [
+    "peite"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-9",
+   "kind": "riddle",
+   "setup": "Que corre pero nunca anda, e ten boca pero nunca fala?",
+   "punchline": "Un río!",
+   "answers": [
+    "río"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-10",
+   "kind": "riddle",
+   "setup": "Que está cheo de buratos pero aínda suxeita a auga?",
+   "punchline": "Unha esponxa!",
+   "answers": [
+    "esponxa"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-11",
+   "kind": "riddle",
+   "setup": "Que ten cabeceira, pés e catro patas?",
+   "punchline": "Unha cama!",
+   "answers": [
+    "cama"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-12",
+   "kind": "riddle",
+   "setup": "Canto máis dás, máis deixas atrás. Que son?",
+   "punchline": "Os pasos!",
+   "answers": [
+    "pasos",
+    "pegadas"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-13",
+   "kind": "riddle",
+   "setup": "Que é teu, pero os demais o usan máis ca ti?",
+   "punchline": "O teu nome!",
+   "answers": [
+    "nome"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-14",
+   "kind": "riddle",
+   "setup": "Que ten un polgar e catro dedos pero non está vivo?",
+   "punchline": "Unha luva!",
+   "answers": [
+    "luva"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-15",
+   "kind": "riddle",
+   "setup": "Que ten moitas palabras pero nunca fala?",
+   "punchline": "Un libro!",
+   "answers": [
+    "libro"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-16",
+   "kind": "riddle",
+   "setup": "Que pode dar a volta ao mundo sen saír dun recanto?",
+   "punchline": "Un selo!",
+   "answers": [
+    "selo"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-17",
+   "kind": "riddle",
+   "setup": "Que ten cara e cruz pero non ten corpo?",
+   "punchline": "Unha moeda!",
+   "answers": [
+    "moeda"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-18",
+   "kind": "riddle",
+   "setup": "Que se fai máis grande canto máis lle quitas?",
+   "punchline": "Un burato!",
+   "answers": [
+    "burato"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-19",
+   "kind": "riddle",
+   "setup": "Que pode encher un cuarto sen ocupar espazo?",
+   "punchline": "A luz!",
+   "answers": [
+    "luz"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-20",
+   "kind": "riddle",
+   "setup": "Que atravesa vilas e campos pero nunca se move?",
+   "punchline": "Un camiño!",
+   "answers": [
+    "camiño",
+    "estrada",
+    "rúa"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-21",
+   "kind": "riddle",
+   "setup": "Que hai que romper antes de poder usalo?",
+   "punchline": "Un ovo!",
+   "answers": [
+    "ovo"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-22",
+   "kind": "riddle",
+   "setup": "Que está sempre diante de ti pero non se ve?",
+   "punchline": "O futuro!",
+   "answers": [
+    "futuro"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-23",
+   "kind": "riddle",
+   "setup": "Que ten patas pero non anda, e respaldo pero non columna?",
+   "punchline": "Unha cadeira!",
+   "answers": [
+    "cadeira"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-24",
+   "kind": "riddle",
+   "setup": "Que voa sen ás e chora sen ollos?",
+   "punchline": "Unha nube!",
+   "answers": [
+    "nube"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-25",
+   "kind": "riddle",
+   "setup": "Que é branco cando está sucio e negro cando está limpo?",
+   "punchline": "Un encerado!",
+   "answers": [
+    "encerado",
+    "lousa"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-26",
+   "kind": "riddle",
+   "setup": "Que se bota cando se quere usar e se recolle cando xa non se quere?",
+   "punchline": "Unha áncora!",
+   "answers": [
+    "áncora"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-27",
+   "kind": "riddle",
+   "setup": "Que ten aneis pero non ten dedos?",
+   "punchline": "Unha árbore!",
+   "answers": [
+    "árbore"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-28",
+   "kind": "riddle",
+   "setup": "Que mes ten 28 días?",
+   "punchline": "Todos!",
+   "answers": [
+    "todos",
+    "cada"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-29",
+   "kind": "riddle",
+   "setup": "Que se pode romper sen tocalo?",
+   "punchline": "Unha promesa!",
+   "answers": [
+    "promesa"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-30",
+   "kind": "riddle",
+   "setup": "Son alta cando son nova e baixa cando son vella. Que son?",
+   "punchline": "Unha vela!",
+   "answers": [
+    "vela",
+    "candea"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-31",
+   "kind": "riddle",
+   "setup": "Que ten moitos ollos pero non ve?",
+   "punchline": "Unha pataca!",
+   "answers": [
+    "pataca"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-32",
+   "kind": "riddle",
+   "setup": "Que se abre cando cae a choiva?",
+   "punchline": "Un paraugas!",
+   "answers": [
+    "paraugas"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-33",
+   "kind": "riddle",
+   "setup": "Que se volve máis agudo canto máis o usas?",
+   "punchline": "O teu cerebro!",
+   "answers": [
+    "cerebro",
+    "mente",
+    "cabeza"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-34",
+   "kind": "riddle",
+   "setup": "Que pesa máis: un quilo de plumas ou un quilo de pedras?",
+   "punchline": "Ningún dos dous: pesan o mesmo!",
+   "answers": [
+    "o mesmo",
+    "igual",
+    "ningún",
+    "os dous"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-35",
+   "kind": "riddle",
+   "setup": "Un galo pon un ovo no alto dun tellado. Cara a que lado rola o ovo?",
+   "punchline": "Os galos non poñen ovos!",
+   "answers": [
+    "non poñen",
+    "non pon",
+    "ningún ovo"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-36",
+   "kind": "riddle",
+   "setup": "Que é tan fráxil que se rompe só con dicir o seu nome?",
+   "punchline": "O silencio!",
+   "answers": [
+    "silencio"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-37",
+   "kind": "riddle",
+   "setup": "Que ten lingua pero non fala?",
+   "punchline": "Un zapato!",
+   "answers": [
+    "zapato",
+    "bota"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-38",
+   "kind": "riddle",
+   "setup": "Que tes mentres o gardas, pero perdes en canto o compartes?",
+   "punchline": "Un segredo!",
+   "answers": [
+    "segredo"
+   ],
+   "machine_translated": true
   }
  ]
 }

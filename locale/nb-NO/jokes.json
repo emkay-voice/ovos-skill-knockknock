@@ -42,7 +42,33 @@
   "count_none": "Jeg kan {count} vitser. Lær meg en, så blir det {more}!",
   "forget_nothing": "Jeg har ikke fortalt noen vits akkurat nå.",
   "forgot_family": "Glemt. Den forteller jeg ikke mer.",
-  "forgot_bundled": "Greit, den forteller jeg ikke igjen."
+  "forgot_bundled": "Greit, den forteller jeg ikke igjen.",
+  "riddle_right": [
+   "Riktig! {answer}",
+   "Den klarte du! {answer}"
+  ],
+  "riddle_wrong": [
+   "Nei – prøv igjen!",
+   "Ikke helt. En gjetning til!"
+  ],
+  "riddle_answer": "Svaret er: {answer}",
+  "no_riddles": "Jeg kan ingen gåter på norsk ennå. Lær meg en! Si: jeg har en gåte til deg.",
+  "riddle_teach_start": [
+   "Å, en gåte! Kom med den – hva er det?",
+   "Ja takk! Hva er gåten?"
+  ],
+  "riddle_give_up": [
+   "Hmm… den var vanskelig. Jeg gir opp. Hva er svaret?",
+   "La meg tenke… nei, jeg gir opp! Hva er det?"
+  ],
+  "not_funny": [
+   "Huff. Da forteller jeg den ikke igjen.",
+   "Greit, den er ute. Den forteller jeg ikke igjen."
+  ],
+  "funny": [
+   "Takk! Den tar jeg igjen en annen gang.",
+   "Så bra du likte den! Den kommer igjen."
+  ]
  },
  "words": {
   "who": [

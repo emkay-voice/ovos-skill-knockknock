@@ -1,6 +1,6 @@
 # <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-knockknock/main/icon.png' card_color='#F25C54' width='50' height='50' style='vertical-align:bottom'/> Knock knock
 
-Knock knock and other jokes, told as a game – and add your own. Tell it a joke and who taught it, and next time it says *"this one's from Sofie!"*. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
+Knock knock and other jokes, and riddles, told as a game – and add your own. Tell it a joke and who taught it, and next time it says *"this one's from Sofie!"*. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
 > **Alpha** – out and in the store, still young. Tell us what you think.
 
@@ -13,6 +13,9 @@ Knock knock and other jokes, told as a game – and add your own. Tell it a joke
 - "Tell me a joke from Sofie"
 - "Tell me a nerd joke"
 - "How many jokes do you know?"
+- "Tell me a riddle" – *"What has four legs but can't walk?"* – two guesses, then the answer
+- "I have a riddle for you" – it tries, gives up, and learns it
+- "That wasn't funny" – it won't tell that one again; "that was funny" – it comes up more often
 - "Forget that joke" – right after one you didn't like
 
 ## How it works
@@ -24,6 +27,10 @@ Knock knock and other jokes, told as a game – and add your own. Tell it a joke
 - **Your devices share them.** With [My Emkay](https://github.com/emkay-voice/ovos-PHAL-plugin-sync), a joke taught to the kitchen Emkay is known in the bedroom too. Without it, the jokes stay on the device.
 - **Nothing rude is learned.** What is taught is checked against the word lists of [ovos-good-manners-pipeline-plugin](https://github.com/OpenVoiceOS/ovos-good-manners-pipeline-plugin), when it is installed.
 - **"Forget that joke"** right after a joke: a taught one is forgotten (on every device), one it came with is not told again. The control panel can bring it back.
+
+**Riddles.** *"Tell me a riddle"*: it asks, and waits for your guess. A wrong guess gets one more try, *"I don't know"* gets the answer. Riddles whose answer is a thing (a table, a towel, a candle …) work in every language, so every language has the same 38. Tell it one of yours (*"I have a riddle for you"*): it gives up, asks the answer and keeps it, like a joke.
+
+**"That wasn't funny"** right after a joke: it isn't told again – on all your devices with My Emkay. **"That was funny"**: it comes up more often.
 
 **What it tells, and when.** It doesn't repeat a joke until most of the others have been told. Christmas jokes come in December, spooky ones in October, and nerd jokes only when you ask for one (or switch them on in the mix).
 
@@ -42,12 +49,15 @@ Everything it says and hears is in all of Emkay's languages: ca-ES, da-DK, de-DE
 
 Jokes are another matter: most of them are wordplay, and wordplay doesn't translate. So:
 
-| Language | Jokes it comes with |
-|---|---|
-| English | 163 – JokeAPI's (puns, nerd, Christmas, spooky) and 17 traditional knock-knock jokes |
-| German | 35 – JokeAPI's and the translated ones |
-| Spanish | 16 – JokeAPI's and the translated ones |
-| The others | 11 that work in any language, machine translated |
+| Language | Jokes | Riddles |
+|---|---|---|
+| English | 191 – JokeAPI's (puns, nerd, Christmas, spooky), 17 traditional knock-knock jokes and 28 folk jokes | 38 |
+| German | 63 – JokeAPI's, and the translated ones | 38 |
+| Danish | 51 – the translated ones and 12 Danish children's classics (*"Hvad er gult og kan ikke svømme?"*) | 38 |
+| Spanish | 44 – JokeAPI's, and the translated ones | 38 |
+| The others | 39 – the translated ones | 38 |
+
+The translated ones are the jokes that don't hang on a play on words: 11 of JokeAPI's and 28 folk jokes (*"Waiter, there's a fly in my soup!"*, the elephant jokes, *"Doctor, doctor …"*).
 
 Every language grows with the jokes your family teaches it. Knock-knock jokes in other languages than English come from you.
 
@@ -55,6 +65,8 @@ Every language grows with the jokes your family teaches it. Knock-knock jokes in
 
 - **[JokeAPI](https://github.com/Sv443-Network/JokeAPI)** by Sv443 (MIT). Only the jokes JokeAPI marks *safe* with no flags, and of those not the ones about grown-up themes, people's looks, nations or death – this is a family assistant. They are in [jokes/](https://github.com/emkay-voice/ovos-skill-knockknock/blob/main/jokes) and work offline; [tools/jokeapi.py](https://github.com/emkay-voice/ovos-skill-knockknock/blob/main/tools/jokeapi.py) fetches and filters them again.
 - **Traditional knock-knock jokes** (Lettuce, Boo, Interrupting cow …) – folklore, nobody's.
+- **Folk jokes and riddles** (ids `f-` and `g-`) – the old ones everybody knows, retold, nobody's; written in English and translated. The riddles are the kind found in the old riddle books for children.
+- **Danish children's classics** (ids `dk-`) – folklore, not yet read through by a Dane.
 - **Translated**: eleven of JokeAPI's that don't hang on a play on words (ids `t-<JokeAPI id>`).
 
 ## Development

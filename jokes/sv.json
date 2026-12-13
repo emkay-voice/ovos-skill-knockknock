@@ -73,6 +73,628 @@
    "setup": "Mamma frågade vart jag skulle ta med henne och äta på mors dag.",
    "punchline": "Jag sa: ”Vi har ju mat hemma.”",
    "machine_translated": true
+  },
+  {
+   "id": "f-1",
+   "kind": "two",
+   "setup": "Servitören, det är en fluga i min soppa!",
+   "punchline": "Sch, inte så högt – då vill alla andra också ha en!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-2",
+   "kind": "two",
+   "setup": "Servitören, vad gör den här flugan i min soppa?",
+   "punchline": "Det ser ut som ryggsim.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-3",
+   "kind": "two",
+   "setup": "Doktorn, doktorn, ingen lyssnar på mig!",
+   "punchline": "Nästa!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-4",
+   "kind": "two",
+   "setup": "Doktorn, doktorn, jag tror att jag är osynlig!",
+   "punchline": "Vem var det som sa det?",
+   "machine_translated": true
+  },
+  {
+   "id": "f-5",
+   "kind": "two",
+   "setup": "Varför målar elefanter tånaglarna röda?",
+   "punchline": "Så att de kan gömma sig i körsbärsträd.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-6",
+   "kind": "two",
+   "setup": "Har du någonsin sett en elefant gömma sig i ett körsbärsträd?",
+   "punchline": "Nej? Där ser du – det fungerar!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-7",
+   "kind": "two",
+   "setup": "Hur får man in fyra elefanter i en liten bil?",
+   "punchline": "Två fram och två bak.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-8",
+   "kind": "two",
+   "setup": "Hur kan man se att det har varit en elefant i kylskåpet?",
+   "punchline": "Fotspår i smöret!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-9",
+   "kind": "two",
+   "setup": "Vad är grått och åker upp och ner?",
+   "punchline": "En elefant i en hiss.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-10",
+   "kind": "two",
+   "setup": "Vad är rött och dåligt för tänderna?",
+   "punchline": "En tegelsten.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-11",
+   "kind": "one",
+   "setup": "Läraren: Var är din läxa? Eleven: Hunden åt upp den. Läraren: Men du har ju ingen hund! Eleven: Nej, det var grannens hund.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-12",
+   "kind": "one",
+   "setup": "En snigel blir påkörd av en sköldpadda. På sjukhuset frågar de vad som hände. Snigeln säger: Jag vet inte, det gick så fort!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-13",
+   "kind": "one",
+   "setup": "Två kor står på en äng. Den ena säger: Mu! Den andra säger: Det var precis det jag skulle säga!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-14",
+   "kind": "two",
+   "setup": "Varför flyger fåglarna söderut på vintern?",
+   "punchline": "För att det är för långt att gå!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-15",
+   "kind": "one",
+   "setup": "Läraren: Om jag har fem äpplen i ena handen och sex äpplen i den andra, vad har jag då? Eleven: Väldigt stora händer!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-16",
+   "kind": "one",
+   "setup": "Två snögubbar står i en trädgård. Den ena säger till den andra: Känner du också doften av morötter?",
+   "machine_translated": true
+  },
+  {
+   "id": "f-17",
+   "kind": "two",
+   "setup": "Vad sa det vänstra ögat till det högra ögat?",
+   "punchline": "Oss emellan: något luktar.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-18",
+   "kind": "two",
+   "setup": "Vad sa den ena väggen till den andra väggen?",
+   "punchline": "Vi ses i hörnet!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-19",
+   "kind": "two",
+   "setup": "Varför gick datorn till doktorn?",
+   "punchline": "Den hade virus!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-20",
+   "kind": "two",
+   "setup": "Vilket djur är starkast?",
+   "punchline": "Snigeln – den bär hela sitt hus på ryggen!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-21",
+   "kind": "two",
+   "setup": "Varför är spöken dåliga på att ljuga?",
+   "punchline": "För att man kan se rakt igenom dem.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-22",
+   "kind": "two",
+   "setup": "Vad har två pucklar och bor på Nordpolen?",
+   "punchline": "En kamel som har gått vilse.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-23",
+   "kind": "one",
+   "setup": "En polis ser en man gå med en pingvin och säger: Ta med den till djurparken! Dagen efter ser han dem igen. Jag sa ju att du skulle ta med den till djurparken! Ja, säger mannen, det gjorde vi i går. I dag ska vi på bio!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-24",
+   "kind": "one",
+   "setup": "En man frågar frisören: Vad kostar en klippning? Hundra. Och en rakning? Femtio. Då vill jag gärna ha håret rakat!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-25",
+   "kind": "one",
+   "setup": "En vandrare frågar en bonde: Hur lång tid tar det att gå till stan? Bonden säger: Gå. Vandraren rycker på axlarna och går. Lite senare ropar bonden: Tjugo minuter! Varför sa du inte det direkt? Jag var ju tvungen att se hur fort du går!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-26",
+   "kind": "two",
+   "setup": "Doktorn, doktorn, jag tror hela tiden att jag är en hund!",
+   "punchline": "Sätt dig ner. – Nej, jag får inte vara uppe i möblerna!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-27",
+   "kind": "two",
+   "setup": "Doktorn, doktorn, jag har brutit armen på två ställen!",
+   "punchline": "Då ska du hålla dig borta från de ställena!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-28",
+   "kind": "two",
+   "setup": "Vad sa nollan till åttan?",
+   "punchline": "Snyggt bälte!",
+   "machine_translated": true
+  },
+  {
+   "id": "g-1",
+   "kind": "riddle",
+   "setup": "Vad har fyra ben men kan inte gå?",
+   "punchline": "Ett bord!",
+   "answers": [
+    "bord",
+    "bordet"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-2",
+   "kind": "riddle",
+   "setup": "Vad har visare men kan inte klappa händerna?",
+   "punchline": "En klocka!",
+   "answers": [
+    "klocka",
+    "klockan",
+    "ur"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-3",
+   "kind": "riddle",
+   "setup": "Vad blir blötare ju mer det torkar?",
+   "punchline": "En handduk!",
+   "answers": [
+    "handduk",
+    "handduken"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-4",
+   "kind": "riddle",
+   "setup": "Vad har ett öga men kan inte se?",
+   "punchline": "En nål!",
+   "answers": [
+    "nål",
+    "nålen",
+    "synål"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-5",
+   "kind": "riddle",
+   "setup": "Vad går upp men kommer aldrig ner igen?",
+   "punchline": "Din ålder!",
+   "answers": [
+    "ålder",
+    "åldern"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-6",
+   "kind": "riddle",
+   "setup": "Vad har en hals men inget huvud?",
+   "punchline": "En flaska!",
+   "answers": [
+    "flaska",
+    "flaskan"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-7",
+   "kind": "riddle",
+   "setup": "Vad kan man fånga men inte kasta?",
+   "punchline": "En förkylning!",
+   "answers": [
+    "förkylning",
+    "förkyld"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-8",
+   "kind": "riddle",
+   "setup": "Vad har många tänder men kan inte bita?",
+   "punchline": "En kam!",
+   "answers": [
+    "kam",
+    "kammen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-9",
+   "kind": "riddle",
+   "setup": "Vad rinner men går aldrig, och har en mynning men pratar aldrig?",
+   "punchline": "En flod!",
+   "answers": [
+    "flod",
+    "floden",
+    "å",
+    "älv"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-10",
+   "kind": "riddle",
+   "setup": "Vad är fullt av hål men kan ändå hålla vatten?",
+   "punchline": "En tvättsvamp!",
+   "answers": [
+    "svamp",
+    "tvättsvamp",
+    "svampen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-11",
+   "kind": "riddle",
+   "setup": "Vad har en huvudgavel, en fotända och fyra ben?",
+   "punchline": "En säng!",
+   "answers": [
+    "säng",
+    "sängen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-12",
+   "kind": "riddle",
+   "setup": "Ju fler du tar, desto fler lämnar du efter dig. Vad är det?",
+   "punchline": "Fotsteg!",
+   "answers": [
+    "fotsteg",
+    "steg",
+    "fotspår"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-13",
+   "kind": "riddle",
+   "setup": "Vad är ditt men används mer av andra än av dig?",
+   "punchline": "Ditt namn!",
+   "answers": [
+    "namn",
+    "namnet"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-14",
+   "kind": "riddle",
+   "setup": "Vad har en tumme och fyra fingrar men lever inte?",
+   "punchline": "En handske!",
+   "answers": [
+    "handske",
+    "handsken",
+    "vante"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-15",
+   "kind": "riddle",
+   "setup": "Vad har massor av ord men säger aldrig något?",
+   "punchline": "En bok!",
+   "answers": [
+    "bok",
+    "boken"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-16",
+   "kind": "riddle",
+   "setup": "Vad kan resa jorden runt och ändå stanna i ett hörn?",
+   "punchline": "Ett frimärke!",
+   "answers": [
+    "frimärke",
+    "frimärket"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-17",
+   "kind": "riddle",
+   "setup": "Vad har ett huvud och en svans men ingen kropp?",
+   "punchline": "Ett mynt!",
+   "answers": [
+    "mynt",
+    "myntet",
+    "krona"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-18",
+   "kind": "riddle",
+   "setup": "Vad blir större ju mer man tar bort från det?",
+   "punchline": "Ett hål!",
+   "answers": [
+    "hål",
+    "hålet"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-19",
+   "kind": "riddle",
+   "setup": "Vad kan fylla ett helt rum men tar ingen plats?",
+   "punchline": "Ljus!",
+   "answers": [
+    "ljus",
+    "ljuset"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-20",
+   "kind": "riddle",
+   "setup": "Vad går genom städer och fält men rör sig aldrig?",
+   "punchline": "En väg!",
+   "answers": [
+    "väg",
+    "vägen",
+    "gata"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-21",
+   "kind": "riddle",
+   "setup": "Vad måste knäckas innan man kan använda det?",
+   "punchline": "Ett ägg!",
+   "answers": [
+    "ägg",
+    "ägget"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-22",
+   "kind": "riddle",
+   "setup": "Vad är alltid framför dig men syns aldrig?",
+   "punchline": "Framtiden!",
+   "answers": [
+    "framtid",
+    "framtiden"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-23",
+   "kind": "riddle",
+   "setup": "Vad har ben men går inte, och rygg men ingen ryggrad?",
+   "punchline": "En stol!",
+   "answers": [
+    "stol",
+    "stolen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-24",
+   "kind": "riddle",
+   "setup": "Vad flyger utan vingar och gråter utan ögon?",
+   "punchline": "Ett moln!",
+   "answers": [
+    "moln",
+    "molnet"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-25",
+   "kind": "riddle",
+   "setup": "Vad är vitt när det är smutsigt och svart när det är rent?",
+   "punchline": "En svart tavla!",
+   "answers": [
+    "tavla",
+    "tavlan",
+    "svart tavla"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-26",
+   "kind": "riddle",
+   "setup": "Vad kastar man ut när man vill använda det och tar in när man inte vill?",
+   "punchline": "Ett ankare!",
+   "answers": [
+    "ankare",
+    "ankaret"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-27",
+   "kind": "riddle",
+   "setup": "Vad har ringar men inga fingrar?",
+   "punchline": "Ett träd!",
+   "answers": [
+    "träd",
+    "trädet"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-28",
+   "kind": "riddle",
+   "setup": "Vilken månad har 28 dagar?",
+   "punchline": "Allihop!",
+   "answers": [
+    "alla",
+    "allihop",
+    "allihopa"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-29",
+   "kind": "riddle",
+   "setup": "Vad kan man bryta utan att röra det?",
+   "punchline": "Ett löfte!",
+   "answers": [
+    "löfte",
+    "löftet"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-30",
+   "kind": "riddle",
+   "setup": "Jag är lång när jag är ung och kort när jag är gammal. Vad är jag?",
+   "punchline": "Ett stearinljus!",
+   "answers": [
+    "ljus",
+    "stearinljus"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-31",
+   "kind": "riddle",
+   "setup": "Vad har massor av ögon men kan inte se?",
+   "punchline": "En potatis!",
+   "answers": [
+    "potatis",
+    "potatisen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-32",
+   "kind": "riddle",
+   "setup": "Vad åker upp när regnet kommer ner?",
+   "punchline": "Ett paraply!",
+   "answers": [
+    "paraply",
+    "paraplyet"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-33",
+   "kind": "riddle",
+   "setup": "Vad blir skarpare ju mer man använder det?",
+   "punchline": "Din hjärna!",
+   "answers": [
+    "hjärna",
+    "hjärnan",
+    "huvud"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-34",
+   "kind": "riddle",
+   "setup": "Vad väger mest: ett kilo fjädrar eller ett kilo stenar?",
+   "punchline": "Ingen av dem – de väger lika mycket!",
+   "answers": [
+    "lika mycket",
+    "samma",
+    "ingen av dem",
+    "lika tungt"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-35",
+   "kind": "riddle",
+   "setup": "En tupp lägger ett ägg uppe på ett tak. Åt vilket håll rullar ägget?",
+   "punchline": "Tuppar lägger inte ägg!",
+   "answers": [
+    "lägger inte",
+    "kan inte lägga",
+    "inga ägg"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-36",
+   "kind": "riddle",
+   "setup": "Vad är så skört att det går sönder bara man säger namnet på det?",
+   "punchline": "Tystnad!",
+   "answers": [
+    "tystnad",
+    "tystnaden"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-37",
+   "kind": "riddle",
+   "setup": "Vad har en tunga men kan inte prata?",
+   "punchline": "En sko!",
+   "answers": [
+    "sko",
+    "skon",
+    "känga"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-38",
+   "kind": "riddle",
+   "setup": "Vad har man så länge man behåller det, men förlorar så fort man delar det?",
+   "punchline": "En hemlighet!",
+   "answers": [
+    "hemlighet",
+    "hemligheten"
+   ],
+   "machine_translated": true
   }
  ]
 }

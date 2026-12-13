@@ -42,7 +42,33 @@
   "count_none": "Me sé {count} chistes. ¡Enséñame uno y serán {more}!",
   "forget_nothing": "No acabo de contar ningún chiste.",
   "forgot_family": "Olvidado. No lo volveré a contar.",
-  "forgot_bundled": "Vale, no lo volveré a contar."
+  "forgot_bundled": "Vale, no lo volveré a contar.",
+  "riddle_right": [
+   "¡Correcto! {answer}",
+   "¡Acertaste! {answer}"
+  ],
+  "riddle_wrong": [
+   "¡No! Inténtalo otra vez.",
+   "No del todo. ¡Otro intento!"
+  ],
+  "riddle_answer": "La respuesta es: {answer}",
+  "no_riddles": "Todavía no sé adivinanzas en español. ¡Enséñame una! Di: tengo una adivinanza para ti.",
+  "riddle_teach_start": [
+   "¡Uy, una adivinanza! Venga, ¿cuál es?",
+   "¡Sí, por favor! ¿Cuál es la adivinanza?"
+  ],
+  "riddle_give_up": [
+   "Mmm… es difícil. Me rindo. ¿Cuál es la respuesta?",
+   "Déjame pensar… ¡no, me rindo! ¿Qué es?"
+  ],
+  "not_funny": [
+   "Vaya. Entonces no lo vuelvo a contar.",
+   "Vale, ese queda fuera. No lo volveré a contar."
+  ],
+  "funny": [
+   "¡Gracias! Lo volveré a contar otro día.",
+   "¡Me alegra que te gustara! Volverá a salir."
+  ]
  },
  "words": {
   "who": [

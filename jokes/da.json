@@ -73,6 +73,713 @@
    "setup": "Mor spurgte, hvor jeg ville tage hende med ud at spise på mors dag.",
    "punchline": "Jeg sagde: »Vi har da mad derhjemme.«",
    "machine_translated": true
+  },
+  {
+   "id": "f-1",
+   "kind": "two",
+   "setup": "Tjener, der er en flue i min suppe!",
+   "punchline": "Shh, ikke så højt – så vil de andre også have en!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-2",
+   "kind": "two",
+   "setup": "Tjener, hvad laver den flue i min suppe?",
+   "punchline": "Det ligner rygsvømning.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-3",
+   "kind": "two",
+   "setup": "Doktor, doktor, der er ingen, der hører efter, hvad jeg siger!",
+   "punchline": "Næste!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-4",
+   "kind": "two",
+   "setup": "Doktor, doktor, jeg tror, jeg er usynlig!",
+   "punchline": "Hvem var det, der sagde det?",
+   "machine_translated": true
+  },
+  {
+   "id": "f-5",
+   "kind": "two",
+   "setup": "Hvorfor maler elefanter tåneglene røde?",
+   "punchline": "Så de kan gemme sig i kirsebærtræer.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-6",
+   "kind": "two",
+   "setup": "Har du nogensinde set en elefant gemme sig i et kirsebærtræ?",
+   "punchline": "Nej? Der kan du se – det virker!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-7",
+   "kind": "two",
+   "setup": "Hvordan får man fire elefanter ind i en lille bil?",
+   "punchline": "To foran og to bagi.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-8",
+   "kind": "two",
+   "setup": "Hvordan kan man se, at der har været en elefant i køleskabet?",
+   "punchline": "Fodspor i smørret!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-9",
+   "kind": "two",
+   "setup": "Hvad er gråt og kører op og ned?",
+   "punchline": "En elefant i en elevator.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-10",
+   "kind": "two",
+   "setup": "Hvad er rødt og dårligt for tænderne?",
+   "punchline": "En mursten.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-11",
+   "kind": "one",
+   "setup": "Læreren: Hvor er dine lektier? Eleven: Hunden har spist dem. Læreren: Men du har jo ingen hund! Eleven: Nej, det var naboens hund.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-12",
+   "kind": "one",
+   "setup": "En snegl bliver kørt ned af en skildpadde. På hospitalet spørger de, hvad der skete. Sneglen siger: Det ved jeg ikke, det gik så stærkt!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-13",
+   "kind": "one",
+   "setup": "To køer står på en mark. Den ene siger: Muh! Den anden siger: Det var lige det, jeg ville sige!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-14",
+   "kind": "two",
+   "setup": "Hvorfor flyver fuglene sydpå om vinteren?",
+   "punchline": "Fordi der er for langt at gå!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-15",
+   "kind": "one",
+   "setup": "Læreren: Hvis jeg har fem æbler i den ene hånd og seks æbler i den anden, hvad har jeg så? Eleven: Meget store hænder!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-16",
+   "kind": "one",
+   "setup": "To snemænd står i en have. Den ene siger til den anden: Kan du også lugte gulerødder?",
+   "machine_translated": true
+  },
+  {
+   "id": "f-17",
+   "kind": "two",
+   "setup": "Hvad sagde det venstre øje til det højre øje?",
+   "punchline": "Mellem os sagt: Der er noget, der lugter.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-18",
+   "kind": "two",
+   "setup": "Hvad sagde den ene væg til den anden væg?",
+   "punchline": "Vi ses ved hjørnet!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-19",
+   "kind": "two",
+   "setup": "Hvorfor gik computeren til lægen?",
+   "punchline": "Den havde virus!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-20",
+   "kind": "two",
+   "setup": "Hvilket dyr er det stærkeste?",
+   "punchline": "Sneglen – den bærer hele sit hus på ryggen!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-21",
+   "kind": "two",
+   "setup": "Hvorfor er spøgelser dårlige til at lyve?",
+   "punchline": "Fordi man kan se lige igennem dem.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-22",
+   "kind": "two",
+   "setup": "Hvad har to pukler og bor på Nordpolen?",
+   "punchline": "En kamel, der er faret vild.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-23",
+   "kind": "one",
+   "setup": "En betjent ser en mand gå med en pingvin og siger: Tag den med i zoologisk have! Dagen efter ser han dem igen. Jeg sagde jo, du skulle tage den med i zoo! Ja, siger manden, det gjorde vi i går. I dag skal vi i biografen!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-24",
+   "kind": "one",
+   "setup": "En mand spørger frisøren: Hvad koster en klipning? Hundrede. Og en barbering? Halvtreds. Så vil jeg gerne have håret barberet af!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-25",
+   "kind": "one",
+   "setup": "En vandrer spørger en bonde: Hvor lang tid tager det at gå til byen? Bonden siger: Gå. Vandreren trækker på skuldrene og går. Lidt efter råber bonden: Tyve minutter! Hvorfor sagde du det ikke før? Jeg skulle lige se, hvor hurtigt du går!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-26",
+   "kind": "two",
+   "setup": "Doktor, doktor, jeg tror hele tiden, at jeg er en hund!",
+   "punchline": "Sæt dig ned. – Nej, jeg må ikke komme op i møblerne!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-27",
+   "kind": "two",
+   "setup": "Doktor, doktor, jeg har brækket armen to steder!",
+   "punchline": "Så skal du holde dig væk fra de steder!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-28",
+   "kind": "two",
+   "setup": "Hvad sagde nullet til ottetallet?",
+   "punchline": "Flot bælte!",
+   "machine_translated": true
+  },
+  {
+   "id": "g-1",
+   "kind": "riddle",
+   "setup": "Hvad har fire ben, men kan ikke gå?",
+   "punchline": "Et bord!",
+   "answers": [
+    "bord",
+    "bordet"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-2",
+   "kind": "riddle",
+   "setup": "Hvad har visere, men kan ikke klappe?",
+   "punchline": "Et ur!",
+   "answers": [
+    "ur",
+    "uret",
+    "vækkeur"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-3",
+   "kind": "riddle",
+   "setup": "Hvad bliver vådere, jo mere det tørrer?",
+   "punchline": "Et håndklæde!",
+   "answers": [
+    "håndklæde",
+    "håndklædet"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-4",
+   "kind": "riddle",
+   "setup": "Hvad har et øje, men kan ikke se?",
+   "punchline": "En nål!",
+   "answers": [
+    "nål",
+    "nålen",
+    "synål"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-5",
+   "kind": "riddle",
+   "setup": "Hvad går op, men kommer aldrig ned igen?",
+   "punchline": "Din alder!",
+   "answers": [
+    "alder",
+    "alderen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-6",
+   "kind": "riddle",
+   "setup": "Hvad har en hals, men intet hoved?",
+   "punchline": "En flaske!",
+   "answers": [
+    "flaske",
+    "flasken"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-7",
+   "kind": "riddle",
+   "setup": "Hvad kan man fange, men ikke kaste?",
+   "punchline": "En forkølelse!",
+   "answers": [
+    "forkølelse",
+    "forkølet"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-8",
+   "kind": "riddle",
+   "setup": "Hvad har mange tænder, men kan ikke bide?",
+   "punchline": "En kam!",
+   "answers": [
+    "kam",
+    "kammen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-9",
+   "kind": "riddle",
+   "setup": "Hvad løber, men går aldrig, og har en munding, men taler aldrig?",
+   "punchline": "En å!",
+   "answers": [
+    "å",
+    "åen",
+    "flod",
+    "floden"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-10",
+   "kind": "riddle",
+   "setup": "Hvad er fuld af huller, men kan stadig holde på vand?",
+   "punchline": "En svamp!",
+   "answers": [
+    "svamp",
+    "svampen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-11",
+   "kind": "riddle",
+   "setup": "Hvad har et hovedgærde, en fodende og fire ben?",
+   "punchline": "En seng!",
+   "answers": [
+    "seng",
+    "sengen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-12",
+   "kind": "riddle",
+   "setup": "Jo flere du tager, jo flere efterlader du. Hvad er det?",
+   "punchline": "Fodtrin!",
+   "answers": [
+    "fodtrin",
+    "skridt",
+    "fodspor"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-13",
+   "kind": "riddle",
+   "setup": "Hvad er dit, men bliver brugt mere af andre end af dig selv?",
+   "punchline": "Dit navn!",
+   "answers": [
+    "navn",
+    "navnet"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-14",
+   "kind": "riddle",
+   "setup": "Hvad har en tommelfinger og fire fingre, men er ikke levende?",
+   "punchline": "En handske!",
+   "answers": [
+    "handske",
+    "handsken",
+    "vante"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-15",
+   "kind": "riddle",
+   "setup": "Hvad har masser af ord, men siger aldrig noget?",
+   "punchline": "En bog!",
+   "answers": [
+    "bog",
+    "bogen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-16",
+   "kind": "riddle",
+   "setup": "Hvad kan rejse jorden rundt og alligevel blive i et hjørne?",
+   "punchline": "Et frimærke!",
+   "answers": [
+    "frimærke",
+    "frimærket"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-17",
+   "kind": "riddle",
+   "setup": "Hvad har et hoved og en hale, men ingen krop?",
+   "punchline": "En mønt!",
+   "answers": [
+    "mønt",
+    "mønten",
+    "krone"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-18",
+   "kind": "riddle",
+   "setup": "Hvad bliver større, jo mere man tager fra det?",
+   "punchline": "Et hul!",
+   "answers": [
+    "hul",
+    "hullet"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-19",
+   "kind": "riddle",
+   "setup": "Hvad kan fylde et helt rum, men fylder ingenting?",
+   "punchline": "Lys!",
+   "answers": [
+    "lys",
+    "lyset"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-20",
+   "kind": "riddle",
+   "setup": "Hvad går gennem byer og marker, men flytter sig aldrig?",
+   "punchline": "En vej!",
+   "answers": [
+    "vej",
+    "vejen",
+    "gade"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-21",
+   "kind": "riddle",
+   "setup": "Hvad skal knuses, før man kan bruge det?",
+   "punchline": "Et æg!",
+   "answers": [
+    "æg",
+    "ægget"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-22",
+   "kind": "riddle",
+   "setup": "Hvad er altid foran dig, men kan ikke ses?",
+   "punchline": "Fremtiden!",
+   "answers": [
+    "fremtid",
+    "fremtiden"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-23",
+   "kind": "riddle",
+   "setup": "Hvad har ben, men går ikke, og en ryg, men ingen rygrad?",
+   "punchline": "En stol!",
+   "answers": [
+    "stol",
+    "stolen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-24",
+   "kind": "riddle",
+   "setup": "Hvad flyver uden vinger og græder uden øjne?",
+   "punchline": "En sky!",
+   "answers": [
+    "sky",
+    "skyen",
+    "skyer"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-25",
+   "kind": "riddle",
+   "setup": "Hvad er hvidt, når det er beskidt, og sort, når det er rent?",
+   "punchline": "En tavle!",
+   "answers": [
+    "tavle",
+    "tavlen",
+    "sort tavle"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-26",
+   "kind": "riddle",
+   "setup": "Hvad kaster man ud, når man vil bruge det, og tager ind, når man ikke vil?",
+   "punchline": "Et anker!",
+   "answers": [
+    "anker",
+    "ankeret"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-27",
+   "kind": "riddle",
+   "setup": "Hvad har ringe, men ingen fingre?",
+   "punchline": "Et træ!",
+   "answers": [
+    "træ",
+    "træet"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-28",
+   "kind": "riddle",
+   "setup": "Hvilken måned har 28 dage?",
+   "punchline": "Dem alle sammen!",
+   "answers": [
+    "alle",
+    "allesammen",
+    "dem alle"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-29",
+   "kind": "riddle",
+   "setup": "Hvad kan man bryde uden at røre ved det?",
+   "punchline": "Et løfte!",
+   "answers": [
+    "løfte",
+    "løftet"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-30",
+   "kind": "riddle",
+   "setup": "Jeg er høj, når jeg er ung, og lav, når jeg er gammel. Hvad er jeg?",
+   "punchline": "Et stearinlys!",
+   "answers": [
+    "lys",
+    "stearinlys",
+    "levende lys"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-31",
+   "kind": "riddle",
+   "setup": "Hvad har masser af øjne, men kan ikke se?",
+   "punchline": "En kartoffel!",
+   "answers": [
+    "kartoffel",
+    "kartoflen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-32",
+   "kind": "riddle",
+   "setup": "Hvad går op, når regnen kommer ned?",
+   "punchline": "En paraply!",
+   "answers": [
+    "paraply",
+    "paraplyen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-33",
+   "kind": "riddle",
+   "setup": "Hvad bliver skarpere, jo mere man bruger det?",
+   "punchline": "Din hjerne!",
+   "answers": [
+    "hjerne",
+    "hjernen",
+    "hoved"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-34",
+   "kind": "riddle",
+   "setup": "Hvad vejer mest: et kilo fjer eller et kilo sten?",
+   "punchline": "Ingen af dem – de vejer det samme!",
+   "answers": [
+    "samme",
+    "lige meget",
+    "ingen af dem",
+    "lige tungt"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-35",
+   "kind": "riddle",
+   "setup": "En hane lægger et æg oppe på et tag. Hvilken vej triller ægget?",
+   "punchline": "Haner lægger ikke æg!",
+   "answers": [
+    "lægger ikke",
+    "kan ikke lægge",
+    "ikke æg"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-36",
+   "kind": "riddle",
+   "setup": "Hvad er så skrøbeligt, at det går i stykker, bare man siger navnet på det?",
+   "punchline": "Stilhed!",
+   "answers": [
+    "stilhed",
+    "stilheden",
+    "tavshed"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-37",
+   "kind": "riddle",
+   "setup": "Hvad har en tunge, men kan ikke tale?",
+   "punchline": "En sko!",
+   "answers": [
+    "sko",
+    "skoen",
+    "støvle"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-38",
+   "kind": "riddle",
+   "setup": "Hvad har man, så længe man holder på det, men mister, så snart man deler det?",
+   "punchline": "En hemmelighed!",
+   "answers": [
+    "hemmelighed",
+    "hemmeligheden"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "dk-1",
+   "kind": "two",
+   "traditional": true,
+   "setup": "Hvad er gult og kan ikke svømme?",
+   "punchline": "En gravko!"
+  },
+  {
+   "id": "dk-2",
+   "kind": "two",
+   "traditional": true,
+   "setup": "Hvad er det sværeste ved at lære at cykle?",
+   "punchline": "Asfalten."
+  },
+  {
+   "id": "dk-3",
+   "kind": "two",
+   "traditional": true,
+   "setup": "Hvad sagde den store skorsten til den lille skorsten?",
+   "punchline": "Du er alt for ung til at ryge!"
+  },
+  {
+   "id": "dk-4",
+   "kind": "two",
+   "traditional": true,
+   "setup": "Hvad kalder man en ko uden ben?",
+   "punchline": "Hakkebøf."
+  },
+  {
+   "id": "dk-5",
+   "kind": "two",
+   "traditional": true,
+   "setup": "Hvad har fire ben og kan flyve?",
+   "punchline": "To fugle."
+  },
+  {
+   "id": "dk-6",
+   "kind": "two",
+   "traditional": true,
+   "setup": "Hvad er sort og hvidt og rødt over det hele?",
+   "punchline": "En zebra, der er blevet flov."
+  },
+  {
+   "id": "dk-7",
+   "kind": "two",
+   "traditional": true,
+   "setup": "Hvad står der på bunden af en flaske?",
+   "punchline": "Åbn i den anden ende."
+  },
+  {
+   "id": "dk-8",
+   "kind": "two",
+   "traditional": true,
+   "setup": "Hvad siger sneglen, når den sidder på ryggen af en skildpadde?",
+   "punchline": "Juhuuu!"
+  },
+  {
+   "id": "dk-9",
+   "kind": "two",
+   "traditional": true,
+   "setup": "Hvad gør man, hvis der sidder en elefant på ens stol?",
+   "punchline": "Man finder en anden stol."
+  },
+  {
+   "id": "dk-10",
+   "kind": "two",
+   "traditional": true,
+   "setup": "Hvorfor har bjørne pels på?",
+   "punchline": "Fordi de ville se dumme ud i strikketrøjer."
+  },
+  {
+   "id": "dk-11",
+   "kind": "one",
+   "traditional": true,
+   "setup": "En mand kommer til lægen med en frø på hovedet. Lægen spørger: Hvad er der dog sket? Så siger frøen: Det startede med en vorte under foden!"
+  },
+  {
+   "id": "dk-12",
+   "kind": "knock",
+   "traditional": true,
+   "name": "Ole",
+   "punchline": "Olé, olé, olé!"
   }
  ]
 }

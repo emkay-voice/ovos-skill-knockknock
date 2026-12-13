@@ -42,7 +42,33 @@
   "count_none": "Jag kan {count} skämt. Lär mig ett, så blir det {more}!",
   "forget_nothing": "Jag har inte berättat något skämt just nu.",
   "forgot_family": "Glömt. Det berättar jag inte mer.",
-  "forgot_bundled": "Okej, det berättar jag inte igen."
+  "forgot_bundled": "Okej, det berättar jag inte igen.",
+  "riddle_right": [
+   "Rätt! {answer}",
+   "Den klarade du! {answer}"
+  ],
+  "riddle_wrong": [
+   "Nej – försök igen!",
+   "Inte riktigt. En gissning till!"
+  ],
+  "riddle_answer": "Svaret är: {answer}",
+  "no_riddles": "Jag kan inga gåtor på svenska än. Lär mig en! Säg: jag har en gåta till dig.",
+  "riddle_teach_start": [
+   "Åh, en gåta! Kom igen – vad är det?",
+   "Ja tack! Vad är gåtan?"
+  ],
+  "riddle_give_up": [
+   "Hmm… den var svår. Jag ger upp. Vad är svaret?",
+   "Låt mig tänka… nej, jag ger upp! Vad är det?"
+  ],
+  "not_funny": [
+   "Åh nej. Då berättar jag det inte igen.",
+   "Okej, det är ute. Det berättar jag inte igen."
+  ],
+  "funny": [
+   "Tack! Det tar jag igen en annan gång.",
+   "Kul att du gillade det! Det kommer igen."
+  ]
  },
  "words": {
   "who": [

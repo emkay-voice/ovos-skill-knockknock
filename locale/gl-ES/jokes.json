@@ -42,7 +42,33 @@
   "count_none": "Sei {count} chistes. Ensíname un e serán {more}!",
   "forget_nothing": "Non acabo de contar ningún chiste.",
   "forgot_family": "Esquecido. Non o volverei contar.",
-  "forgot_bundled": "Vale, non o volverei contar."
+  "forgot_bundled": "Vale, non o volverei contar.",
+  "riddle_right": [
+   "Correcto! {answer}",
+   "Acertaches! {answer}"
+  ],
+  "riddle_wrong": [
+   "Non! Téntao outra vez.",
+   "Non de todo. Outro intento!"
+  ],
+  "riddle_answer": "A resposta é: {answer}",
+  "no_riddles": "Aínda non sei adiviñas en galego. Ensíname unha! Di: teño unha adiviña para ti.",
+  "riddle_teach_start": [
+   "Uh, unha adiviña! Veña, cal é?",
+   "Si, por favor! Cal é a adiviña?"
+  ],
+  "riddle_give_up": [
+   "Mmm… é difícil. Ríndome. Cal é a resposta?",
+   "Déixame pensar… non, ríndome! Que é?"
+  ],
+  "not_funny": [
+   "Vaites. Entón non o volvo contar.",
+   "Vale, ese queda fóra. Non o volverei contar."
+  ],
+  "funny": [
+   "Grazas! Volvereino contar outro día.",
+   "Alégrome de que che gustase! Volverá saír."
+  ]
  },
  "words": {
   "who": [
