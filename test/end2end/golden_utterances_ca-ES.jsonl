@@ -6,12 +6,29 @@
 {"utterance": "explica'm l'acudit de Sofie", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
 {"utterance": "explica'm un acudit de Sofie", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
 {"utterance": "explica'm l'acudit que et va ensenyar Sofie", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "ha tingut gràcia", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
+{"utterance": "que divertit", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
+{"utterance": "aquest era bo", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
+{"utterance": "m'ha agradat aquest", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
 {"utterance": "toc toc", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
 {"utterance": "toc toc toc", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
 {"utterance": "explica'm un acudit de toc toc", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
 {"utterance": "saps un acudit de toc toc", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
 {"utterance": "explica'm un acudit friki", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
 {"utterance": "saps un acudit friki", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
+{"utterance": "no té gràcia", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "no ha tingut gràcia", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "no m'ha fet gràcia", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "aquest acudit era dolent", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "quin avorriment", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "digues me una endevinalla", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "fes me una endevinalla", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "saps alguna endevinalles", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "una altra endevinalla", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "tinc una endevinalla per a tu", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
+{"utterance": "et vull fer una endevinalla", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
+{"utterance": "pots endevinar la meva endevinalla", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
+{"utterance": "em sé una endevinalla", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
 {"utterance": "et vull ensenyar un acudit", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
 {"utterance": "puc ensenyar un acudit", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
 {"utterance": "tinc un acudit per a tu", "lang": "ca-ES", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}

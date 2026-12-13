@@ -5,12 +5,29 @@
 {"utterance": "glem den siste vitsen", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "forget.intent", "machine_generated": true}
 {"utterance": "fortell meg en vits fra Sofie", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
 {"utterance": "fortell vitsen Sofie lærte deg", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "den var morsom", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
+{"utterance": "det var morsomt", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
+{"utterance": "den var god", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
+{"utterance": "den likte jeg", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
 {"utterance": "bank bank", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
 {"utterance": "bank bank bank", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
 {"utterance": "fortell meg en bank bank vits", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
 {"utterance": "kan du en bank bank vits", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
 {"utterance": "fortell meg en nerde vits", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
 {"utterance": "fortell meg en nerdevits", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
+{"utterance": "den var ikke morsom", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "det var ikke morsomt", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "ikke morsom", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "den var dårlig", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "den var kjedelig", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "fortell meg en gåte", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "gi meg en gåte", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "kan du noen gåter", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "en gåte til", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "jeg har en gåte til deg", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
+{"utterance": "jeg vil gi deg en gåte", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
+{"utterance": "kan du gjette gåten min", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
+{"utterance": "jeg kan en gåte", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
 {"utterance": "jeg vil lære deg en vits", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
 {"utterance": "kan jeg lære deg en vits", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
 {"utterance": "jeg har en vits til deg", "lang": "nb-NO", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}

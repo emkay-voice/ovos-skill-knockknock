@@ -42,7 +42,33 @@
   "count_none": "Ik ken {count} moppen. Leer me er een, dan worden het er {more}!",
   "forget_nothing": "Ik heb net geen mop verteld.",
   "forgot_family": "Vergeten. Die vertel ik niet meer.",
-  "forgot_bundled": "Oké, die vertel ik niet meer."
+  "forgot_bundled": "Oké, die vertel ik niet meer.",
+  "riddle_right": [
+   "Goed zo! {answer}",
+   "Geraden! {answer}"
+  ],
+  "riddle_wrong": [
+   "Nee – probeer het nog eens!",
+   "Niet helemaal. Nog één gok!"
+  ],
+  "riddle_answer": "Het antwoord is: {answer}",
+  "no_riddles": "Ik ken nog geen raadsels in het Nederlands. Leer me er een! Zeg: ik heb een raadsel voor je.",
+  "riddle_teach_start": [
+   "O, een raadsel! Kom maar op – wat is het?",
+   "Graag! Wat is het raadsel?"
+  ],
+  "riddle_give_up": [
+   "Hmm… die is moeilijk. Ik geef het op. Wat is het antwoord?",
+   "Even denken… nee, ik geef het op! Wat is het?"
+  ],
+  "not_funny": [
+   "Jammer. Dan vertel ik die niet meer.",
+   "Oké, die gaat eruit. Die vertel ik niet meer."
+  ],
+  "funny": [
+   "Dank je! Die vertel ik nog eens.",
+   "Fijn dat je hem leuk vond! Hij komt nog terug."
+  ]
  },
  "words": {
   "who": [

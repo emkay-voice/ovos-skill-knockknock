@@ -42,7 +42,33 @@
   "count_none": "Ich kenne {count} Witze. Bring mir einen bei, dann sind es {more}!",
   "forget_nothing": "Ich habe gerade keinen Witz erzählt.",
   "forgot_family": "Vergessen. Den erzähle ich nicht mehr.",
-  "forgot_bundled": "Okay, den erzähle ich nicht wieder."
+  "forgot_bundled": "Okay, den erzähle ich nicht wieder.",
+  "riddle_right": [
+   "Richtig! {answer}",
+   "Gewusst! {answer}"
+  ],
+  "riddle_wrong": [
+   "Nein – versuch's nochmal!",
+   "Nicht ganz. Noch ein Versuch!"
+  ],
+  "riddle_answer": "Die Lösung ist: {answer}",
+  "no_riddles": "Ich kenne noch keine Rätsel auf Deutsch. Bring mir eins bei! Sag: Ich habe ein Rätsel für dich.",
+  "riddle_teach_start": [
+   "Oh, ein Rätsel! Los – was ist es?",
+   "Ja, bitte! Wie lautet das Rätsel?"
+  ],
+  "riddle_give_up": [
+   "Hmm… das ist schwer. Ich gebe auf. Was ist die Lösung?",
+   "Lass mich überlegen… nein, ich gebe auf! Was ist es?"
+  ],
+  "not_funny": [
+   "Schade. Dann erzähle ich den nicht wieder.",
+   "Okay, der fliegt raus. Den erzähle ich nicht wieder."
+  ],
+  "funny": [
+   "Danke! Den erzähle ich irgendwann wieder.",
+   "Schön, dass er dir gefallen hat! Er kommt wieder."
+  ]
  },
  "words": {
   "who": [

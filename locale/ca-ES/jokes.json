@@ -42,7 +42,33 @@
   "count_none": "Sé {count} acudits. Ensenya-me'n un i en seran {more}!",
   "forget_nothing": "No acabo d'explicar cap acudit.",
   "forgot_family": "Oblidat. No l'explicaré més.",
-  "forgot_bundled": "D'acord, no l'explicaré més."
+  "forgot_bundled": "D'acord, no l'explicaré més.",
+  "riddle_right": [
+   "Correcte! {answer}",
+   "L'has encertada! {answer}"
+  ],
+  "riddle_wrong": [
+   "No! Torna-ho a provar.",
+   "No del tot. Un altre intent!"
+  ],
+  "riddle_answer": "La resposta és: {answer}",
+  "no_riddles": "Encara no sé endevinalles en català. Ensenya-me'n una! Digues: tinc una endevinalla per a tu.",
+  "riddle_teach_start": [
+   "Uau, una endevinalla! Som-hi, quina és?",
+   "Sí, si us plau! Quina és l'endevinalla?"
+  ],
+  "riddle_give_up": [
+   "Mmm… és difícil. Em rendeixo. Quina és la resposta?",
+   "Deixa'm pensar… no, em rendeixo! Què és?"
+  ],
+  "not_funny": [
+   "Vaja. Doncs no l'explicaré més.",
+   "D'acord, aquest queda fora. No l'explicaré més."
+  ],
+  "funny": [
+   "Gràcies! El tornaré a explicar un altre dia.",
+   "M'alegro que t'hagi agradat! Tornarà a sortir."
+  ]
  },
  "words": {
   "who": [

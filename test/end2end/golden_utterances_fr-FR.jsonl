@@ -6,12 +6,29 @@
 {"utterance": "raconte la blague de Sofie", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
 {"utterance": "raconte moi une blague de Sofie", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
 {"utterance": "raconte la blague que Sofie t'a apprise", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "elle était drôle", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
+{"utterance": "c'était drôle", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
+{"utterance": "elle était bonne", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
+{"utterance": "j'ai aimé celle là", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
 {"utterance": "toc toc", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
 {"utterance": "toc toc toc", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
 {"utterance": "raconte moi une blague toc toc", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
 {"utterance": "tu connais une blague toc toc", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
 {"utterance": "raconte moi une blague de geek", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
 {"utterance": "tu connais une blague geek", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
+{"utterance": "elle n'était pas drôle", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "c'était pas drôle", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "pas drôle", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "elle était nulle", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "elle était ennuyeuse", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "raconte moi une devinette", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "donne moi une devinette", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "tu connais des devinettes", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "encore une devinette", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "j'ai une devinette pour toi", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
+{"utterance": "je veux te poser une devinette", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
+{"utterance": "tu peux deviner ma devinette", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
+{"utterance": "je connais une devinette", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
 {"utterance": "je veux t'apprendre une blague", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
 {"utterance": "je peux t'apprendre une blague", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
 {"utterance": "j'ai une blague pour toi", "lang": "fr-FR", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}

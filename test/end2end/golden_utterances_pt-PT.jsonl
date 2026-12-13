@@ -6,12 +6,29 @@
 {"utterance": "conta a piada de Sofie", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
 {"utterance": "conta uma piada de Sofie", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
 {"utterance": "conta a piada que Sofie te ensinou", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "from.intent", "machine_generated": true}
+{"utterance": "teve graça", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
+{"utterance": "que engraçado", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
+{"utterance": "essa foi boa", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
+{"utterance": "gostei dessa", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "funny.intent", "machine_generated": true}
 {"utterance": "toc toc", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
 {"utterance": "toc toc toc", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock.intent", "machine_generated": true}
 {"utterance": "conta uma piada de toc toc", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
 {"utterance": "sabe uma piada de toc toc", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "knock_tell.intent", "machine_generated": true}
 {"utterance": "conta uma piada nerd", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
 {"utterance": "sabe uma piada nerd", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "nerd.intent", "machine_generated": true}
+{"utterance": "não teve graça", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "não tem graça", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "essa foi má", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "essa piada foi chata", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "que chato", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "not_funny.intent", "machine_generated": true}
+{"utterance": "conta me uma adivinha", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "me faz uma adivinha", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "sabes alguma adivinhas", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "outra adivinha", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle.intent", "machine_generated": true}
+{"utterance": "tenho uma adivinha para ti", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
+{"utterance": "quero fazer te uma adivinha", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
+{"utterance": "consegues adivinhar a minha adivinha", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
+{"utterance": "sei uma adivinha", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "riddle_teach.intent", "machine_generated": true}
 {"utterance": "quero ensinar te uma piada", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
 {"utterance": "posso te ensinar uma piada", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}
 {"utterance": "tenho uma piada para ti", "lang": "pt-PT", "skill_id": "ovos-skill-knockknock.emkay-voice", "intent_label": "teach.intent", "machine_generated": true}

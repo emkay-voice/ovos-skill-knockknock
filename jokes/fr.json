@@ -73,6 +73,599 @@
    "setup": "Maman m'a demandé où je l'emmenais manger pour la fête des mères.",
    "punchline": "Je lui ai dit : « On a déjà à manger à la maison. »",
    "machine_translated": true
+  },
+  {
+   "id": "f-1",
+   "kind": "two",
+   "setup": "Garçon, il y a une mouche dans ma soupe !",
+   "punchline": "Chut, pas si fort – sinon tout le monde va en vouloir une !",
+   "machine_translated": true
+  },
+  {
+   "id": "f-2",
+   "kind": "two",
+   "setup": "Garçon, que fait cette mouche dans ma soupe ?",
+   "punchline": "On dirait du dos crawlé.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-3",
+   "kind": "two",
+   "setup": "Docteur, docteur, personne ne m'écoute !",
+   "punchline": "Au suivant !",
+   "machine_translated": true
+  },
+  {
+   "id": "f-4",
+   "kind": "two",
+   "setup": "Docteur, docteur, je crois que je suis invisible !",
+   "punchline": "Qui a dit ça ?",
+   "machine_translated": true
+  },
+  {
+   "id": "f-5",
+   "kind": "two",
+   "setup": "Pourquoi les éléphants se peignent-ils les ongles des pieds en rouge ?",
+   "punchline": "Pour se cacher dans les cerisiers.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-6",
+   "kind": "two",
+   "setup": "Tu as déjà vu un éléphant caché dans un cerisier ?",
+   "punchline": "Non ? Tu vois – ça marche !",
+   "machine_translated": true
+  },
+  {
+   "id": "f-7",
+   "kind": "two",
+   "setup": "Comment fait-on entrer quatre éléphants dans une petite voiture ?",
+   "punchline": "Deux devant et deux derrière.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-8",
+   "kind": "two",
+   "setup": "Comment sait-on qu'un éléphant est passé dans le frigo ?",
+   "punchline": "Aux traces de pas dans le beurre !",
+   "machine_translated": true
+  },
+  {
+   "id": "f-9",
+   "kind": "two",
+   "setup": "Qu'est-ce qui est gris et qui monte et descend ?",
+   "punchline": "Un éléphant dans un ascenseur.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-10",
+   "kind": "two",
+   "setup": "Qu'est-ce qui est rouge et mauvais pour les dents ?",
+   "punchline": "Une brique.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-11",
+   "kind": "one",
+   "setup": "La maîtresse : Où sont tes devoirs ? L'élève : Le chien les a mangés. La maîtresse : Mais tu n'as pas de chien ! L'élève : Non, c'était le chien du voisin.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-12",
+   "kind": "one",
+   "setup": "Un escargot se fait renverser par une tortue. À l'hôpital, on lui demande ce qui s'est passé. L'escargot répond : Je ne sais pas, tout est allé si vite !",
+   "machine_translated": true
+  },
+  {
+   "id": "f-13",
+   "kind": "one",
+   "setup": "Deux vaches sont dans un pré. L'une dit : Meuh ! L'autre répond : J'allais justement dire la même chose !",
+   "machine_translated": true
+  },
+  {
+   "id": "f-14",
+   "kind": "two",
+   "setup": "Pourquoi les oiseaux partent-ils vers le sud en hiver ?",
+   "punchline": "Parce que c'est trop loin pour y aller à pied !",
+   "machine_translated": true
+  },
+  {
+   "id": "f-15",
+   "kind": "one",
+   "setup": "Le maître : Si j'ai cinq pommes dans une main et six pommes dans l'autre, qu'est-ce que j'ai ? L'élève : De très grandes mains !",
+   "machine_translated": true
+  },
+  {
+   "id": "f-16",
+   "kind": "one",
+   "setup": "Deux bonshommes de neige sont dans un jardin. L'un dit à l'autre : Tu sens aussi une odeur de carottes ?",
+   "machine_translated": true
+  },
+  {
+   "id": "f-17",
+   "kind": "two",
+   "setup": "Qu'a dit l'œil gauche à l'œil droit ?",
+   "punchline": "Entre nous, il y a quelque chose qui sent.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-18",
+   "kind": "two",
+   "setup": "Qu'a dit un mur à l'autre mur ?",
+   "punchline": "On se retrouve au coin !",
+   "machine_translated": true
+  },
+  {
+   "id": "f-19",
+   "kind": "two",
+   "setup": "Pourquoi l'ordinateur est-il allé chez le médecin ?",
+   "punchline": "Il avait un virus !",
+   "machine_translated": true
+  },
+  {
+   "id": "f-20",
+   "kind": "two",
+   "setup": "Quel est l'animal le plus fort ?",
+   "punchline": "L'escargot – il porte toute sa maison sur son dos !",
+   "machine_translated": true
+  },
+  {
+   "id": "f-21",
+   "kind": "two",
+   "setup": "Pourquoi les fantômes mentent-ils si mal ?",
+   "punchline": "Parce qu'on voit à travers eux.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-22",
+   "kind": "two",
+   "setup": "Qu'est-ce qui a deux bosses et vit au pôle Nord ?",
+   "punchline": "Un chameau qui s'est perdu.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-23",
+   "kind": "one",
+   "setup": "Un policier voit un homme avec un pingouin et lui dit : Emmenez-le au zoo ! Le lendemain, il les revoit. Je vous avais dit de l'emmener au zoo ! Oui, dit l'homme, on y est allés hier. Aujourd'hui, on va au cinéma !",
+   "machine_translated": true
+  },
+  {
+   "id": "f-24",
+   "kind": "one",
+   "setup": "Un homme demande au coiffeur : Combien coûte une coupe ? Vingt euros. Et un rasage ? Dix euros. Alors rasez-moi la tête, s'il vous plaît !",
+   "machine_translated": true
+  },
+  {
+   "id": "f-25",
+   "kind": "one",
+   "setup": "Un randonneur demande à un paysan : Combien de temps faut-il pour aller au village à pied ? Le paysan répond : Marchez. Le randonneur hausse les épaules et s'en va. Un peu plus tard, le paysan crie : Vingt minutes ! Pourquoi ne pas l'avoir dit tout de suite ? Il fallait d'abord que je voie à quelle vitesse vous marchez !",
+   "machine_translated": true
+  },
+  {
+   "id": "f-26",
+   "kind": "two",
+   "setup": "Docteur, docteur, je me prends tout le temps pour un chien !",
+   "punchline": "Asseyez-vous. – Je n'ai pas le droit de monter sur le canapé !",
+   "machine_translated": true
+  },
+  {
+   "id": "f-27",
+   "kind": "two",
+   "setup": "Docteur, docteur, je me suis cassé le bras à deux endroits !",
+   "punchline": "Alors évitez ces endroits !",
+   "machine_translated": true
+  },
+  {
+   "id": "f-28",
+   "kind": "two",
+   "setup": "Qu'a dit le zéro au huit ?",
+   "punchline": "Jolie ceinture !",
+   "machine_translated": true
+  },
+  {
+   "id": "g-1",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui a quatre pieds mais ne peut pas marcher ?",
+   "punchline": "Une table !",
+   "answers": [
+    "table"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-2",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui a des aiguilles mais ne peut pas coudre ?",
+   "punchline": "Une horloge !",
+   "answers": [
+    "horloge",
+    "montre",
+    "pendule"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-3",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui est de plus en plus mouillé à mesure qu'il sèche ?",
+   "punchline": "Une serviette !",
+   "answers": [
+    "serviette"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-4",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui a un chas mais ne voit pas ?",
+   "punchline": "Une aiguille !",
+   "answers": [
+    "aiguille"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-5",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui monte mais ne redescend jamais ?",
+   "punchline": "Ton âge !",
+   "answers": [
+    "âge"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-6",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui a un col mais pas de tête ?",
+   "punchline": "Une bouteille !",
+   "answers": [
+    "bouteille"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-7",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qu'on peut attraper mais pas lancer ?",
+   "punchline": "Un rhume !",
+   "answers": [
+    "rhume"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-8",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui a plein de dents mais ne mord pas ?",
+   "punchline": "Un peigne !",
+   "answers": [
+    "peigne"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-9",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui court mais ne marche jamais, et a un lit mais ne dort jamais ?",
+   "punchline": "Une rivière !",
+   "answers": [
+    "rivière",
+    "fleuve"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-10",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui est plein de trous et retient quand même l'eau ?",
+   "punchline": "Une éponge !",
+   "answers": [
+    "éponge"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-11",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui a une tête, un pied et quatre pieds ?",
+   "punchline": "Un lit !",
+   "answers": [
+    "lit"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-12",
+   "kind": "riddle",
+   "setup": "Plus tu en fais, plus tu en laisses derrière toi. Qu'est-ce que c'est ?",
+   "punchline": "Des pas !",
+   "answers": [
+    "pas",
+    "traces de pas",
+    "empreintes"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-13",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui t'appartient, mais que les autres utilisent plus que toi ?",
+   "punchline": "Ton prénom !",
+   "answers": [
+    "prénom",
+    "nom"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-14",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui a un pouce et quatre doigts mais n'est pas vivant ?",
+   "punchline": "Un gant !",
+   "answers": [
+    "gant",
+    "moufle"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-15",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui a plein de mots mais ne parle jamais ?",
+   "punchline": "Un livre !",
+   "answers": [
+    "livre"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-16",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui peut faire le tour du monde en restant dans un coin ?",
+   "punchline": "Un timbre !",
+   "answers": [
+    "timbre"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-17",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui a un côté pile et un côté face mais pas de corps ?",
+   "punchline": "Une pièce !",
+   "answers": [
+    "pièce",
+    "pièce de monnaie"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-18",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui grandit quand on lui enlève quelque chose ?",
+   "punchline": "Un trou !",
+   "answers": [
+    "trou"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-19",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui peut remplir une pièce sans prendre de place ?",
+   "punchline": "La lumière !",
+   "answers": [
+    "lumière"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-20",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui traverse les villes et les champs sans jamais bouger ?",
+   "punchline": "Une route !",
+   "answers": [
+    "route",
+    "rue",
+    "chemin"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-21",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qu'il faut casser avant de pouvoir l'utiliser ?",
+   "punchline": "Un œuf !",
+   "answers": [
+    "œuf",
+    "oeuf"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-22",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui est toujours devant toi mais qu'on ne peut pas voir ?",
+   "punchline": "L'avenir !",
+   "answers": [
+    "avenir",
+    "futur"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-23",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui a des pieds mais ne marche pas, et un dossier mais pas de colonne vertébrale ?",
+   "punchline": "Une chaise !",
+   "answers": [
+    "chaise"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-24",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui vole sans ailes et pleure sans yeux ?",
+   "punchline": "Un nuage !",
+   "answers": [
+    "nuage"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-25",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui est blanc quand il est sale et noir quand il est propre ?",
+   "punchline": "Un tableau noir !",
+   "answers": [
+    "tableau",
+    "tableau noir"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-26",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qu'on jette quand on en a besoin et qu'on remonte quand on n'en a plus besoin ?",
+   "punchline": "Une ancre !",
+   "answers": [
+    "ancre"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-27",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui a des cernes mais pas de fatigue ?",
+   "punchline": "Un arbre !",
+   "answers": [
+    "arbre"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-28",
+   "kind": "riddle",
+   "setup": "Quel mois a 28 jours ?",
+   "punchline": "Tous !",
+   "answers": [
+    "tous",
+    "chaque"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-29",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qu'on peut rompre sans le toucher ?",
+   "punchline": "Une promesse !",
+   "answers": [
+    "promesse"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-30",
+   "kind": "riddle",
+   "setup": "Je suis grande quand je suis jeune et petite quand je suis vieille. Qui suis-je ?",
+   "punchline": "Une bougie !",
+   "answers": [
+    "bougie",
+    "chandelle"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-31",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui a plein d'yeux mais ne voit pas ?",
+   "punchline": "Une pomme de terre !",
+   "answers": [
+    "pomme de terre",
+    "patate"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-32",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui s'ouvre quand la pluie tombe ?",
+   "punchline": "Un parapluie !",
+   "answers": [
+    "parapluie"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-33",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui devient plus vif à mesure qu'on s'en sert ?",
+   "punchline": "Ton cerveau !",
+   "answers": [
+    "cerveau",
+    "esprit",
+    "tête"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-34",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui est le plus lourd : un kilo de plumes ou un kilo de pierres ?",
+   "punchline": "Aucun – ils pèsent pareil !",
+   "answers": [
+    "pareil",
+    "même",
+    "aucun",
+    "les deux"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-35",
+   "kind": "riddle",
+   "setup": "Un coq pond un œuf sur le toit. De quel côté l'œuf va-t-il rouler ?",
+   "punchline": "Les coqs ne pondent pas d'œufs !",
+   "answers": [
+    "pondent pas",
+    "pond pas",
+    "pas d'œuf",
+    "pas d'oeuf"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-36",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui est si fragile qu'il se brise dès qu'on dit son nom ?",
+   "punchline": "Le silence !",
+   "answers": [
+    "silence"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-37",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qui a une langue mais ne parle pas ?",
+   "punchline": "Une chaussure !",
+   "answers": [
+    "chaussure",
+    "botte"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-38",
+   "kind": "riddle",
+   "setup": "Qu'est-ce qu'on a tant qu'on le garde, mais qu'on perd dès qu'on le partage ?",
+   "punchline": "Un secret !",
+   "answers": [
+    "secret"
+   ],
+   "machine_translated": true
   }
  ]
 }

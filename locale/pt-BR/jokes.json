@@ -42,7 +42,33 @@
   "count_none": "Sei {count} piadas. Me ensina uma e vão ser {more}!",
   "forget_nothing": "Não contei nenhuma piada agora há pouco.",
   "forgot_family": "Esquecida. Não vou contar mais.",
-  "forgot_bundled": "Tá bom, não vou contar de novo."
+  "forgot_bundled": "Tá bom, não vou contar de novo.",
+  "riddle_right": [
+   "Certo! {answer}",
+   "Acertou! {answer}"
+  ],
+  "riddle_wrong": [
+   "Não! Tenta outra vez.",
+   "Quase. Mais uma tentativa!"
+  ],
+  "riddle_answer": "A resposta é: {answer}",
+  "no_riddles": "Ainda não sei adivinhas em português. Me ensina uma! Diga: tenho uma adivinha para você.",
+  "riddle_teach_start": [
+   "Oba, uma adivinha! Vai, qual é?",
+   "Sim, por favor! Qual é a adivinha?"
+  ],
+  "riddle_give_up": [
+   "Hum… essa é difícil. Desisto. Qual é a resposta?",
+   "Deixa eu pensar… não, desisto! O que é?"
+  ],
+  "not_funny": [
+   "Que pena. Então não conto mais essa.",
+   "Tá bom, essa saiu. Não vou contar de novo."
+  ],
+  "funny": [
+   "Obrigado! Vou contar de novo outro dia.",
+   "Que bom que gostou! Ela vai voltar."
+  ]
  },
  "words": {
   "who": [

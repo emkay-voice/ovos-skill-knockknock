@@ -20,6 +20,10 @@ A joke is a small dict. Three kinds:
     {"kind": "two",   "setup": "Why are cats good at video games?", "punchline": "They have nine lives."}
     {"kind": "one",   "setup": "Schrödinger's cat walks into a bar and doesn't."}
     {"kind": "knock", "name": "Lettuce", "punchline": "Lettuce in, it's cold out here!"}
+    {"kind": "riddle", "setup": "What has four legs but can't walk?", "punchline": "A table!",
+     "answers": ["table"]}
+
+A riddle is only told when one is asked for; the other kinds make up the jokes.
 
 The bundled ones live in jokes/<lang>.json (lang without its country: "da"),
 each with an "id" and maybe a "topic" (christmas, spooky, nerd). Taught ones
@@ -30,7 +34,9 @@ are kept as data, so My Emkay can share them with your other devices:
 
 A forgotten taught joke stays as {"id", "deleted": true, "t"}, so the
 forgetting reaches the other devices too. "Don't tell that one again" about a
-bundled joke is kept the same way, as {"id": "x-<its id>", "blocked": true, "t"}.
+bundled joke is kept the same way, as {"id": "x-<its id>", "blocked": true, "t"}, and
+"that one was funny" as {"id": "l-<its id>", "liked": true, "t"}: liked jokes
+come up more often.
 """
 import datetime
 import json
@@ -44,6 +50,9 @@ HERE = Path(__file__).resolve().parent
 REPEAT_AFTER = 0.6
 #: how often a joke the family taught is picked, when there are any
 FAMILY_SHARE = 0.4
+#: how often a joke somebody liked is picked, when there are any
+LIKED_SHARE = 0.25
+KINDS = ("one", "two", "knock", "riddle")
 #: how often a joke of the season is picked, in its season
 SEASON_SHARE = 0.5
 #: topics only told when asked for (or in their season)
@@ -121,11 +130,13 @@ class Jokebook:
                  and (lang is None or i.get("lang") == lang_of(lang))]
         return sorted(jokes, key=lambda i: -i.get("t", 0))
 
-    def teach(self, lang, kind, setup="", punchline="", name="", who=""):
+    def teach(self, lang, kind, setup="", punchline="", name="", who="", answers=()):
         """Keep a joke the family told. The same joke told again is not kept twice."""
         joke = {"kind": kind, "setup": setup.strip(), "punchline": punchline.strip(),
                 "name": name.strip(), "who": who.strip()}
         joke = {k: v for k, v in joke.items() if v}
+        if answers:
+            joke["answers"] = [a.strip() for a in answers if a and a.strip()]
         same = normalize(text_of(joke))
         for item in self.family(lang):
             if normalize(text_of(item)) == same:
@@ -160,6 +171,16 @@ class Jokebook:
         self.items[key] = item
         self.save()
         return item
+
+    def like(self, joke_id):
+        """"That one was funny": it comes up more often."""
+        item = {"id": f"l-{joke_id}", "liked": True, "t": self.clock()}
+        self.items[item["id"]] = item
+        self.save()
+        return item
+
+    def liked(self):
+        return {i["id"][2:] for i in self.items.values() if i.get("liked")}
 
     def blocked(self, lang):
         """The bundled jokes in `lang` that are not to be told."""
@@ -198,6 +219,8 @@ class Jokebook:
             jokes = [j for j in jokes if j["source"] == "family" and normalize(j.get("who")) == wanted]
         if kind:
             jokes = [j for j in jokes if j.get("kind") == kind]
+        else:
+            jokes = [j for j in jokes if j.get("kind") != "riddle"]
         if topic:
             return [j for j in jokes if j.get("topic") == topic]
         return [j for j in jokes if not j.get("topic") or j["topic"] in also
@@ -212,8 +235,11 @@ class Jokebook:
         fresh = [j for j in jokes if j["id"] not in self.recent] or jokes
         family = [j for j in fresh if j["source"] == "family"]
         season = [j for j in fresh if j.get("topic") in SEASONS]
+        liked = [j for j in fresh if j["id"] in self.liked()]
         if family and self.rng.random() < FAMILY_SHARE:
             fresh = family
+        elif liked and self.rng.random() < LIKED_SHARE:
+            fresh = liked
         elif season and not topic and self.rng.random() < SEASON_SHARE:
             fresh = season
         joke = self.rng.choice(fresh)
@@ -249,9 +275,10 @@ class Jokebook:
             raise ValueError("not a joke book")
         taken = []
         for item in data.get("items", []):
-            if not isinstance(item, dict) or item.get("kind") not in ("one", "two", "knock") or not check(item):
+            if not isinstance(item, dict) or item.get("kind") not in KINDS or not check(item):
                 continue
             kept = self.teach(item.get("lang") or "en", item["kind"], item.get("setup", ""),
-                              item.get("punchline", ""), item.get("name", ""), item.get("who", ""))
+                              item.get("punchline", ""), item.get("name", ""), item.get("who", ""),
+                              item.get("answers") or ())
             taken.append(kept)
         return taken

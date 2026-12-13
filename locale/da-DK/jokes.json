@@ -1,20 +1,39 @@
 {
  "say": {
-  "credit": ["Den her har jeg fra {who}!", "{who} lærte mig den her."],
+  "credit": [
+   "Den her har jeg fra {who}!",
+   "{who} lærte mig den her."
+  ],
   "knock": "Banke banke!",
   "say_who": "Du skal sige: hvem der?",
   "who_there": "Hvem der?",
   "name_who": "{name} hvem?",
-  "teach_start": ["Fortæl! Hvordan starter den?", "Ja tak! Hvordan starter den?"],
-  "teach_punchline": ["Og hvad er pointen?", "Og så?"],
-  "laugh": ["Hahaha! Den var god!", "Hihi, den kan jeg godt lide!", "Haha! Den fattede jeg!"],
+  "teach_start": [
+   "Fortæl! Hvordan starter den?",
+   "Ja tak! Hvordan starter den?"
+  ],
+  "teach_punchline": [
+   "Og hvad er pointen?",
+   "Og så?"
+  ],
+  "laugh": [
+   "Hahaha! Den var god!",
+   "Hihi, den kan jeg godt lide!",
+   "Haha! Den fattede jeg!"
+  ],
   "ask_keep": "Må jeg huske den, så jeg kan fortælle den til andre?",
   "ask_who": "Hvem har lært mig den?",
-  "kept": ["Tak, {who}! Nu kan jeg den.", "Gemt. Tak, {who}!"],
+  "kept": [
+   "Tak, {who}! Nu kan jeg den.",
+   "Gemt. Tak, {who}!"
+  ],
   "kept_anon": "Gemt! Nu kan jeg den.",
   "not_kept": "Okay, så glemmer jeg den igen.",
   "not_nice": "Den vil jeg hellere ikke fortælle videre. Lad os holde den sød.",
-  "guessed": ["Du kendte den!", "Den kunne du godt!"],
+  "guessed": [
+   "Du kendte den!",
+   "Den kunne du godt!"
+  ],
   "no_jokes": "Jeg kan ikke nogen vittigheder på dansk endnu. Lær mig en! Sig: jeg vil lære dig en vittighed.",
   "no_knock": "Jeg kan ikke nogen banke-banke-vittigheder på dansk endnu. Lær mig en! Sig bare: banke banke.",
   "no_nerd": "Jeg kan ikke nogen nørdvittigheder på dansk. Lær mig en!",
@@ -23,15 +42,90 @@
   "count_none": "Jeg kan {count} vittigheder. Lær mig en, så bliver det {more}!",
   "forget_nothing": "Jeg har ikke fortalt nogen vittighed lige nu.",
   "forgot_family": "Glemt. Den fortæller jeg ikke mere.",
-  "forgot_bundled": "Okay, den fortæller jeg ikke igen."
+  "forgot_bundled": "Okay, den fortæller jeg ikke igen.",
+  "riddle_right": [
+   "Rigtigt! {answer}",
+   "Den fik du! {answer}"
+  ],
+  "riddle_wrong": [
+   "Næ – prøv igen!",
+   "Ikke helt. Et gæt til!"
+  ],
+  "riddle_answer": "Svaret er: {answer}",
+  "no_riddles": "Jeg kan ikke nogen gåder på dansk endnu. Lær mig en! Sig: jeg har en gåde til dig.",
+  "riddle_teach_start": [
+   "Uh, en gåde! Kom med den – hvad er det?",
+   "Ja tak! Hvad er gåden?"
+  ],
+  "riddle_give_up": [
+   "Hmm… den er svær. Jeg giver op. Hvad er svaret?",
+   "Lad mig tænke… nej, jeg giver op! Hvad er det?"
+  ],
+  "not_funny": [
+   "Øv. Så fortæller jeg den ikke igen.",
+   "Okay, den er ude. Den fortæller jeg ikke igen."
+  ],
+  "funny": [
+   "Tak! Den tager jeg igen en anden gang.",
+   "Godt, du kunne lide den! Den kommer igen."
+  ]
  },
  "words": {
-  "who": ["hvem der", "hvem er der", "hvem", "hvem er det"],
-  "stop": ["stop", "stands", "nok", "ikke mere", "glem det", "annuller"],
-  "dont_know": ["ved ikke", "jeg ved det ikke", "aner det ikke", "sig det", "hvad", "jeg giver op"],
-  "done": ["det var det", "det er det", "det var den", "slut", "færdig"],
-  "nobody": ["ingen", "ved ikke", "jeg ved det ikke", "hemmeligt", "det siger jeg ikke"],
-  "knock_words": ["banke banke", "bank bank"],
-  "name_filler": ["det", "var", "er", "fra", "mig", "min", "mit", "den", "jeg", "lærte", "dig", "af", "en", "der"]
+  "who": [
+   "hvem der",
+   "hvem er der",
+   "hvem",
+   "hvem er det"
+  ],
+  "stop": [
+   "stop",
+   "stands",
+   "nok",
+   "ikke mere",
+   "glem det",
+   "annuller"
+  ],
+  "dont_know": [
+   "ved ikke",
+   "jeg ved det ikke",
+   "aner det ikke",
+   "sig det",
+   "hvad",
+   "jeg giver op"
+  ],
+  "done": [
+   "det var det",
+   "det er det",
+   "det var den",
+   "slut",
+   "færdig"
+  ],
+  "nobody": [
+   "ingen",
+   "ved ikke",
+   "jeg ved det ikke",
+   "hemmeligt",
+   "det siger jeg ikke"
+  ],
+  "knock_words": [
+   "banke banke",
+   "bank bank"
+  ],
+  "name_filler": [
+   "det",
+   "var",
+   "er",
+   "fra",
+   "mig",
+   "min",
+   "mit",
+   "den",
+   "jeg",
+   "lærte",
+   "dig",
+   "af",
+   "en",
+   "der"
+  ]
  }
 }

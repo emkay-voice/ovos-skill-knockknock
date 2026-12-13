@@ -42,7 +42,33 @@
   "count_none": "Conosco {count} barzellette. Insegnamene una e saranno {more}!",
   "forget_nothing": "Non ho appena raccontato una barzelletta.",
   "forgot_family": "Dimenticata. Non la racconterò più.",
-  "forgot_bundled": "Va bene, non la racconterò più."
+  "forgot_bundled": "Va bene, non la racconterò più.",
+  "riddle_right": [
+   "Esatto! {answer}",
+   "Indovinato! {answer}"
+  ],
+  "riddle_wrong": [
+   "No! Riprova.",
+   "Non proprio. Ancora un tentativo!"
+  ],
+  "riddle_answer": "La risposta è: {answer}",
+  "no_riddles": "Non conosco ancora indovinelli in italiano. Insegnamene uno! Di': ho un indovinello per te.",
+  "riddle_teach_start": [
+   "Oh, un indovinello! Dai, qual è?",
+   "Sì, grazie! Qual è l'indovinello?"
+  ],
+  "riddle_give_up": [
+   "Mmm… è difficile. Mi arrendo. Qual è la risposta?",
+   "Fammi pensare… no, mi arrendo! Cos'è?"
+  ],
+  "not_funny": [
+   "Peccato. Allora non la racconto più.",
+   "Va bene, quella è fuori. Non la racconterò più."
+  ],
+  "funny": [
+   "Grazie! La racconterò di nuovo un'altra volta.",
+   "Sono contento che ti sia piaciuta! Tornerà."
+  ]
  },
  "words": {
   "who": [

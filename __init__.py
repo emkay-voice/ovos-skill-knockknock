@@ -12,11 +12,14 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-"""Knock knock - and other jokes, and add your own.
+"""Knock knock - and other jokes, and riddles, and add your own.
 
 The assistant tells jokes as a game: "Knock knock!" waits for "who's
 there?", a riddle-style joke waits for your guess before the punchline, and
 a little drum (ba-dum-tss) follows when ovos-phal-plugin-midi is there.
+"Tell me a riddle" asks one and gives two guesses. "That wasn't funny" right
+after a joke keeps it from being told again; "that was funny" brings it up
+more often.
 
 The best part: you can teach it jokes. Say "knock knock", or "I want to
 teach you a joke", tell it, and say who taught it - "this one's from Sofie!"
@@ -135,6 +138,11 @@ class KnockKnockSkill(PatientListening, OVOSSkill):
         """"Tell me a nerd joke" - the programmers' jokes."""
         self._tell(self.book.pick(self.lang, topic="nerd"), "no_nerd")
 
+    @intent_handler("riddle.intent")
+    def handle_riddle(self, message):
+        """"Tell me a riddle"."""
+        self._tell(self.book.pick(self.lang, kind="riddle"), "no_riddles")
+
     @intent_handler("from.intent")
     def handle_tell_from(self, message):
         """"Tell me Sofie's joke", "a joke from Sofie"."""
@@ -153,6 +161,8 @@ class KnockKnockSkill(PatientListening, OVOSSkill):
         credit = self._line("credit", who=joke["who"]) + " " if joke.get("who") else ""
         if joke.get("kind") == "knock":
             self._tell_knock(joke, credit)
+        elif joke.get("kind") == "riddle":
+            self._tell_riddle(joke, credit)
         elif joke.get("kind") == "two" and joke.get("punchline") and joke["setup"].rstrip().endswith("?"):
             # a question waits for a guess before the punchline
             guess = self.ask_patiently(credit + joke["setup"], reminders=0)
@@ -175,6 +185,20 @@ class KnockKnockSkill(PatientListening, OVOSSkill):
         if reply is not None and self._has(reply, "stop"):
             return
         self._punchline(joke["punchline"])
+
+    def _tell_riddle(self, joke, credit):
+        """A riddle: two guesses, then the answer."""
+        answers = [normalize(a) for a in joke.get("answers") or [joke.get("punchline", "")] if normalize(a)]
+        right = lambda reply: any(f" {a} " in f" {normalize(reply)} " for a in answers)
+        guess = self.ask_patiently(credit + joke["setup"], reminders=0)
+        if guess and not right(guess) and not self._has(guess, "dont_know") and not self._has(guess, "stop"):
+            guess = self.ask_patiently(self._line("riddle_wrong"), reminders=0)
+        if guess and self._has(guess, "stop") and not right(guess):
+            return
+        if guess and right(guess):
+            self._punchline(self._line("riddle_right", answer=joke["punchline"]))
+        else:
+            self._punchline(self._line("riddle_answer", answer=joke["punchline"]))
 
     def _punchline(self, text):
         """Say the punchline - the drum follows when the speech is over."""
@@ -222,11 +246,23 @@ class KnockKnockSkill(PatientListening, OVOSSkill):
         self._laugh()
         self._keep(kind, setup=setup, punchline=punchline)
 
+    @intent_handler("riddle_teach.intent")
+    def handle_riddle_teach(self, message):
+        """"I have a riddle for you": the assistant tries, gives up, learns it."""
+        question = self.ask_patiently(self._line("riddle_teach_start"), reminders=1)
+        if not question or self._has(question, "stop"):
+            return
+        answer = self.ask_patiently(self._line("riddle_give_up"), reminders=1)
+        if not answer or self._has(answer, "stop"):
+            return
+        self._laugh()
+        self._keep("riddle", setup=question, punchline=answer, answers=[answer])
+
     def _laugh(self):
         self._rimshot_next = bool(self._setting("rimshot"))
         self._say("laugh")
 
-    def _keep(self, kind, setup="", punchline="", name=""):
+    def _keep(self, kind, setup="", punchline="", name="", answers=()):
         if self._is_rude(setup, punchline, name):
             self._say("not_nice")
             return
@@ -234,7 +270,7 @@ class KnockKnockSkill(PatientListening, OVOSSkill):
         if self._has(who, "nobody") or self._is_rude(who):
             who = ""
         who = self._name(who)
-        item = self.book.teach(self.lang, kind, setup, punchline, name, who)
+        item = self.book.teach(self.lang, kind, setup, punchline, name, who, answers)
         self._share(item)
         self._last = (item["id"], time.time())
         self._say("kept", who=who) if who else self._say("kept_anon")
@@ -266,6 +302,27 @@ class KnockKnockSkill(PatientListening, OVOSSkill):
         if item:
             self._share(item)
         self._say("forgot_family" if family else "forgot_bundled")
+
+    @intent_handler("not_funny.intent")
+    def handle_not_funny(self, message):
+        """"That wasn't funny": not told again, on any of your devices."""
+        last, self._last = self._last, None
+        if not last or time.time() - last[1] > FORGET_WINDOW:
+            self._say("forget_nothing")
+            return
+        item = self.book.forget(last[0])
+        if item:
+            self._share(item)
+        self._say("not_funny")
+
+    @intent_handler("funny.intent")
+    def handle_funny(self, message):
+        """"That one was funny": told more often."""
+        if not self._last or time.time() - self._last[1] > FORGET_WINDOW:
+            self._say("forget_nothing")
+            return
+        self._share(self.book.like(self._last[0]))
+        self._say("funny")
 
     # -- sharing with your other devices (My Emkay) --------------------------------
 

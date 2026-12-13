@@ -73,6 +73,620 @@
    "setup": "Amak galdetu zidan Ama Egunean nora eramango nuen jatera.",
    "punchline": "Esan nion: «Etxean badugu janaria».",
    "machine_translated": true
+  },
+  {
+   "id": "f-1",
+   "kind": "two",
+   "setup": "Zerbitzari, euli bat dago nire zopan!",
+   "punchline": "Ixo, ez hain ozen, bestela denek nahi izango dute bat!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-2",
+   "kind": "two",
+   "setup": "Zerbitzari, zer egiten du euli honek nire zopan?",
+   "punchline": "Bizkarrez igerian ari dela dirudi.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-3",
+   "kind": "two",
+   "setup": "Medikua, medikua, inork ez dit kasurik egiten!",
+   "punchline": "Hurrengoa!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-4",
+   "kind": "two",
+   "setup": "Medikua, medikua, ikusezina naizela uste dut!",
+   "punchline": "Nork esan du hori?",
+   "machine_translated": true
+  },
+  {
+   "id": "f-5",
+   "kind": "two",
+   "setup": "Zergatik margotzen dituzte elefanteek oin-azazkalak gorriz?",
+   "punchline": "Gerezi-arbolatan ezkutatu ahal izateko.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-6",
+   "kind": "two",
+   "setup": "Ikusi al duzu inoiz elefante bat gerezi-arbola batean ezkutatuta?",
+   "punchline": "Ez? Ikusten? Badabil!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-7",
+   "kind": "two",
+   "setup": "Nola sartzen dira lau elefante auto txiki batean?",
+   "punchline": "Bi aurrean eta bi atzean.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-8",
+   "kind": "two",
+   "setup": "Nola jakin elefante bat hozkailuan egon dela?",
+   "punchline": "Gurinean dauden oinatzengatik!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-9",
+   "kind": "two",
+   "setup": "Zer da grisa eta igo eta jaisten da?",
+   "punchline": "Igogailuan dagoen elefante bat.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-10",
+   "kind": "two",
+   "setup": "Zer da gorria eta txarra hortzentzat?",
+   "punchline": "Adreilu bat.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-11",
+   "kind": "one",
+   "setup": "Irakaslea: Non daude zure etxeko lanak? Ikaslea: Txakurrak jan ditu. Irakaslea: Baina zuk ez duzu txakurrik! Ikaslea: Ez, bizilagunaren txakurra izan zen.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-12",
+   "kind": "one",
+   "setup": "Dortoka batek barraskilo bat harrapatzen du. Ospitalean zer gertatu den galdetzen diote. Barraskiloak dio: Ez dakit, dena oso azkar gertatu da!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-13",
+   "kind": "one",
+   "setup": "Bi behi daude larre batean. Batek dio: Muu! Besteak dio: Hori bera esatera nindoan!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-14",
+   "kind": "two",
+   "setup": "Zergatik joaten dira hegaztiak hegoaldera neguan?",
+   "punchline": "Oinez urrunegi dagoelako!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-15",
+   "kind": "one",
+   "setup": "Irakaslea: Esku batean bost sagar eta bestean sei badauzkat, zer daukat? Ikaslea: Esku izugarri handiak!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-16",
+   "kind": "one",
+   "setup": "Bi elur-panpina daude lorategi batean. Batek besteari: Zuk ere azenario usaina sumatzen duzu?",
+   "machine_translated": true
+  },
+  {
+   "id": "f-17",
+   "kind": "two",
+   "setup": "Zer esan zion ezkerreko begiak eskuineko begiari?",
+   "punchline": "Gure artean, zerbaitek usain txarra du.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-18",
+   "kind": "two",
+   "setup": "Zer esan zion horma batek beste hormari?",
+   "punchline": "Izkinan elkartuko gara!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-19",
+   "kind": "two",
+   "setup": "Zergatik joan zen ordenagailua medikuarenera?",
+   "punchline": "Birus bat zuelako!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-20",
+   "kind": "two",
+   "setup": "Zein da animaliarik indartsuena?",
+   "punchline": "Barraskiloa: bere etxe osoa bizkarrean darama!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-21",
+   "kind": "two",
+   "setup": "Zergatik ez dakite mamuek gezurrik esaten?",
+   "punchline": "Haien artetik ikusten delako.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-22",
+   "kind": "two",
+   "setup": "Zerk ditu bi konkor eta Ipar Poloan bizi da?",
+   "punchline": "Galdu den gamelu batek.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-23",
+   "kind": "one",
+   "setup": "Polizia batek gizon bat ikusten du pinguino batekin eta esaten dio: Eraman ezazu zoora! Hurrengo egunean berriro ikusten ditu. Zoora eramateko esan nizun! Bai, dio gizonak, atzo joan ginen. Gaur zinemara goaz!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-24",
+   "kind": "one",
+   "setup": "Gizon batek ileapaintzaileari galdetzen dio: Zenbat balio du ilea mozteak? Hogei euro. Eta bizarra kentzeak? Hamar. Orduan, kendu buruko ilea bizarra bezala!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-25",
+   "kind": "one",
+   "setup": "Mendizale batek nekazari bati galdetzen dio: Zenbat behar da oinez herriraino? Nekazariak dio: Ibili. Mendizaleak sorbaldak altxatu eta alde egiten du. Pixka bat geroago nekazariak oihu egiten du: Hogei minutu! Zergatik ez didazu lehenago esan? Lehenago ikusi behar nuen zein azkar ibiltzen zaren!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-26",
+   "kind": "two",
+   "setup": "Medikua, medikua, beti txakur bat naizela uste dut!",
+   "punchline": "Eseri. – Ezin dut, ez didate sofara igotzen uzten!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-27",
+   "kind": "two",
+   "setup": "Medikua, medikua, besoa bi tokitan hautsi dut!",
+   "punchline": "Orduan, ez joan berriro toki horietara!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-28",
+   "kind": "two",
+   "setup": "Zer esan zion zeroak zortziari?",
+   "punchline": "Zer gerriko polita!",
+   "machine_translated": true
+  },
+  {
+   "id": "g-1",
+   "kind": "riddle",
+   "setup": "Zerk ditu lau hanka baina ezin du ibili?",
+   "punchline": "Mahai batek!",
+   "answers": [
+    "mahai",
+    "mahaia"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-2",
+   "kind": "riddle",
+   "setup": "Zerk ditu orratzak baina ezin du josi?",
+   "punchline": "Erloju batek!",
+   "answers": [
+    "erloju",
+    "erlojua"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-3",
+   "kind": "riddle",
+   "setup": "Zer bustitzen da gehiago zenbat eta gehiago lehortu?",
+   "punchline": "Eskuoihal bat!",
+   "answers": [
+    "eskuoihal",
+    "eskuoihala",
+    "toaila"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-4",
+   "kind": "riddle",
+   "setup": "Zerk du begi bat baina ez du ikusten?",
+   "punchline": "Orratz batek!",
+   "answers": [
+    "orratz",
+    "orratza"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-5",
+   "kind": "riddle",
+   "setup": "Zer igotzen da baina inoiz ez da jaisten?",
+   "punchline": "Zure adina!",
+   "answers": [
+    "adina",
+    "adin"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-6",
+   "kind": "riddle",
+   "setup": "Zerk du lepoa baina ez du bururik?",
+   "punchline": "Botila batek!",
+   "answers": [
+    "botila",
+    "botila bat"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-7",
+   "kind": "riddle",
+   "setup": "Zer harrapa daiteke baina ezin da jaurti?",
+   "punchline": "Hotzeria!",
+   "answers": [
+    "hotzeria",
+    "katarroa"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-8",
+   "kind": "riddle",
+   "setup": "Zerk ditu hortz asko baina ez du hozkarik egiten?",
+   "punchline": "Orrazi batek!",
+   "answers": [
+    "orrazi",
+    "orrazia"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-9",
+   "kind": "riddle",
+   "setup": "Zer dabil korrika baina inoiz ez oinez, eta ahoa du baina inoiz ez du hitz egiten?",
+   "punchline": "Ibai bat!",
+   "answers": [
+    "ibai",
+    "ibaia"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-10",
+   "kind": "riddle",
+   "setup": "Zer dago zuloz beteta baina ura eusten du?",
+   "punchline": "Belaki bat!",
+   "answers": [
+    "belaki",
+    "belakia",
+    "esponja"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-11",
+   "kind": "riddle",
+   "setup": "Zerk ditu buru-aldea, oin-aldea eta lau hanka?",
+   "punchline": "Ohe batek!",
+   "answers": [
+    "ohe",
+    "ohea"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-12",
+   "kind": "riddle",
+   "setup": "Zenbat eta gehiago eman, orduan eta gehiago uzten dituzu atzean. Zer dira?",
+   "punchline": "Pausoak!",
+   "answers": [
+    "pausoak",
+    "urratsak",
+    "oinatzak"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-13",
+   "kind": "riddle",
+   "setup": "Zer da zurea, baina besteek zuk baino gehiago erabiltzen dute?",
+   "punchline": "Zure izena!",
+   "answers": [
+    "izena",
+    "izen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-14",
+   "kind": "riddle",
+   "setup": "Zerk ditu hatz lodi bat eta lau hatz baina ez dago bizirik?",
+   "punchline": "Eskularru batek!",
+   "answers": [
+    "eskularru",
+    "eskularrua"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-15",
+   "kind": "riddle",
+   "setup": "Zerk ditu hitz asko baina inoiz ez du hitz egiten?",
+   "punchline": "Liburu batek!",
+   "answers": [
+    "liburu",
+    "liburua"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-16",
+   "kind": "riddle",
+   "setup": "Zerk egin dezake mundu bira txoko batetik atera gabe?",
+   "punchline": "Zigilu batek!",
+   "answers": [
+    "zigilu",
+    "zigilua"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-17",
+   "kind": "riddle",
+   "setup": "Zerk ditu aurpegia eta gurutzea baina ez du gorputzik?",
+   "punchline": "Txanpon batek!",
+   "answers": [
+    "txanpon",
+    "txanpona"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-18",
+   "kind": "riddle",
+   "setup": "Zer egiten da handiago zenbat eta gehiago kendu?",
+   "punchline": "Zulo bat!",
+   "answers": [
+    "zulo",
+    "zuloa"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-19",
+   "kind": "riddle",
+   "setup": "Zerk bete dezake gela bat lekurik hartu gabe?",
+   "punchline": "Argiak!",
+   "answers": [
+    "argiak",
+    "argia",
+    "argi"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-20",
+   "kind": "riddle",
+   "setup": "Zer igarotzen da herri eta soroetatik baina inoiz ez da mugitzen?",
+   "punchline": "Bide bat!",
+   "answers": [
+    "bide",
+    "bidea",
+    "errepidea",
+    "kalea"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-21",
+   "kind": "riddle",
+   "setup": "Zer hautsi behar da erabili aurretik?",
+   "punchline": "Arrautza bat!",
+   "answers": [
+    "arrautza"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-22",
+   "kind": "riddle",
+   "setup": "Zer dago beti zure aurrean baina ezin da ikusi?",
+   "punchline": "Etorkizuna!",
+   "answers": [
+    "etorkizuna",
+    "etorkizun"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-23",
+   "kind": "riddle",
+   "setup": "Zerk ditu hankak baina ez du ibiltzen, eta bizkarra baina ez du bizkarrezurrik?",
+   "punchline": "Aulki batek!",
+   "answers": [
+    "aulki",
+    "aulkia"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-24",
+   "kind": "riddle",
+   "setup": "Zer hegan egiten du hegorik gabe eta negar egiten du begirik gabe?",
+   "punchline": "Hodei batek!",
+   "answers": [
+    "hodei",
+    "hodeia"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-25",
+   "kind": "riddle",
+   "setup": "Zer da zuria zikina dagoenean eta beltza garbia dagoenean?",
+   "punchline": "Arbel bat!",
+   "answers": [
+    "arbel",
+    "arbela"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-26",
+   "kind": "riddle",
+   "setup": "Zer botatzen da erabili nahi denean eta jasotzen da nahi ez denean?",
+   "punchline": "Aingura bat!",
+   "answers": [
+    "aingura"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-27",
+   "kind": "riddle",
+   "setup": "Zerk ditu eraztunak baina ez du hatzik?",
+   "punchline": "Zuhaitz batek!",
+   "answers": [
+    "zuhaitz",
+    "zuhaitza"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-28",
+   "kind": "riddle",
+   "setup": "Zein hilabetek ditu 28 egun?",
+   "punchline": "Guztiek!",
+   "answers": [
+    "guztiek",
+    "denek",
+    "guztiak"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-29",
+   "kind": "riddle",
+   "setup": "Zer hautsi daiteke ukitu gabe?",
+   "punchline": "Promes bat!",
+   "answers": [
+    "promes",
+    "promesa",
+    "hitza"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-30",
+   "kind": "riddle",
+   "setup": "Gaztea naizenean luzea naiz eta zaharra naizenean motza. Zer naiz?",
+   "punchline": "Kandela bat!",
+   "answers": [
+    "kandela"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-31",
+   "kind": "riddle",
+   "setup": "Zerk ditu begi asko baina ez du ikusten?",
+   "punchline": "Patata batek!",
+   "answers": [
+    "patata"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-32",
+   "kind": "riddle",
+   "setup": "Zer irekitzen da euria egiten duenean?",
+   "punchline": "Aterki bat!",
+   "answers": [
+    "aterki",
+    "aterkia"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-33",
+   "kind": "riddle",
+   "setup": "Zer zorrozten da zenbat eta gehiago erabili?",
+   "punchline": "Zure burmuina!",
+   "answers": [
+    "burmuina",
+    "adimena",
+    "burua"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-34",
+   "kind": "riddle",
+   "setup": "Zerk du pisu gehiago: kilo bat luma edo kilo bat harri?",
+   "punchline": "Batek ere ez: pisu bera dute!",
+   "answers": [
+    "bera",
+    "berdin",
+    "batek ere ez",
+    "biak"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-35",
+   "kind": "riddle",
+   "setup": "Oilar batek arrautza bat jartzen du teilatu baten gainean. Zein aldetara jausten da arrautza?",
+   "punchline": "Oilarrek ez dute arrautzarik jartzen!",
+   "answers": [
+    "ez dute",
+    "ez du",
+    "arrautzarik"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-36",
+   "kind": "riddle",
+   "setup": "Zer da hain hauskorra, non bere izena esatearekin bakarrik hausten baita?",
+   "punchline": "Isiltasuna!",
+   "answers": [
+    "isiltasuna",
+    "isiltasun"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-37",
+   "kind": "riddle",
+   "setup": "Zerk du mihia baina ezin du hitz egin?",
+   "punchline": "Zapata batek!",
+   "answers": [
+    "zapata",
+    "bota"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-38",
+   "kind": "riddle",
+   "setup": "Zer duzu gordetzen duzun bitartean, baina galtzen duzu partekatu bezain laster?",
+   "punchline": "Sekretu bat!",
+   "answers": [
+    "sekretu",
+    "sekretua"
+   ],
+   "machine_translated": true
   }
  ]
 }

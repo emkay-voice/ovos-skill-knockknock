@@ -1011,6 +1011,525 @@
    "kind": "one",
    "setup": "I'd tell you a joke about NAT but I would have to translate.",
    "topic": "nerd"
+  },
+  {
+   "id": "f-1",
+   "kind": "two",
+   "setup": "Waiter, there's a fly in my soup!",
+   "punchline": "Shh, not so loud – or everyone will want one!"
+  },
+  {
+   "id": "f-2",
+   "kind": "two",
+   "setup": "Waiter, what is this fly doing in my soup?",
+   "punchline": "It looks like the backstroke."
+  },
+  {
+   "id": "f-3",
+   "kind": "two",
+   "setup": "Doctor, doctor, nobody listens to me!",
+   "punchline": "Next, please!"
+  },
+  {
+   "id": "f-4",
+   "kind": "two",
+   "setup": "Doctor, doctor, I think I'm invisible!",
+   "punchline": "Who said that?"
+  },
+  {
+   "id": "f-5",
+   "kind": "two",
+   "setup": "Why do elephants paint their toenails red?",
+   "punchline": "So they can hide in cherry trees."
+  },
+  {
+   "id": "f-6",
+   "kind": "two",
+   "setup": "Have you ever seen an elephant hiding in a cherry tree?",
+   "punchline": "No? See – it works!"
+  },
+  {
+   "id": "f-7",
+   "kind": "two",
+   "setup": "How do you fit four elephants into a small car?",
+   "punchline": "Two in the front and two in the back."
+  },
+  {
+   "id": "f-8",
+   "kind": "two",
+   "setup": "How can you tell that an elephant has been in the fridge?",
+   "punchline": "Footprints in the butter!"
+  },
+  {
+   "id": "f-9",
+   "kind": "two",
+   "setup": "What is grey and goes up and down?",
+   "punchline": "An elephant in a lift."
+  },
+  {
+   "id": "f-10",
+   "kind": "two",
+   "setup": "What is red and bad for your teeth?",
+   "punchline": "A brick."
+  },
+  {
+   "id": "f-11",
+   "kind": "one",
+   "setup": "Teacher: Where is your homework? Pupil: The dog ate it. Teacher: But you don't have a dog! Pupil: No – it was the neighbour's dog."
+  },
+  {
+   "id": "f-12",
+   "kind": "one",
+   "setup": "A snail is hit by a tortoise. At the hospital they ask what happened. The snail says: I don't know, it all happened so fast!"
+  },
+  {
+   "id": "f-13",
+   "kind": "one",
+   "setup": "Two cows are standing in a field. One says: Moo! The other says: I was just about to say that!"
+  },
+  {
+   "id": "f-14",
+   "kind": "two",
+   "setup": "Why do birds fly south in the winter?",
+   "punchline": "Because it's too far to walk!"
+  },
+  {
+   "id": "f-15",
+   "kind": "one",
+   "setup": "Teacher: If I have five apples in one hand and six apples in the other, what do I have? Pupil: Very big hands!"
+  },
+  {
+   "id": "f-16",
+   "kind": "one",
+   "setup": "Two snowmen are standing in a garden. One says to the other: Can you smell carrots too?"
+  },
+  {
+   "id": "f-17",
+   "kind": "two",
+   "setup": "What did the left eye say to the right eye?",
+   "punchline": "Between us, something smells."
+  },
+  {
+   "id": "f-18",
+   "kind": "two",
+   "setup": "What did one wall say to the other wall?",
+   "punchline": "See you at the corner!"
+  },
+  {
+   "id": "f-19",
+   "kind": "two",
+   "setup": "Why did the computer go to the doctor?",
+   "punchline": "It had a virus!"
+  },
+  {
+   "id": "f-20",
+   "kind": "two",
+   "setup": "Which is the strongest animal?",
+   "punchline": "The snail – it carries its whole house on its back!"
+  },
+  {
+   "id": "f-21",
+   "kind": "two",
+   "setup": "Why are ghosts bad at lying?",
+   "punchline": "Because you can see right through them."
+  },
+  {
+   "id": "f-22",
+   "kind": "two",
+   "setup": "What has two humps and lives at the North Pole?",
+   "punchline": "A camel that got lost."
+  },
+  {
+   "id": "f-23",
+   "kind": "one",
+   "setup": "A policeman sees a man walking with a penguin and says: Take it to the zoo! The next day he sees them again. I told you to take it to the zoo! Yes, said the man, we went yesterday. Today we're going to the cinema!"
+  },
+  {
+   "id": "f-24",
+   "kind": "one",
+   "setup": "A man asks the barber: How much is a haircut? Ten. And a shave? Five. Then shave my head, please!"
+  },
+  {
+   "id": "f-25",
+   "kind": "one",
+   "setup": "A walker asks a farmer: How long does it take to walk to town? The farmer says: Walk. The walker shrugs and walks on. After a bit the farmer shouts: Twenty minutes! Why didn't you say so before? First I had to see how fast you walk!"
+  },
+  {
+   "id": "f-26",
+   "kind": "two",
+   "setup": "Doctor, doctor, I keep thinking I'm a dog!",
+   "punchline": "Sit down. – Sorry, I'm not allowed on the furniture!"
+  },
+  {
+   "id": "f-27",
+   "kind": "two",
+   "setup": "Doctor, doctor, I've broken my arm in two places!",
+   "punchline": "Then stay away from those places!"
+  },
+  {
+   "id": "f-28",
+   "kind": "two",
+   "setup": "What did the zero say to the eight?",
+   "punchline": "Nice belt!"
+  },
+  {
+   "id": "g-1",
+   "kind": "riddle",
+   "setup": "What has four legs but can't walk?",
+   "punchline": "A table!",
+   "answers": [
+    "table"
+   ]
+  },
+  {
+   "id": "g-2",
+   "kind": "riddle",
+   "setup": "What has hands but can't clap?",
+   "punchline": "A clock!",
+   "answers": [
+    "clock",
+    "watch"
+   ]
+  },
+  {
+   "id": "g-3",
+   "kind": "riddle",
+   "setup": "What gets wetter the more it dries?",
+   "punchline": "A towel!",
+   "answers": [
+    "towel"
+   ]
+  },
+  {
+   "id": "g-4",
+   "kind": "riddle",
+   "setup": "What has an eye but cannot see?",
+   "punchline": "A needle!",
+   "answers": [
+    "needle"
+   ]
+  },
+  {
+   "id": "g-5",
+   "kind": "riddle",
+   "setup": "What goes up but never comes down?",
+   "punchline": "Your age!",
+   "answers": [
+    "age"
+   ]
+  },
+  {
+   "id": "g-6",
+   "kind": "riddle",
+   "setup": "What has a neck but no head?",
+   "punchline": "A bottle!",
+   "answers": [
+    "bottle"
+   ]
+  },
+  {
+   "id": "g-7",
+   "kind": "riddle",
+   "setup": "What can you catch but not throw?",
+   "punchline": "A cold!",
+   "answers": [
+    "cold"
+   ]
+  },
+  {
+   "id": "g-8",
+   "kind": "riddle",
+   "setup": "What has many teeth but can't bite?",
+   "punchline": "A comb!",
+   "answers": [
+    "comb"
+   ]
+  },
+  {
+   "id": "g-9",
+   "kind": "riddle",
+   "setup": "What runs but never walks, and has a mouth but never talks?",
+   "punchline": "A river!",
+   "answers": [
+    "river"
+   ]
+  },
+  {
+   "id": "g-10",
+   "kind": "riddle",
+   "setup": "What is full of holes but still holds water?",
+   "punchline": "A sponge!",
+   "answers": [
+    "sponge"
+   ]
+  },
+  {
+   "id": "g-11",
+   "kind": "riddle",
+   "setup": "What has one head, one foot and four legs?",
+   "punchline": "A bed!",
+   "answers": [
+    "bed"
+   ]
+  },
+  {
+   "id": "g-12",
+   "kind": "riddle",
+   "setup": "The more you take, the more you leave behind. What are they?",
+   "punchline": "Footsteps!",
+   "answers": [
+    "footsteps",
+    "steps",
+    "footprints"
+   ]
+  },
+  {
+   "id": "g-13",
+   "kind": "riddle",
+   "setup": "What belongs to you, but other people use it more than you do?",
+   "punchline": "Your name!",
+   "answers": [
+    "name"
+   ]
+  },
+  {
+   "id": "g-14",
+   "kind": "riddle",
+   "setup": "What has a thumb and four fingers but isn't alive?",
+   "punchline": "A glove!",
+   "answers": [
+    "glove",
+    "mitten"
+   ]
+  },
+  {
+   "id": "g-15",
+   "kind": "riddle",
+   "setup": "What has lots of words but never speaks?",
+   "punchline": "A book!",
+   "answers": [
+    "book"
+   ]
+  },
+  {
+   "id": "g-16",
+   "kind": "riddle",
+   "setup": "What can travel all around the world while staying in a corner?",
+   "punchline": "A stamp!",
+   "answers": [
+    "stamp"
+   ]
+  },
+  {
+   "id": "g-17",
+   "kind": "riddle",
+   "setup": "What has a head and a tail but no body?",
+   "punchline": "A coin!",
+   "answers": [
+    "coin"
+   ]
+  },
+  {
+   "id": "g-18",
+   "kind": "riddle",
+   "setup": "What gets bigger the more you take away from it?",
+   "punchline": "A hole!",
+   "answers": [
+    "hole"
+   ]
+  },
+  {
+   "id": "g-19",
+   "kind": "riddle",
+   "setup": "What can fill a room but takes up no space?",
+   "punchline": "Light!",
+   "answers": [
+    "light"
+   ]
+  },
+  {
+   "id": "g-20",
+   "kind": "riddle",
+   "setup": "What goes through towns and fields but never moves?",
+   "punchline": "A road!",
+   "answers": [
+    "road",
+    "street"
+   ]
+  },
+  {
+   "id": "g-21",
+   "kind": "riddle",
+   "setup": "What has to be broken before you can use it?",
+   "punchline": "An egg!",
+   "answers": [
+    "egg"
+   ]
+  },
+  {
+   "id": "g-22",
+   "kind": "riddle",
+   "setup": "What is always in front of you but can't be seen?",
+   "punchline": "The future!",
+   "answers": [
+    "future"
+   ]
+  },
+  {
+   "id": "g-23",
+   "kind": "riddle",
+   "setup": "What has legs but doesn't walk, and a back but no spine?",
+   "punchline": "A chair!",
+   "answers": [
+    "chair"
+   ]
+  },
+  {
+   "id": "g-24",
+   "kind": "riddle",
+   "setup": "What flies without wings and cries without eyes?",
+   "punchline": "A cloud!",
+   "answers": [
+    "cloud"
+   ]
+  },
+  {
+   "id": "g-25",
+   "kind": "riddle",
+   "setup": "What is white when it's dirty and black when it's clean?",
+   "punchline": "A blackboard!",
+   "answers": [
+    "blackboard",
+    "board"
+   ]
+  },
+  {
+   "id": "g-26",
+   "kind": "riddle",
+   "setup": "What do you throw out when you want to use it, and take in when you don't?",
+   "punchline": "An anchor!",
+   "answers": [
+    "anchor"
+   ]
+  },
+  {
+   "id": "g-27",
+   "kind": "riddle",
+   "setup": "What has rings but no fingers?",
+   "punchline": "A tree!",
+   "answers": [
+    "tree"
+   ]
+  },
+  {
+   "id": "g-28",
+   "kind": "riddle",
+   "setup": "Which month has 28 days?",
+   "punchline": "All of them!",
+   "answers": [
+    "all",
+    "every"
+   ]
+  },
+  {
+   "id": "g-29",
+   "kind": "riddle",
+   "setup": "What can you break without touching it?",
+   "punchline": "A promise!",
+   "answers": [
+    "promise"
+   ]
+  },
+  {
+   "id": "g-30",
+   "kind": "riddle",
+   "setup": "I am tall when I am young and short when I am old. What am I?",
+   "punchline": "A candle!",
+   "answers": [
+    "candle"
+   ]
+  },
+  {
+   "id": "g-31",
+   "kind": "riddle",
+   "setup": "What has lots of eyes but can't see?",
+   "punchline": "A potato!",
+   "answers": [
+    "potato"
+   ]
+  },
+  {
+   "id": "g-32",
+   "kind": "riddle",
+   "setup": "What goes up when the rain comes down?",
+   "punchline": "An umbrella!",
+   "answers": [
+    "umbrella"
+   ]
+  },
+  {
+   "id": "g-33",
+   "kind": "riddle",
+   "setup": "What gets sharper the more you use it?",
+   "punchline": "Your brain!",
+   "answers": [
+    "brain",
+    "mind",
+    "head"
+   ]
+  },
+  {
+   "id": "g-34",
+   "kind": "riddle",
+   "setup": "Which is heavier: a kilo of feathers or a kilo of stones?",
+   "punchline": "Neither – they weigh the same!",
+   "answers": [
+    "same",
+    "neither",
+    "equal"
+   ]
+  },
+  {
+   "id": "g-35",
+   "kind": "riddle",
+   "setup": "A rooster lays an egg on top of a roof. Which way does the egg roll?",
+   "punchline": "Roosters don't lay eggs!",
+   "answers": [
+    "don't lay",
+    "do not lay",
+    "can't lay",
+    "cannot lay",
+    "no egg"
+   ]
+  },
+  {
+   "id": "g-36",
+   "kind": "riddle",
+   "setup": "What is so fragile that saying its name breaks it?",
+   "punchline": "Silence!",
+   "answers": [
+    "silence",
+    "quiet"
+   ]
+  },
+  {
+   "id": "g-37",
+   "kind": "riddle",
+   "setup": "What has a tongue but can't talk?",
+   "punchline": "A shoe!",
+   "answers": [
+    "shoe",
+    "boot"
+   ]
+  },
+  {
+   "id": "g-38",
+   "kind": "riddle",
+   "setup": "What do you have when you keep it, but lose as soon as you share it?",
+   "punchline": "A secret!",
+   "answers": [
+    "secret"
+   ]
   }
  ]
 }

@@ -218,6 +218,595 @@
    "id": "jokeapi-35",
    "kind": "one",
    "setup": "Stauseen sind auch nur verdammte Flüsse."
+  },
+  {
+   "id": "f-1",
+   "kind": "two",
+   "setup": "Herr Ober, da ist eine Fliege in meiner Suppe!",
+   "punchline": "Pst, nicht so laut – sonst wollen die anderen auch eine!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-2",
+   "kind": "two",
+   "setup": "Herr Ober, was macht die Fliege in meiner Suppe?",
+   "punchline": "Sieht nach Rückenschwimmen aus.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-3",
+   "kind": "two",
+   "setup": "Herr Doktor, Herr Doktor, niemand hört mir zu!",
+   "punchline": "Der Nächste, bitte!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-4",
+   "kind": "two",
+   "setup": "Herr Doktor, Herr Doktor, ich glaube, ich bin unsichtbar!",
+   "punchline": "Wer hat das gesagt?",
+   "machine_translated": true
+  },
+  {
+   "id": "f-5",
+   "kind": "two",
+   "setup": "Warum lackieren sich Elefanten die Zehennägel rot?",
+   "punchline": "Damit sie sich in Kirschbäumen verstecken können.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-6",
+   "kind": "two",
+   "setup": "Hast du schon mal einen Elefanten in einem Kirschbaum gesehen?",
+   "punchline": "Nein? Siehst du – es funktioniert!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-7",
+   "kind": "two",
+   "setup": "Wie bekommt man vier Elefanten in ein kleines Auto?",
+   "punchline": "Zwei vorne und zwei hinten.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-8",
+   "kind": "two",
+   "setup": "Woran erkennt man, dass ein Elefant im Kühlschrank war?",
+   "punchline": "An den Fußspuren in der Butter!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-9",
+   "kind": "two",
+   "setup": "Was ist grau und fährt rauf und runter?",
+   "punchline": "Ein Elefant im Aufzug.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-10",
+   "kind": "two",
+   "setup": "Was ist rot und schlecht für die Zähne?",
+   "punchline": "Ein Ziegelstein.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-11",
+   "kind": "one",
+   "setup": "Lehrerin: Wo sind deine Hausaufgaben? Schüler: Die hat der Hund gefressen. Lehrerin: Aber du hast doch gar keinen Hund! Schüler: Nein, es war der Hund vom Nachbarn.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-12",
+   "kind": "one",
+   "setup": "Eine Schnecke wird von einer Schildkröte angefahren. Im Krankenhaus fragt man sie, was passiert ist. Die Schnecke sagt: Ich weiß es nicht, es ging alles so schnell!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-13",
+   "kind": "one",
+   "setup": "Zwei Kühe stehen auf der Weide. Die eine sagt: Muh! Die andere sagt: Genau das wollte ich auch gerade sagen!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-14",
+   "kind": "two",
+   "setup": "Warum fliegen die Vögel im Winter nach Süden?",
+   "punchline": "Weil es zu Fuß zu weit ist!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-15",
+   "kind": "one",
+   "setup": "Lehrer: Wenn ich fünf Äpfel in der einen Hand habe und sechs Äpfel in der anderen, was habe ich dann? Schülerin: Sehr große Hände!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-16",
+   "kind": "one",
+   "setup": "Zwei Schneemänner stehen in einem Garten. Sagt der eine zum anderen: Riechst du auch Karotten?",
+   "machine_translated": true
+  },
+  {
+   "id": "f-17",
+   "kind": "two",
+   "setup": "Was sagt das linke Auge zum rechten Auge?",
+   "punchline": "Unter uns gesagt: Da riecht was.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-18",
+   "kind": "two",
+   "setup": "Was sagt die eine Wand zur anderen Wand?",
+   "punchline": "Wir treffen uns an der Ecke!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-19",
+   "kind": "two",
+   "setup": "Warum ging der Computer zum Arzt?",
+   "punchline": "Er hatte einen Virus!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-20",
+   "kind": "two",
+   "setup": "Welches Tier ist das stärkste?",
+   "punchline": "Die Schnecke – sie trägt ihr ganzes Haus auf dem Rücken!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-21",
+   "kind": "two",
+   "setup": "Warum können Gespenster so schlecht lügen?",
+   "punchline": "Weil man durch sie hindurchsehen kann.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-22",
+   "kind": "two",
+   "setup": "Was hat zwei Höcker und lebt am Nordpol?",
+   "punchline": "Ein Kamel, das sich verlaufen hat.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-23",
+   "kind": "one",
+   "setup": "Ein Polizist sieht einen Mann mit einem Pinguin und sagt: Bringen Sie den in den Zoo! Am nächsten Tag sieht er die beiden wieder. Ich hatte doch gesagt, Sie sollen ihn in den Zoo bringen! Ja, sagt der Mann, da waren wir gestern. Heute gehen wir ins Kino!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-24",
+   "kind": "one",
+   "setup": "Ein Mann fragt den Friseur: Was kostet ein Haarschnitt? Zwanzig. Und eine Rasur? Zehn. Dann rasieren Sie mir bitte die Haare!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-25",
+   "kind": "one",
+   "setup": "Ein Wanderer fragt einen Bauern: Wie lange brauche ich zu Fuß bis in die Stadt? Der Bauer sagt: Geh. Der Wanderer zuckt mit den Schultern und geht. Nach einer Weile ruft der Bauer: Zwanzig Minuten! Warum sagen Sie das nicht gleich? Ich musste doch erst sehen, wie schnell Sie gehen!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-26",
+   "kind": "two",
+   "setup": "Herr Doktor, Herr Doktor, ich glaube immer, ich bin ein Hund!",
+   "punchline": "Setzen Sie sich. – Ich darf aber nicht aufs Sofa!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-27",
+   "kind": "two",
+   "setup": "Herr Doktor, Herr Doktor, ich habe mir den Arm an zwei Stellen gebrochen!",
+   "punchline": "Dann halten Sie sich von diesen Stellen fern!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-28",
+   "kind": "two",
+   "setup": "Was sagt die Null zur Acht?",
+   "punchline": "Schicker Gürtel!",
+   "machine_translated": true
+  },
+  {
+   "id": "g-1",
+   "kind": "riddle",
+   "setup": "Was hat vier Beine und kann nicht laufen?",
+   "punchline": "Ein Tisch!",
+   "answers": [
+    "tisch"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-2",
+   "kind": "riddle",
+   "setup": "Was hat Zeiger, kann aber nicht klatschen?",
+   "punchline": "Eine Uhr!",
+   "answers": [
+    "uhr"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-3",
+   "kind": "riddle",
+   "setup": "Was wird nasser, je mehr es trocknet?",
+   "punchline": "Ein Handtuch!",
+   "answers": [
+    "handtuch"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-4",
+   "kind": "riddle",
+   "setup": "Was hat ein Öhr, kann aber nicht hören?",
+   "punchline": "Eine Nadel!",
+   "answers": [
+    "nadel",
+    "nähnadel"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-5",
+   "kind": "riddle",
+   "setup": "Was geht nach oben, kommt aber nie wieder herunter?",
+   "punchline": "Dein Alter!",
+   "answers": [
+    "alter"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-6",
+   "kind": "riddle",
+   "setup": "Was hat einen Hals, aber keinen Kopf?",
+   "punchline": "Eine Flasche!",
+   "answers": [
+    "flasche"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-7",
+   "kind": "riddle",
+   "setup": "Was kann man sich einfangen, aber nicht werfen?",
+   "punchline": "Eine Erkältung!",
+   "answers": [
+    "erkältung",
+    "schnupfen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-8",
+   "kind": "riddle",
+   "setup": "Was hat viele Zähne, kann aber nicht beißen?",
+   "punchline": "Ein Kamm!",
+   "answers": [
+    "kamm"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-9",
+   "kind": "riddle",
+   "setup": "Was läuft, aber geht nie, und hat eine Mündung, aber spricht nie?",
+   "punchline": "Ein Fluss!",
+   "answers": [
+    "fluss"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-10",
+   "kind": "riddle",
+   "setup": "Was ist voller Löcher und hält trotzdem Wasser?",
+   "punchline": "Ein Schwamm!",
+   "answers": [
+    "schwamm"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-11",
+   "kind": "riddle",
+   "setup": "Was hat ein Kopfende, ein Fußende und vier Beine?",
+   "punchline": "Ein Bett!",
+   "answers": [
+    "bett"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-12",
+   "kind": "riddle",
+   "setup": "Je mehr du davon machst, desto mehr lässt du zurück. Was ist das?",
+   "punchline": "Schritte!",
+   "answers": [
+    "schritte",
+    "fußspuren",
+    "fußstapfen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-13",
+   "kind": "riddle",
+   "setup": "Was gehört dir, wird aber von anderen öfter benutzt als von dir?",
+   "punchline": "Dein Name!",
+   "answers": [
+    "name",
+    "namen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-14",
+   "kind": "riddle",
+   "setup": "Was hat einen Daumen und vier Finger, lebt aber nicht?",
+   "punchline": "Ein Handschuh!",
+   "answers": [
+    "handschuh",
+    "fäustling"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-15",
+   "kind": "riddle",
+   "setup": "Was hat viele Wörter, sagt aber nie etwas?",
+   "punchline": "Ein Buch!",
+   "answers": [
+    "buch"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-16",
+   "kind": "riddle",
+   "setup": "Was kann um die ganze Welt reisen und bleibt dabei in einer Ecke?",
+   "punchline": "Eine Briefmarke!",
+   "answers": [
+    "briefmarke"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-17",
+   "kind": "riddle",
+   "setup": "Was hat einen Kopf und eine Zahl, aber keinen Körper?",
+   "punchline": "Eine Münze!",
+   "answers": [
+    "münze",
+    "geldstück"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-18",
+   "kind": "riddle",
+   "setup": "Was wird größer, je mehr man wegnimmt?",
+   "punchline": "Ein Loch!",
+   "answers": [
+    "loch"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-19",
+   "kind": "riddle",
+   "setup": "Was kann einen ganzen Raum füllen, braucht aber keinen Platz?",
+   "punchline": "Licht!",
+   "answers": [
+    "licht"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-20",
+   "kind": "riddle",
+   "setup": "Was geht durch Städte und Felder, bewegt sich aber nie?",
+   "punchline": "Eine Straße!",
+   "answers": [
+    "straße",
+    "weg"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-21",
+   "kind": "riddle",
+   "setup": "Was muss man zerbrechen, bevor man es benutzen kann?",
+   "punchline": "Ein Ei!",
+   "answers": [
+    "ei"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-22",
+   "kind": "riddle",
+   "setup": "Was ist immer vor dir, aber man kann es nicht sehen?",
+   "punchline": "Die Zukunft!",
+   "answers": [
+    "zukunft"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-23",
+   "kind": "riddle",
+   "setup": "Was hat Beine, läuft aber nicht, und eine Lehne, aber keine Wirbelsäule?",
+   "punchline": "Ein Stuhl!",
+   "answers": [
+    "stuhl"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-24",
+   "kind": "riddle",
+   "setup": "Was fliegt ohne Flügel und weint ohne Augen?",
+   "punchline": "Eine Wolke!",
+   "answers": [
+    "wolke"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-25",
+   "kind": "riddle",
+   "setup": "Was ist weiß, wenn es schmutzig ist, und schwarz, wenn es sauber ist?",
+   "punchline": "Eine Tafel!",
+   "answers": [
+    "tafel",
+    "schultafel"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-26",
+   "kind": "riddle",
+   "setup": "Was wirft man aus, wenn man es braucht, und holt es ein, wenn man es nicht braucht?",
+   "punchline": "Einen Anker!",
+   "answers": [
+    "anker"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-27",
+   "kind": "riddle",
+   "setup": "Was hat Ringe, aber keine Finger?",
+   "punchline": "Ein Baum!",
+   "answers": [
+    "baum"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-28",
+   "kind": "riddle",
+   "setup": "Welcher Monat hat 28 Tage?",
+   "punchline": "Alle!",
+   "answers": [
+    "alle",
+    "jeder"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-29",
+   "kind": "riddle",
+   "setup": "Was kann man brechen, ohne es zu berühren?",
+   "punchline": "Ein Versprechen!",
+   "answers": [
+    "versprechen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-30",
+   "kind": "riddle",
+   "setup": "Ich bin groß, wenn ich jung bin, und klein, wenn ich alt bin. Was bin ich?",
+   "punchline": "Eine Kerze!",
+   "answers": [
+    "kerze"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-31",
+   "kind": "riddle",
+   "setup": "Was hat viele Augen, kann aber nicht sehen?",
+   "punchline": "Eine Kartoffel!",
+   "answers": [
+    "kartoffel"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-32",
+   "kind": "riddle",
+   "setup": "Was geht auf, wenn der Regen herunterkommt?",
+   "punchline": "Ein Regenschirm!",
+   "answers": [
+    "regenschirm",
+    "schirm"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-33",
+   "kind": "riddle",
+   "setup": "Was wird schärfer, je mehr man es benutzt?",
+   "punchline": "Dein Verstand!",
+   "answers": [
+    "verstand",
+    "gehirn",
+    "kopf"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-34",
+   "kind": "riddle",
+   "setup": "Was ist schwerer: ein Kilo Federn oder ein Kilo Steine?",
+   "punchline": "Keins – sie wiegen gleich viel!",
+   "answers": [
+    "gleich",
+    "gleich viel",
+    "keins",
+    "beide"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-35",
+   "kind": "riddle",
+   "setup": "Ein Hahn legt ein Ei auf einem Dach. Auf welche Seite rollt das Ei?",
+   "punchline": "Hähne legen keine Eier!",
+   "answers": [
+    "legen keine",
+    "kein ei",
+    "keine eier"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-36",
+   "kind": "riddle",
+   "setup": "Was ist so zerbrechlich, dass es zerbricht, wenn man seinen Namen sagt?",
+   "punchline": "Die Stille!",
+   "answers": [
+    "stille",
+    "ruhe",
+    "schweigen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-37",
+   "kind": "riddle",
+   "setup": "Was hat eine Zunge, kann aber nicht sprechen?",
+   "punchline": "Ein Schuh!",
+   "answers": [
+    "schuh",
+    "stiefel"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-38",
+   "kind": "riddle",
+   "setup": "Was hat man, solange man es behält, und verliert man, sobald man es teilt?",
+   "punchline": "Ein Geheimnis!",
+   "answers": [
+    "geheimnis"
+   ],
+   "machine_translated": true
   }
  ]
 }

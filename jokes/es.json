@@ -106,6 +106,592 @@
    "kind": "one",
    "setup": "Sólo hay 10 tipos de personas en este mundo, las que entienden binario y las que no.",
    "topic": "nerd"
+  },
+  {
+   "id": "f-1",
+   "kind": "two",
+   "setup": "¡Camarero, hay una mosca en mi sopa!",
+   "punchline": "¡Shh, no tan alto, que todos van a querer una!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-2",
+   "kind": "two",
+   "setup": "Camarero, ¿qué hace esta mosca en mi sopa?",
+   "punchline": "Parece que nada de espaldas.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-3",
+   "kind": "two",
+   "setup": "¡Doctor, doctor, nadie me hace caso!",
+   "punchline": "¡Que pase el siguiente!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-4",
+   "kind": "two",
+   "setup": "¡Doctor, doctor, creo que soy invisible!",
+   "punchline": "¿Quién ha dicho eso?",
+   "machine_translated": true
+  },
+  {
+   "id": "f-5",
+   "kind": "two",
+   "setup": "¿Por qué los elefantes se pintan las uñas de los pies de rojo?",
+   "punchline": "Para esconderse en los cerezos.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-6",
+   "kind": "two",
+   "setup": "¿Alguna vez has visto un elefante escondido en un cerezo?",
+   "punchline": "¿No? ¿Lo ves? ¡Funciona!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-7",
+   "kind": "two",
+   "setup": "¿Cómo se meten cuatro elefantes en un coche pequeño?",
+   "punchline": "Dos delante y dos detrás.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-8",
+   "kind": "two",
+   "setup": "¿Cómo se sabe que un elefante ha estado en la nevera?",
+   "punchline": "¡Por las huellas en la mantequilla!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-9",
+   "kind": "two",
+   "setup": "¿Qué es gris y sube y baja?",
+   "punchline": "Un elefante en un ascensor.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-10",
+   "kind": "two",
+   "setup": "¿Qué es rojo y malo para los dientes?",
+   "punchline": "Un ladrillo.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-11",
+   "kind": "one",
+   "setup": "La maestra: ¿Dónde están tus deberes? El alumno: Se los ha comido el perro. La maestra: ¡Pero si tú no tienes perro! El alumno: No, fue el perro del vecino.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-12",
+   "kind": "one",
+   "setup": "A un caracol lo atropella una tortuga. En el hospital le preguntan qué pasó. El caracol dice: ¡No lo sé, todo fue tan rápido!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-13",
+   "kind": "one",
+   "setup": "Dos vacas están en un prado. Una dice: ¡Muu! La otra dice: ¡Justo eso iba a decir yo!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-14",
+   "kind": "two",
+   "setup": "¿Por qué los pájaros vuelan hacia el sur en invierno?",
+   "punchline": "¡Porque andando está demasiado lejos!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-15",
+   "kind": "one",
+   "setup": "El maestro: Si tengo cinco manzanas en una mano y seis en la otra, ¿qué tengo? La alumna: ¡Unas manos enormes!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-16",
+   "kind": "one",
+   "setup": "Dos muñecos de nieve están en un jardín. Uno le dice al otro: ¿Tú también hueles a zanahoria?",
+   "machine_translated": true
+  },
+  {
+   "id": "f-17",
+   "kind": "two",
+   "setup": "¿Qué le dijo el ojo izquierdo al ojo derecho?",
+   "punchline": "Entre nosotros, algo huele.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-18",
+   "kind": "two",
+   "setup": "¿Qué le dijo una pared a la otra pared?",
+   "punchline": "¡Nos vemos en la esquina!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-19",
+   "kind": "two",
+   "setup": "¿Por qué fue el ordenador al médico?",
+   "punchline": "¡Porque tenía un virus!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-20",
+   "kind": "two",
+   "setup": "¿Cuál es el animal más fuerte?",
+   "punchline": "El caracol: ¡lleva toda su casa a cuestas!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-21",
+   "kind": "two",
+   "setup": "¿Por qué los fantasmas mienten tan mal?",
+   "punchline": "Porque se les ve a través.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-22",
+   "kind": "two",
+   "setup": "¿Qué tiene dos jorobas y vive en el Polo Norte?",
+   "punchline": "Un camello que se ha perdido.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-23",
+   "kind": "one",
+   "setup": "Un policía ve a un hombre con un pingüino y le dice: ¡Llévelo al zoo! Al día siguiente los vuelve a ver. ¡Le dije que lo llevara al zoo! Sí, dice el hombre, fuimos ayer. ¡Hoy vamos al cine!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-24",
+   "kind": "one",
+   "setup": "Un hombre le pregunta al peluquero: ¿Cuánto cuesta un corte de pelo? Veinte euros. ¿Y un afeitado? Diez. ¡Entonces aféiteme la cabeza!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-25",
+   "kind": "one",
+   "setup": "Un excursionista le pregunta a un campesino: ¿Cuánto se tarda andando hasta el pueblo? El campesino dice: Ande. El excursionista se encoge de hombros y se va. Poco después el campesino le grita: ¡Veinte minutos! ¿Por qué no me lo dijo antes? ¡Primero tenía que ver lo rápido que anda usted!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-26",
+   "kind": "two",
+   "setup": "¡Doctor, doctor, siempre creo que soy un perro!",
+   "punchline": "Siéntese. – ¡No puedo, no me dejan subir al sofá!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-27",
+   "kind": "two",
+   "setup": "¡Doctor, doctor, me he roto el brazo por dos sitios!",
+   "punchline": "¡Pues no vuelva a ir a esos sitios!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-28",
+   "kind": "two",
+   "setup": "¿Qué le dijo el cero al ocho?",
+   "punchline": "¡Bonito cinturón!",
+   "machine_translated": true
+  },
+  {
+   "id": "g-1",
+   "kind": "riddle",
+   "setup": "¿Qué tiene cuatro patas pero no puede andar?",
+   "punchline": "¡Una mesa!",
+   "answers": [
+    "mesa"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-2",
+   "kind": "riddle",
+   "setup": "¿Qué tiene manecillas pero no puede aplaudir?",
+   "punchline": "¡Un reloj!",
+   "answers": [
+    "reloj"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-3",
+   "kind": "riddle",
+   "setup": "¿Qué se moja más cuanto más seca?",
+   "punchline": "¡Una toalla!",
+   "answers": [
+    "toalla"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-4",
+   "kind": "riddle",
+   "setup": "¿Qué tiene un ojo pero no puede ver?",
+   "punchline": "¡Una aguja!",
+   "answers": [
+    "aguja"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-5",
+   "kind": "riddle",
+   "setup": "¿Qué sube pero nunca baja?",
+   "punchline": "¡Tu edad!",
+   "answers": [
+    "edad"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-6",
+   "kind": "riddle",
+   "setup": "¿Qué tiene cuello pero no tiene cabeza?",
+   "punchline": "¡Una botella!",
+   "answers": [
+    "botella"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-7",
+   "kind": "riddle",
+   "setup": "¿Qué se puede coger pero no se puede lanzar?",
+   "punchline": "¡Un resfriado!",
+   "answers": [
+    "resfriado",
+    "catarro",
+    "constipado"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-8",
+   "kind": "riddle",
+   "setup": "¿Qué tiene muchos dientes pero no muerde?",
+   "punchline": "¡Un peine!",
+   "answers": [
+    "peine"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-9",
+   "kind": "riddle",
+   "setup": "¿Qué corre pero nunca anda, y tiene boca pero nunca habla?",
+   "punchline": "¡Un río!",
+   "answers": [
+    "río"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-10",
+   "kind": "riddle",
+   "setup": "¿Qué está lleno de agujeros pero aun así retiene el agua?",
+   "punchline": "¡Una esponja!",
+   "answers": [
+    "esponja"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-11",
+   "kind": "riddle",
+   "setup": "¿Qué tiene cabecera, pies y cuatro patas?",
+   "punchline": "¡Una cama!",
+   "answers": [
+    "cama"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-12",
+   "kind": "riddle",
+   "setup": "Cuantos más das, más dejas atrás. ¿Qué son?",
+   "punchline": "¡Los pasos!",
+   "answers": [
+    "pasos",
+    "huellas"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-13",
+   "kind": "riddle",
+   "setup": "¿Qué es tuyo, pero los demás lo usan más que tú?",
+   "punchline": "¡Tu nombre!",
+   "answers": [
+    "nombre"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-14",
+   "kind": "riddle",
+   "setup": "¿Qué tiene un pulgar y cuatro dedos pero no está vivo?",
+   "punchline": "¡Un guante!",
+   "answers": [
+    "guante",
+    "manopla"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-15",
+   "kind": "riddle",
+   "setup": "¿Qué tiene muchas palabras pero nunca habla?",
+   "punchline": "¡Un libro!",
+   "answers": [
+    "libro"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-16",
+   "kind": "riddle",
+   "setup": "¿Qué puede dar la vuelta al mundo sin salir de una esquina?",
+   "punchline": "¡Un sello!",
+   "answers": [
+    "sello"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-17",
+   "kind": "riddle",
+   "setup": "¿Qué tiene cara y cruz pero no tiene cuerpo?",
+   "punchline": "¡Una moneda!",
+   "answers": [
+    "moneda"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-18",
+   "kind": "riddle",
+   "setup": "¿Qué se hace más grande cuanto más le quitas?",
+   "punchline": "¡Un agujero!",
+   "answers": [
+    "agujero",
+    "hoyo"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-19",
+   "kind": "riddle",
+   "setup": "¿Qué puede llenar una habitación sin ocupar espacio?",
+   "punchline": "¡La luz!",
+   "answers": [
+    "luz"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-20",
+   "kind": "riddle",
+   "setup": "¿Qué atraviesa pueblos y campos pero nunca se mueve?",
+   "punchline": "¡Un camino!",
+   "answers": [
+    "camino",
+    "carretera",
+    "calle"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-21",
+   "kind": "riddle",
+   "setup": "¿Qué hay que romper antes de poder usarlo?",
+   "punchline": "¡Un huevo!",
+   "answers": [
+    "huevo"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-22",
+   "kind": "riddle",
+   "setup": "¿Qué está siempre delante de ti pero no se puede ver?",
+   "punchline": "¡El futuro!",
+   "answers": [
+    "futuro"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-23",
+   "kind": "riddle",
+   "setup": "¿Qué tiene patas pero no anda, y respaldo pero no columna?",
+   "punchline": "¡Una silla!",
+   "answers": [
+    "silla"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-24",
+   "kind": "riddle",
+   "setup": "¿Qué vuela sin alas y llora sin ojos?",
+   "punchline": "¡Una nube!",
+   "answers": [
+    "nube"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-25",
+   "kind": "riddle",
+   "setup": "¿Qué es blanca cuando está sucia y negra cuando está limpia?",
+   "punchline": "¡Una pizarra!",
+   "answers": [
+    "pizarra",
+    "encerado"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-26",
+   "kind": "riddle",
+   "setup": "¿Qué se echa cuando se quiere usar y se recoge cuando ya no se quiere?",
+   "punchline": "¡Un ancla!",
+   "answers": [
+    "ancla"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-27",
+   "kind": "riddle",
+   "setup": "¿Qué tiene anillos pero no tiene dedos?",
+   "punchline": "¡Un árbol!",
+   "answers": [
+    "árbol"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-28",
+   "kind": "riddle",
+   "setup": "¿Qué mes tiene 28 días?",
+   "punchline": "¡Todos!",
+   "answers": [
+    "todos",
+    "cada"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-29",
+   "kind": "riddle",
+   "setup": "¿Qué se puede romper sin tocarlo?",
+   "punchline": "¡Una promesa!",
+   "answers": [
+    "promesa"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-30",
+   "kind": "riddle",
+   "setup": "Soy alta cuando soy joven y baja cuando soy vieja. ¿Qué soy?",
+   "punchline": "¡Una vela!",
+   "answers": [
+    "vela"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-31",
+   "kind": "riddle",
+   "setup": "¿Qué tiene muchos ojos pero no ve?",
+   "punchline": "¡Una patata!",
+   "answers": [
+    "patata",
+    "papa"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-32",
+   "kind": "riddle",
+   "setup": "¿Qué se abre cuando cae la lluvia?",
+   "punchline": "¡Un paraguas!",
+   "answers": [
+    "paraguas"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-33",
+   "kind": "riddle",
+   "setup": "¿Qué se vuelve más agudo cuanto más se usa?",
+   "punchline": "¡Tu mente!",
+   "answers": [
+    "mente",
+    "cerebro",
+    "cabeza"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-34",
+   "kind": "riddle",
+   "setup": "¿Qué pesa más: un kilo de plumas o un kilo de piedras?",
+   "punchline": "¡Ninguno, pesan lo mismo!",
+   "answers": [
+    "lo mismo",
+    "igual",
+    "ninguno",
+    "los dos"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-35",
+   "kind": "riddle",
+   "setup": "Un gallo pone un huevo en lo alto de un tejado. ¿Hacia qué lado rueda el huevo?",
+   "punchline": "¡Los gallos no ponen huevos!",
+   "answers": [
+    "no ponen",
+    "no pone",
+    "ningún huevo"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-36",
+   "kind": "riddle",
+   "setup": "¿Qué es tan frágil que se rompe con solo decir su nombre?",
+   "punchline": "¡El silencio!",
+   "answers": [
+    "silencio"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-37",
+   "kind": "riddle",
+   "setup": "¿Qué tiene lengua pero no puede hablar?",
+   "punchline": "¡Un zapato!",
+   "answers": [
+    "zapato",
+    "bota"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-38",
+   "kind": "riddle",
+   "setup": "¿Qué tienes mientras lo guardas, pero pierdes en cuanto lo compartes?",
+   "punchline": "¡Un secreto!",
+   "answers": [
+    "secreto"
+   ],
+   "machine_translated": true
   }
  ]
 }

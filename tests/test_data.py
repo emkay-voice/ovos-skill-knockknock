@@ -4,7 +4,8 @@ import re
 from conftest import LANGS, ROOT, load
 
 FIELD = re.compile(r"\{(\w+)\}")
-INTENTS = ["tell", "knock_tell", "nerd", "from", "teach", "knock", "count", "forget"]
+INTENTS = ["tell", "knock_tell", "nerd", "from", "teach", "knock", "count", "forget",
+           "riddle", "riddle_teach", "not_funny", "funny"]
 
 
 def fields(value):

@@ -42,7 +42,33 @@
   "count_none": "Je connais {count} blagues. Apprends-m'en une, et ça fera {more} !",
   "forget_nothing": "Je n'ai pas raconté de blague à l'instant.",
   "forgot_family": "Oubliée. Je ne la raconterai plus.",
-  "forgot_bundled": "D'accord, je ne la raconterai plus."
+  "forgot_bundled": "D'accord, je ne la raconterai plus.",
+  "riddle_right": [
+   "Bravo ! {answer}",
+   "Trouvé ! {answer}"
+  ],
+  "riddle_wrong": [
+   "Non – essaie encore !",
+   "Pas tout à fait. Encore un essai !"
+  ],
+  "riddle_answer": "La réponse est : {answer}",
+  "no_riddles": "Je ne connais pas encore de devinettes en français. Apprends-m'en une ! Dis : j'ai une devinette pour toi.",
+  "riddle_teach_start": [
+   "Oh, une devinette ! Vas-y – c'est quoi ?",
+   "Oui, s'il te plaît ! Quelle est la devinette ?"
+  ],
+  "riddle_give_up": [
+   "Hmm… elle est difficile. Je donne ma langue au chat. C'est quoi, la réponse ?",
+   "Laisse-moi réfléchir… non, j'abandonne ! C'est quoi ?"
+  ],
+  "not_funny": [
+   "Dommage. Je ne la raconterai plus.",
+   "D'accord, celle-là est éliminée. Je ne la raconterai plus."
+  ],
+  "funny": [
+   "Merci ! Je la raconterai encore une autre fois.",
+   "Content qu'elle t'ait plu ! Elle reviendra."
+  ]
  },
  "words": {
   "who": [

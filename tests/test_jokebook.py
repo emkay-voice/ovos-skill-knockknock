@@ -2,7 +2,7 @@
 import datetime
 import json
 
-from ovos_skill_knockknock.jokebook import Jokebook, bundled, in_season
+from ovos_skill_knockknock.jokebook import Jokebook, bundled, in_season, normalize
 
 
 def test_every_language_has_jokes_and_every_joke_is_whole():
@@ -13,7 +13,12 @@ def test_every_language_has_jokes_and_every_joke_is_whole():
         ids = [j["id"] for j in jokes]
         assert len(ids) == len(set(ids)), path
         for j in jokes:
-            assert j["kind"] in ("one", "two", "knock"), j
+            assert j["kind"] in ("one", "two", "knock", "riddle"), j
+            if j["kind"] == "riddle":
+                assert j["setup"].endswith("?") and j["punchline"] and j["answers"], j
+                # the answer said aloud is one the riddle takes as right
+                said = f" {normalize(j['punchline'])} "
+                assert any(f" {normalize(a)} " in said for a in j["answers"]), j
             if j["kind"] == "knock":
                 assert j["name"] and j["punchline"], j
             else:
@@ -91,3 +96,15 @@ def test_export_and_import(book, tmp_path):
     other = Jokebook(tmp_path / "other")
     taken = other.import_file(json.loads(json.dumps(data)))
     assert len(taken) == 1 and other.family("en")[0]["who"] == "Ann"
+
+
+def test_riddles_only_when_asked_for(book):
+    book.teach("en", "riddle", "What has keys?", "A piano!", answers=["piano"])
+    assert all(j["kind"] != "riddle" for j in book.pool("en"))
+    assert any(j["setup"] == "What has keys?" for j in book.pool("en", kind="riddle"))
+
+
+def test_liked_jokes(book):
+    first = book.pool("en")[0]
+    book.like(first["id"])
+    assert first["id"] in book.liked()

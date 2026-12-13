@@ -73,6 +73,590 @@
    "setup": "Mama vroeg waar ik haar mee uit eten zou nemen op Moederdag.",
    "punchline": "Ik zei: ‘We hebben thuis toch eten.’",
    "machine_translated": true
+  },
+  {
+   "id": "f-1",
+   "kind": "two",
+   "setup": "Ober, er zit een vlieg in mijn soep!",
+   "punchline": "Ssst, niet zo hard – anders wil iedereen er een!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-2",
+   "kind": "two",
+   "setup": "Ober, wat doet die vlieg in mijn soep?",
+   "punchline": "Het lijkt op rugslag.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-3",
+   "kind": "two",
+   "setup": "Dokter, dokter, niemand luistert naar me!",
+   "punchline": "Volgende!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-4",
+   "kind": "two",
+   "setup": "Dokter, dokter, ik denk dat ik onzichtbaar ben!",
+   "punchline": "Wie zei dat?",
+   "machine_translated": true
+  },
+  {
+   "id": "f-5",
+   "kind": "two",
+   "setup": "Waarom lakken olifanten hun teennagels rood?",
+   "punchline": "Zodat ze zich in kersenbomen kunnen verstoppen.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-6",
+   "kind": "two",
+   "setup": "Heb jij ooit een olifant in een kersenboom gezien?",
+   "punchline": "Nee? Zie je wel – het werkt!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-7",
+   "kind": "two",
+   "setup": "Hoe krijg je vier olifanten in een klein autootje?",
+   "punchline": "Twee voorin en twee achterin.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-8",
+   "kind": "two",
+   "setup": "Hoe kun je zien dat er een olifant in de koelkast is geweest?",
+   "punchline": "Aan de voetafdrukken in de boter!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-9",
+   "kind": "two",
+   "setup": "Wat is grijs en gaat op en neer?",
+   "punchline": "Een olifant in een lift.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-10",
+   "kind": "two",
+   "setup": "Wat is rood en slecht voor je tanden?",
+   "punchline": "Een baksteen.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-11",
+   "kind": "one",
+   "setup": "Juf: Waar is je huiswerk? Leerling: De hond heeft het opgegeten. Juf: Maar jij hebt helemaal geen hond! Leerling: Nee, het was de hond van de buren.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-12",
+   "kind": "one",
+   "setup": "Een slak wordt aangereden door een schildpad. In het ziekenhuis vragen ze wat er gebeurd is. De slak zegt: Ik weet het niet, het ging allemaal zo snel!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-13",
+   "kind": "one",
+   "setup": "Twee koeien staan in de wei. De ene zegt: Boe! De andere zegt: Dat wilde ik nou net zeggen!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-14",
+   "kind": "two",
+   "setup": "Waarom vliegen vogels in de winter naar het zuiden?",
+   "punchline": "Omdat het te ver is om te lopen!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-15",
+   "kind": "one",
+   "setup": "Meester: Als ik vijf appels in de ene hand heb en zes appels in de andere, wat heb ik dan? Leerling: Hele grote handen!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-16",
+   "kind": "one",
+   "setup": "Twee sneeuwpoppen staan in een tuin. Zegt de ene tegen de andere: Ruik jij ook wortels?",
+   "machine_translated": true
+  },
+  {
+   "id": "f-17",
+   "kind": "two",
+   "setup": "Wat zei het linkeroog tegen het rechteroog?",
+   "punchline": "Onder ons gezegd: er stinkt iets.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-18",
+   "kind": "two",
+   "setup": "Wat zei de ene muur tegen de andere muur?",
+   "punchline": "Tot op de hoek!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-19",
+   "kind": "two",
+   "setup": "Waarom ging de computer naar de dokter?",
+   "punchline": "Hij had een virus!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-20",
+   "kind": "two",
+   "setup": "Wat is het sterkste dier?",
+   "punchline": "De slak – die draagt zijn hele huis op zijn rug!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-21",
+   "kind": "two",
+   "setup": "Waarom kunnen spoken zo slecht liegen?",
+   "punchline": "Omdat je dwars door ze heen kunt kijken.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-22",
+   "kind": "two",
+   "setup": "Wat heeft twee bulten en woont op de Noordpool?",
+   "punchline": "Een kameel die verdwaald is.",
+   "machine_translated": true
+  },
+  {
+   "id": "f-23",
+   "kind": "one",
+   "setup": "Een agent ziet een man met een pinguïn en zegt: Breng hem naar de dierentuin! De volgende dag ziet hij ze weer. Ik zei toch dat u hem naar de dierentuin moest brengen! Ja, zegt de man, daar waren we gisteren. Vandaag gaan we naar de bioscoop!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-24",
+   "kind": "one",
+   "setup": "Een man vraagt de kapper: Wat kost knippen? Twintig. En scheren? Tien. Scheer mijn haar dan maar!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-25",
+   "kind": "one",
+   "setup": "Een wandelaar vraagt een boer: Hoe lang loop ik naar het dorp? De boer zegt: Loop. De wandelaar haalt zijn schouders op en loopt verder. Even later roept de boer: Twintig minuten! Waarom zei u dat niet meteen? Ik moest toch eerst zien hoe snel u loopt!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-26",
+   "kind": "two",
+   "setup": "Dokter, dokter, ik denk steeds dat ik een hond ben!",
+   "punchline": "Gaat u zitten. – Dat mag niet, ik mag niet op de bank!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-27",
+   "kind": "two",
+   "setup": "Dokter, dokter, ik heb mijn arm op twee plaatsen gebroken!",
+   "punchline": "Dan moet u voortaan wegblijven van die plaatsen!",
+   "machine_translated": true
+  },
+  {
+   "id": "f-28",
+   "kind": "two",
+   "setup": "Wat zei de nul tegen de acht?",
+   "punchline": "Mooie riem!",
+   "machine_translated": true
+  },
+  {
+   "id": "g-1",
+   "kind": "riddle",
+   "setup": "Wat heeft vier poten maar kan niet lopen?",
+   "punchline": "Een tafel!",
+   "answers": [
+    "tafel"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-2",
+   "kind": "riddle",
+   "setup": "Wat heeft wijzers maar kan niet klappen?",
+   "punchline": "Een klok!",
+   "answers": [
+    "klok",
+    "horloge"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-3",
+   "kind": "riddle",
+   "setup": "Wat wordt natter hoe meer het droogt?",
+   "punchline": "Een handdoek!",
+   "answers": [
+    "handdoek"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-4",
+   "kind": "riddle",
+   "setup": "Wat heeft een oog maar kan niet zien?",
+   "punchline": "Een naald!",
+   "answers": [
+    "naald"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-5",
+   "kind": "riddle",
+   "setup": "Wat gaat omhoog maar komt nooit meer naar beneden?",
+   "punchline": "Je leeftijd!",
+   "answers": [
+    "leeftijd"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-6",
+   "kind": "riddle",
+   "setup": "Wat heeft een hals maar geen hoofd?",
+   "punchline": "Een fles!",
+   "answers": [
+    "fles"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-7",
+   "kind": "riddle",
+   "setup": "Wat kun je vangen maar niet gooien?",
+   "punchline": "Een verkoudheid!",
+   "answers": [
+    "verkoudheid",
+    "verkouden"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-8",
+   "kind": "riddle",
+   "setup": "Wat heeft veel tanden maar kan niet bijten?",
+   "punchline": "Een kam!",
+   "answers": [
+    "kam"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-9",
+   "kind": "riddle",
+   "setup": "Wat stroomt maar loopt nooit, en heeft een monding maar praat nooit?",
+   "punchline": "Een rivier!",
+   "answers": [
+    "rivier"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-10",
+   "kind": "riddle",
+   "setup": "Wat zit vol gaten en houdt toch water vast?",
+   "punchline": "Een spons!",
+   "answers": [
+    "spons"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-11",
+   "kind": "riddle",
+   "setup": "Wat heeft een hoofdeinde, een voeteneinde en vier poten?",
+   "punchline": "Een bed!",
+   "answers": [
+    "bed"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-12",
+   "kind": "riddle",
+   "setup": "Hoe meer je er zet, hoe meer je er achterlaat. Wat zijn het?",
+   "punchline": "Voetstappen!",
+   "answers": [
+    "voetstappen",
+    "stappen"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-13",
+   "kind": "riddle",
+   "setup": "Wat is van jou, maar wordt meer door anderen gebruikt dan door jou?",
+   "punchline": "Je naam!",
+   "answers": [
+    "naam"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-14",
+   "kind": "riddle",
+   "setup": "Wat heeft een duim en vier vingers maar leeft niet?",
+   "punchline": "Een handschoen!",
+   "answers": [
+    "handschoen",
+    "want"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-15",
+   "kind": "riddle",
+   "setup": "Wat heeft heel veel woorden maar zegt nooit iets?",
+   "punchline": "Een boek!",
+   "answers": [
+    "boek"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-16",
+   "kind": "riddle",
+   "setup": "Wat kan de hele wereld rondreizen en toch in een hoekje blijven?",
+   "punchline": "Een postzegel!",
+   "answers": [
+    "postzegel"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-17",
+   "kind": "riddle",
+   "setup": "Wat heeft een kop en een munt maar geen lijf?",
+   "punchline": "Een muntstuk!",
+   "answers": [
+    "muntstuk",
+    "munt"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-18",
+   "kind": "riddle",
+   "setup": "Wat wordt groter hoe meer je eruit haalt?",
+   "punchline": "Een gat!",
+   "answers": [
+    "gat"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-19",
+   "kind": "riddle",
+   "setup": "Wat kan een hele kamer vullen maar neemt geen ruimte in?",
+   "punchline": "Licht!",
+   "answers": [
+    "licht"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-20",
+   "kind": "riddle",
+   "setup": "Wat gaat door steden en velden maar beweegt nooit?",
+   "punchline": "Een weg!",
+   "answers": [
+    "weg",
+    "straat"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-21",
+   "kind": "riddle",
+   "setup": "Wat moet je breken voordat je het kunt gebruiken?",
+   "punchline": "Een ei!",
+   "answers": [
+    "ei"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-22",
+   "kind": "riddle",
+   "setup": "Wat is altijd voor je maar kun je niet zien?",
+   "punchline": "De toekomst!",
+   "answers": [
+    "toekomst"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-23",
+   "kind": "riddle",
+   "setup": "Wat heeft poten maar loopt niet, en een rug maar geen ruggengraat?",
+   "punchline": "Een stoel!",
+   "answers": [
+    "stoel"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-24",
+   "kind": "riddle",
+   "setup": "Wat vliegt zonder vleugels en huilt zonder ogen?",
+   "punchline": "Een wolk!",
+   "answers": [
+    "wolk"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-25",
+   "kind": "riddle",
+   "setup": "Wat is wit als het vies is en zwart als het schoon is?",
+   "punchline": "Een schoolbord!",
+   "answers": [
+    "schoolbord",
+    "bord"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-26",
+   "kind": "riddle",
+   "setup": "Wat gooi je uit als je het nodig hebt en haal je binnen als je het niet nodig hebt?",
+   "punchline": "Een anker!",
+   "answers": [
+    "anker"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-27",
+   "kind": "riddle",
+   "setup": "Wat heeft ringen maar geen vingers?",
+   "punchline": "Een boom!",
+   "answers": [
+    "boom"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-28",
+   "kind": "riddle",
+   "setup": "Welke maand heeft 28 dagen?",
+   "punchline": "Allemaal!",
+   "answers": [
+    "allemaal",
+    "alle"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-29",
+   "kind": "riddle",
+   "setup": "Wat kun je breken zonder het aan te raken?",
+   "punchline": "Een belofte!",
+   "answers": [
+    "belofte"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-30",
+   "kind": "riddle",
+   "setup": "Ik ben lang als ik jong ben en kort als ik oud ben. Wat ben ik?",
+   "punchline": "Een kaars!",
+   "answers": [
+    "kaars"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-31",
+   "kind": "riddle",
+   "setup": "Wat heeft veel ogen maar kan niet zien?",
+   "punchline": "Een aardappel!",
+   "answers": [
+    "aardappel"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-32",
+   "kind": "riddle",
+   "setup": "Wat gaat omhoog als de regen naar beneden komt?",
+   "punchline": "Een paraplu!",
+   "answers": [
+    "paraplu"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-33",
+   "kind": "riddle",
+   "setup": "Wat wordt scherper hoe meer je het gebruikt?",
+   "punchline": "Je verstand!",
+   "answers": [
+    "verstand",
+    "hersenen",
+    "hoofd"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-34",
+   "kind": "riddle",
+   "setup": "Wat is zwaarder: een kilo veren of een kilo stenen?",
+   "punchline": "Geen van beide – ze wegen even zwaar!",
+   "answers": [
+    "even zwaar",
+    "hetzelfde",
+    "geen van beide",
+    "allebei"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-35",
+   "kind": "riddle",
+   "setup": "Een haan legt een ei op een dak. Naar welke kant rolt het ei?",
+   "punchline": "Hanen leggen geen eieren!",
+   "answers": [
+    "leggen geen",
+    "geen ei",
+    "geen eieren"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-36",
+   "kind": "riddle",
+   "setup": "Wat is zo breekbaar dat het al breekt als je de naam ervan zegt?",
+   "punchline": "Stilte!",
+   "answers": [
+    "stilte"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-37",
+   "kind": "riddle",
+   "setup": "Wat heeft een tong maar kan niet praten?",
+   "punchline": "Een schoen!",
+   "answers": [
+    "schoen",
+    "laars"
+   ],
+   "machine_translated": true
+  },
+  {
+   "id": "g-38",
+   "kind": "riddle",
+   "setup": "Wat heb je zolang je het houdt, maar ben je kwijt zodra je het deelt?",
+   "punchline": "Een geheim!",
+   "answers": [
+    "geheim"
+   ],
+   "machine_translated": true
   }
  ]
 }
