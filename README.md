@@ -32,6 +32,8 @@ Knock knock and other jokes, and riddles, told as a game – and add your own. T
 
 **"That wasn't funny"** right after a joke: it isn't told again – on all your devices with My Emkay. **"That was funny"**: it comes up more often.
 
+**The face plays along.** On a screen with [ovos-gui-web](https://github.com/emkay-voice/ovos-gui-web) the face looks at the door at *"Knock knock!"*, raises an eyebrow at the name, laughs at the punchline (a nerd joke gets the crazy face), thinks along while you guess a riddle and is proud when you get it. It is one `ovos.face.expression` message at each moment, for a few seconds – a GUI without faces just ignores it.
+
 **What it tells, and when.** It doesn't repeat a joke until most of the others have been told. Christmas jokes come in December, spooky ones in October, and nerd jokes only when you ask for one (or switch them on in the mix).
 
 ## Settings
