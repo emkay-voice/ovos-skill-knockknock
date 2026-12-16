@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-knockknock"
-version = "0.1.0"
+version = "0.1.1a1"
 description = "Knock knock and other jokes, and riddles, told as a game - and add your own: teach it a joke and who taught it. Offline, in every Emkay language. Made for Emkay, works on any OpenVoiceOS"
 readme = "README.md"
 license = {text = "Apache-2.0"}
