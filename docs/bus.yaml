@@ -1,0 +1,39 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.face.expression:
+    when: the face for a moment – looking at the door, laughing at the punchline
+    data: '{name, seconds}'
+  ovos.midi.events:
+    when: plays a rimshot on the MIDI synth after the punchline
+    data: '{at, events, source}'
+  ovos.sync.get:
+    when: ask My Emkay's sync plugin what your other devices know
+    data: '{ns}'
+  ovos.sync.set:
+    when: saves a value with My Emkay (ovos-PHAL-plugin-sync), so the user's other Emkays have it too
+    data: '{key, ns, value}'
+listens:
+  ovos.knockknock.blocked:
+    does: 'control panel: the built-in jokes that are turned off'
+  ovos.knockknock.export:
+    does: 'control panel: the jokes taught, as a file'
+  ovos.knockknock.forget:
+    does: 'control panel: forgets a joke'
+  ovos.knockknock.form:
+    does: 'control panel: an empty form for a new joke'
+  ovos.knockknock.import:
+    does: 'control panel: takes jokes from a file'
+  ovos.knockknock.jokes:
+    does: 'control panel: the jokes taught'
+  ovos.knockknock.teach:
+    does: 'control panel: teaches a joke'
+  ovos.knockknock.unblock:
+    does: 'control panel: turns a built-in joke on again'
+  ovos.sync.changed:
+    does: a value synced from another of the user's devices changed
+  ovos.sync.get.response:
+    does: 'the answer: a value saved on another of the user''s devices (My Emkay)'
+  recognizer_loop:audio_output_end:
+    does: knows the punchline was said – time for the rimshot
