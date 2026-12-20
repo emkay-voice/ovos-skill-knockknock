@@ -39,6 +39,7 @@ import random
 import time
 
 from ovos_bus_client.message import Message
+from ovos_bus_names import add_event_both
 from ovos_patient_listening import PatientListening
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
@@ -91,7 +92,7 @@ class KnockKnockSkill(PatientListening, OVOSSkill):
                                   ("export", self.handle_export),
                                   ("import", self.handle_import)):
             self.add_event(BUS + msg_type, handler)
-        self.add_event("recognizer_loop:audio_output_end", self.handle_spoken)
+        add_event_both(self, "recognizer_loop:audio_output_end", self.handle_spoken)   # and ovos.audio.output.ended, once
         self.add_event("ovos.sync.changed", self.handle_sync_changed)
         self.add_event("ovos.sync.get.response", self.handle_sync_values)
         self._ask_sync()
