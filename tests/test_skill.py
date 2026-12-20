@@ -1,4 +1,7 @@
 """The skill: telling, knock knock both ways, teaching, forgetting, sharing."""
+import pytest
+from ovos_bus_client.message import Message
+
 from conftest import sent
 
 
@@ -40,6 +43,17 @@ def test_rimshot_after_the_punchline(skill):
     skill.handle_spoken(None)
     assert sent(skill, "ovos.midi.events")[0].data["events"]
     skill.handle_spoken(None)
+    assert len(sent(skill, "ovos.midi.events")) == 1
+
+
+@pytest.mark.parametrize("names", [("recognizer_loop:audio_output_end",), ("ovos.audio.output.ended",),
+                                   ("ovos.audio.output.ended", "recognizer_loop:audio_output_end")])  # an alpha bus
+def test_rimshot_when_the_device_has_spoken(skill, names):
+    skill.lang = "en-US"
+    skill.book.pick = lambda *a, **k: {"id": "j", "kind": "one", "setup": "A joke."}
+    skill.handle_tell(None)
+    for name in names:
+        skill.bus.emit(Message(name))
     assert len(sent(skill, "ovos.midi.events")) == 1
 
 
