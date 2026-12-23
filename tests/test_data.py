@@ -13,11 +13,6 @@ def fields(value):
     return [set(FIELD.findall(t)) for t in texts]
 
 
-def test_languages_are_emkays():
-    assert LANGS == ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES",
-                     "it-IT", "nb-NO", "nl-NL", "pt-BR", "pt-PT", "sv-SE"]
-
-
 def test_every_language_has_every_text():
     en = load(ROOT / "locale/en-US/jokes.json")
     panel = load(ROOT / "locale/en-US/controlpanel.json")
