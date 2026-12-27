@@ -42,8 +42,28 @@ On the skill's page in the control panel (*Knock knock*):
 
 - teach a joke by typing it, and see, forget or download the jokes the family taught – as a file to keep or bring back later
 - the jokes it won't tell, with *Tell it again*
-- *Ba-dum-tss after the punchline* (on)
-- *Nerd jokes in the mix* (off)
+- the two settings below
+
+## Without the control panel
+
+The settings are in `~/.config/mycroft/skills/ovos-skill-knockknock.emkay-voice/settings.json`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `rimshot` | `true` | Ba-dum-tss after the punchline. Needs [ovos-phal-plugin-midi](https://github.com/emkay-voice/ovos-phal-plugin-midi) |
+| `nerd` | `false` | Nerd jokes in the mix. Off, they come only when you ask for one |
+
+For example, with nerd jokes and no drum:
+
+```json
+{
+  "rimshot": false,
+  "nerd": true
+}
+```
+
+OpenVoiceOS makes the file the first time the skill runs: add your lines inside its `{ }` and keep
+the rest. Changes work at once.
 
 ## Languages
 
