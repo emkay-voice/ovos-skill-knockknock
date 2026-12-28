@@ -25,7 +25,7 @@
    "key": "id",
    "title": "{title}",
    "text": "{text}",
-   "meta": "{who}",
+   "meta": {"key": "fields.who", "en": "{who}"},
    "empty": "kk.family_empty",
    "refresh": 10,
    "actions": [{"label": "kk.forget", "send": "ovos.knockknock.forget", "done": "kk.forgotten"}]

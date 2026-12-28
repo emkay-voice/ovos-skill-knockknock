@@ -38,3 +38,10 @@ def test_golden_utterances():
                 .read_text(encoding="utf-8").splitlines() if l.strip()]
         assert rows, lang
         assert {r["intent_label"] for r in rows} >= {f"{i}.intent" for i in ("tell", "knock", "teach")}, lang
+
+
+def test_the_panel_takes_the_page():
+    """A list's meta is a label: a bare "{field}" makes the control panel leave the whole page out."""
+    for block in load(ROOT / "controlpanel.json")["blocks"]:
+        if "meta" in block:
+            assert not str(block["meta"]).startswith("{") or isinstance(block["meta"], dict), block["meta"]
